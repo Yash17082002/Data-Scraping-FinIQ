@@ -55,6 +55,8 @@ def parse_time(entry):
 
 
 def item(source, kind, title, url, when, summary="", tags=None):
+    if when > NOW + timedelta(days=1):   # some feeds carry wrong future dates
+        when = NOW
     title = re.sub(r"\s+", " ", (title or "")).strip()
     summary = re.sub(r"<[^>]+>", " ", summary or "")
     summary = re.sub(r"\s+", " ", summary).strip()[:400]
@@ -84,14 +86,21 @@ def gdelt():
         url = ("https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=50&timespan=3months&query="
                + quote_plus(q["q"].replace('"', "")))
         try:
-            arts = get(url).json().get("articles", [])
+            arts = None
+            for attempt in range(3):
+                r = requests.get(url, headers=UA, timeout=30)
+                if r.status_code == 429:
+                    time.sleep(20 * (attempt + 1)); continue
+                r.raise_for_status(); arts = r.json().get("articles", []); break
+            if arts is None:
+                raise RuntimeError("GDELT rate limit after 3 tries")
             for a in arts:
                 when = datetime.strptime(a.get("seendate", "")[:15], "%Y%m%dT%H%M%S").replace(tzinfo=timezone.utc) if a.get("seendate") else NOW
                 out.append(item("GDELT", "news", a.get("title"), a.get("url"), when, a.get("domain", ""), q["tags"]))
             note(f"GDELT: {q['q']}", True, len(arts))
         except Exception as ex:
             note(f"GDELT: {q['q']}", False, err=str(ex))
-        time.sleep(5)  # GDELT asks for one request every five seconds
+        time.sleep(12)  # GDELT asks for one request every five seconds; shared runners need more
     return out
 
 
@@ -111,13 +120,12 @@ def rss_feeds():
 def reddit():
     out = []
     for sub in CFG["subreddits"]:
-        url = f"https://www.reddit.com/r/{sub}/new.json?limit=50"
+        url = f"https://www.reddit.com/r/{sub}/new/.rss?limit=50"
         try:
-            posts = get(url).json()["data"]["children"]
-            for p in posts:
-                d = p["data"]
-                out.append(item(f"Reddit r/{sub}", "forum", d.get("title"), "https://www.reddit.com" + d.get("permalink", ""),
-                                datetime.fromtimestamp(d.get("created_utc", time.time()), tz=timezone.utc), d.get("selftext", "")))
+            feed = feedparser.parse(get(url).content)
+            posts = feed.entries[:50]
+            for e in posts:
+                out.append(item(f"Reddit r/{sub}", "forum", e.get("title"), e.get("link"), parse_time(e), e.get("summary", "")))
             note(f"Reddit r/{sub}", True, len(posts))
         except Exception as ex:
             note(f"Reddit r/{sub}", False, err=str(ex))
@@ -174,9 +182,15 @@ REGIONS = {"Europe": ["europe", "switzerland", "swiss", "spain", "france", "germ
            "Americas": ["united states", "u.s.", "us ", "canada", "new york"]}
 
 
+DOMAIN = ["structured product", "structured note", "wealth", "private bank", "fintech", "banking software", "capital markets",
+          "investment platform", "multi-issuer", "issuer", "derivative", "certificate", "asset manag", "broker", "low-code", "low code",
+          "copilot", "coding assistant", "finiq", "leonteq", "luma", "icapital", "contineo", "temenos", "intellect design", "avaloq", "murex"]
+
+
 def tag(it):
     text = f" {it['title']} {it['summary']} ".lower()
-    it["hypotheses"] = [h for h, v in HYP.items() if any(t in text for t in v["terms"])]
+    it["on_topic"] = any(d in text for d in DOMAIN) or "company" in it.get("query_tags", []) or "competitor" in it.get("query_tags", [])
+    it["hypotheses"] = [h for h, v in HYP.items() if any(t in text for t in v["terms"])] if it["on_topic"] else []
     it["regions"] = [r for r, words in REGIONS.items() if any(w in text for w in words)]
     return it
 
@@ -196,12 +210,15 @@ def main():
     new += pages
 
     seen, merged = set(), []
-    for it in [tag(x) for x in new] + old:
+    for it in [tag(x) for x in new] + [tag(x) for x in old]:
         if not it.get("title") or it["id"] in seen:
             continue
         seen.add(it["id"])
         merged.append(it)
     cutoff = iso(NOW - timedelta(days=KEEP_DAYS))
+    for m in merged:
+        if m["date"] > iso(NOW + timedelta(days=1)):
+            m["date"] = iso(NOW)
     merged = [m for m in merged if m["date"] >= cutoff or m["kind"] == "jobs"]
     merged.sort(key=lambda m: m["date"], reverse=True)
     relevant = [m for m in merged if m["hypotheses"]]

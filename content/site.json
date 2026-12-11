@@ -1,0 +1,198 @@
+{
+ "question": "How can FinIQ add its next 50 clients without diluting the expertise that makes it valuable?",
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Growth is limited by how far expertise can be reused, not by the number of experts",
+   "category": "Supported conditionally by modelling",
+   "evidence": "Reuse plus AI needs about 51 extra delivery staff for 100 clients, against about 101 for a specialist-heavy plan.",
+   "next_check": "FinIQ data on specialist hours per implementation"
+  },
+  {
+   "id": "H2",
+   "statement": "FinIQ's low-code tools (UCP and FinSPL) cut bespoke work",
+   "category": "Established by company disclosure",
+   "evidence": "Over 75% of new IP is built on UCP by a 25-person team.",
+   "next_check": "Hours saved per client, by module"
+  },
+  {
+   "id": "H3",
+   "statement": "The platform and enterprise businesses need different plans",
+   "category": "Established by company disclosure",
+   "evidence": "Consulting is 0.25x recurring revenue on the platform and 0.67x in enterprise.",
+   "next_check": "Margin by segment"
+  },
+  {
+   "id": "H4",
+   "statement": "International client-facing capacity is a near-term constraint",
+   "category": "Requires primary validation",
+   "evidence": "Regions with 5% of staff host clients giving 57% of revenue; all open full-time roles in one snapshot were international analysts.",
+   "next_check": "Implementation backlog and time to fill by region"
+  },
+  {
+   "id": "H5",
+   "statement": "Specialists should build; trained generalists should scale",
+   "category": "Supported by external evidence",
+   "evidence": "Research on codifying knowledge; FinIQ already trains MBA configurators.",
+   "next_check": "Time from hire to unsupervised configuration work"
+  },
+  {
+   "id": "H6",
+   "statement": "Europe, the GCC and Asia move at different speeds",
+   "category": "Supported by external evidence",
+   "evidence": "Europe lags Asia in click-and-trade adoption; new GCC entrants seen by this tracker.",
+   "next_check": "Pipeline by region"
+  },
+  {
+   "id": "H7",
+   "statement": "AI widens access to know-how but does not replace specialists",
+   "category": "Supported by external evidence",
+   "evidence": "Gains are largest for novices; team throughput did not rise at Okta.",
+   "next_check": "Pilot results on FinIQ's own code and documents"
+  },
+  {
+   "id": "H8",
+   "statement": "Growth must come from output per hour, not more hours",
+   "category": "Requires primary validation",
+   "evidence": "About ten-hour days and 12 release Saturdays a year are disclosed; no attrition data.",
+   "next_check": "Attrition and overtime data"
+  },
+  {
+   "id": "H9",
+   "statement": "Platform pricing captures less value than volume growth",
+   "category": "Requires primary validation",
+   "evidence": "Platform volume more than doubled in 2025 while revenue rose 39%; there are no per-trade fees.",
+   "next_check": "Client willingness to pay for value tiers"
+  },
+  {
+   "id": "H10",
+   "statement": "The UCP kernel team carries key-person risk",
+   "category": "Requires primary validation",
+   "evidence": "25 developers maintain the kernel; no succession data.",
+   "next_check": "Frameworks with fewer than two qualified owners"
+  }
+ ],
+ "findings": [
+  {
+   "date": "2026-09-18",
+   "title": "iCapital secures ADGM licence to expand investment across GCC",
+   "source": "IBS Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3o5UVJVblBiaktNblZwMlAtSnhwZzU0QWNGTFdFWXBOT1NTU1VxVUMyOHVhNE9xUXNUU3kta0JOd0dZX3RGOUF2TV9KNS1nREhZQzRCdGR2OGlNcmlPQ1o3RzVCX0FoUFduOGpWMW5iVFlrSHlDWEpKN0lkTlRlVzFsX1A3em1uMkFlWGpEWE04OS1ULXRETFFfMGI2Y0ZSUUE?oc=5",
+   "region": "GCC",
+   "hypothesis": "H6",
+   "stance": "Supports",
+   "what": "iCapital, the owner of the SIMON structured products platform, received a Financial Services Permission from Abu Dhabi Global Market on 17 September 2026. It opened an Abu Dhabi office in December 2025.",
+   "means": "A well-funded platform rival is now licensed in the GCC. Delay may raise FinIQ's cost of entering the region."
+  },
+  {
+   "date": "2026-11-03",
+   "title": "XSpot Wealth to Introduce XSpot 360 to GCC Financial Institutions at Dubai FinTech Summit 2026",
+   "source": "Finance Magnates",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ1JOY09wbnB5RjhMOFFIQmlJWXpVV19OMnZGR01UWXhUVlZybnJJZnBweHo4MlJCY2RiRTZ0NWcxdk9nbW9UUkM1eUxMTG1XVS1NY0dtYjVuOUNxMTNiRzkta1AzOEUybzVOeVF1cVlVbTVkNzctR0o0WWsxaEZsR2p4MHRmQ1c1YWJiUUxYaU9kU21VeGZIWWhDczczZU9kcG9vWDdnTVRaaFFBNUJTbl9ndUQ1VF9kTFlqNjM4NjhRTF9Yc2ROR2RrTEFKY0dQZUk4NHM5VnBHbkpmWVBV?oc=5",
+   "region": "GCC",
+   "hypothesis": "H4",
+   "stance": "Supports",
+   "what": "XSpot Wealth presented XSpot 360, a B2B wealth platform for GCC banks and wealth managers, at the Dubai FinTech Summit on 2 to 3 November 2026.",
+   "means": "GCC institutions are being offered ready-made wealth platforms. Winning them needs people on the ground, not only a good product."
+  },
+  {
+   "date": "2026-09-23",
+   "title": "Luma Financial Technologies Adds First and Only ETFs to Its Platform with ProShares",
+   "source": "InvestmentNews; SRP",
+   "url": "https://www.investmentnews.com/etfs/luma-adds-first-etfs-to-its-platform-as-advisors-push-for-unified-income-tools/268313",
+   "region": "Americas",
+   "hypothesis": "H3",
+   "stance": "Context",
+   "what": "Luma, a venture-backed multi-issuer platform, added ETFs alongside structured products in September 2026.",
+   "means": "Rival platforms are widening their product range. FinIQ's broad module set is an asset, but the platform has to keep pace."
+  },
+  {
+   "date": "2026-09-17",
+   "title": "Beyond the Hype: The Efficiency-Throughput Gap with GitHub Copilot",
+   "source": "Communications of the ACM",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0tLYXB2X0pXbzUyX3hhRnNKcFBKODh0NzNPVFJKakcyOXRVMlZRSGJUbEFsUWNnaGs4LUdqZHhLbkNENWlyZ2FTTWRIZldFcTE0eDFMY2RoaXdpQ3FDQWJSYkxYZjlHcUl2NThPRnlObnhwVGN2d2N4d3Fvd3F4c2xHbExfOFBUOUZoZERrVHRDU2Jrak5Ublh5ZTE?oc=5",
+   "region": "Global",
+   "hypothesis": "H7",
+   "stance": "Supports",
+   "what": "Okta's study in Communications of the ACM found that GitHub Copilot helped individual engineers, while pull requests and cycle time per engineer did not rise significantly. Most delay sat in reviews, waiting and handovers.",
+   "means": "AI tools help individuals more than teams. We cut our AI capacity estimate and pointed AI at faster training and knowledge retrieval."
+  },
+  {
+   "date": "2026-11-17",
+   "title": "US fintech major SEI opens Hyderabad GCC, plans to scale up operations",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/s/2gAoS8o",
+   "region": "India",
+   "hypothesis": "H1",
+   "stance": "Supports",
+   "what": "SEI, whose wealth platforms process USD 8.1 trillion, opened a global capability centre in Hyderabad on 17 November 2026. The site has 1,200 workstations for technology, AI, data and investment operations teams.",
+   "means": "Global firms are building Indian centres that compete for the same domain talent as FinIQ. This strengthens the case for FinIQ's own training academy."
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Swiss Structured Products Boutique Eyes Asia as No. 2 Market",
+   "source": "finews.asia",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1U3NURXQl9zTlF2WUdIQndqWW1QYjZETEFzLWxxZHBETmU3S25CTmJTdGhPMXhubWJaXy1QZnpqT2JEaTYwS2RVWUhnSmxWVnpQWlFxN0ltSzd3NHBaMFo1TlQwSjBiTnhLZ20tM1RnYlJnX1BlaUE1VmFNU2ZyUnpkRHctRkdIMm90RFk4dkd3ekRmM3pxdHBOOGVHVnBJ?oc=5",
+   "region": "Asia",
+   "hypothesis": "H6",
+   "stance": "Supports",
+   "what": "finews.asia reported on 30 October 2026 that a Swiss structured products boutique now sees Asia as its second most important market. We could confirm the headline but not read the full article.",
+   "means": "One more sign that Asian demand keeps growing. APAC is a market to run efficiently, not to leave. We give this item low weight."
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Intellect Design Arena unveils SaaS-based eMACH.ai Cloud for banks in Asia",
+   "source": "Equitybulls",
+   "url": "https://www.equitybulls.com/news/379234/intellect-design-arena-unveils-saas-based-emach-ai",
+   "region": "Asia",
+   "hypothesis": "H3",
+   "stance": "Context",
+   "what": "Intellect Design Arena launched eMACH.ai Cloud, a fully managed SaaS banking platform, for banks in Asia in November 2026, after a Canadian launch in 2024.",
+   "means": "Indian-built banking software is moving to platform delivery in FinIQ's home markets."
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge",
+   "source": "SRP (Structured Retail Products)",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcjVldDJJaGdma3o0enlCX0p0aVlvaTFJbUROeFBMSjJtZmIwOG9SRnY4V1E3eWlMZlg0ZHhQZC1aUTY4dko3bVFldUJjdGtxZExzcWtySi1GWVI0Z3pzYU9BTnN2bUR5Y3NJWl9DdTYzczlkSmU1NXJQbU5sOWRhUjhkYXdrQ2xNcTFocEtEVzdzWi0tcEFiQ1JKUVVSN1ZOLVppT2g4WkJHUmo1OWxHY1RVZjhpeUVfdVJIYzl5ZUN2MnQ1am5tZm5IeFlPSmtxcmp4bVpwTTZOdnJYQ3c?oc=5",
+   "region": "Global",
+   "hypothesis": "H9",
+   "stance": "Context",
+   "what": "Structured Retail Products reported global structured product sales on course for a USD 2.3 trillion record in 2026, driven by equity-linked products.",
+   "means": "Demand is strong, but this is product sales, not software spending. It supports growth in volume, not a particular price."
+  },
+  {
+   "date": "2026-12-01",
+   "title": "SpaceX structured products top US$5.8bn as Taiwan closes in on Switzerland",
+   "source": "SRP (Structured Retail Products)",
+   "url": "https://www.structuredretailproducts.com/insights/85529/spacex-structured-products-top-us58bn-as-taiwan-closes-in-on-switzerland",
+   "region": "Europe",
+   "hypothesis": "H6",
+   "stance": "Context",
+   "what": "Five months after the SpaceX listing, SRP counted about 5,000 live structured products linked to its shares, with estimated sales of USD 5.8bn. Swiss private banks drive most demand and Taiwan is growing fastest.",
+   "means": "New underlyings and new markets keep appearing. Issuers need platforms that can add payoffs quickly, which is where codified templates help."
+  },
+  {
+   "date": "2026-10-22",
+   "title": "Pega Named a Leader in AppGen and Low-Code Platforms by Independent Research Firm",
+   "source": "Business Wire",
+   "url": "https://finviz.com/news/406638/pega-named-a-leader-in-appgen-and-low-code-platforms-by-independent-research-firm",
+   "region": "Global",
+   "hypothesis": "H2",
+   "stance": "Context",
+   "what": "Forrester named Pega a leader in its AppGen and Low-Code Platforms Wave for Q4 2026, one of 13 vendors assessed.",
+   "means": "Low-code is now mainstream in enterprise software. FinIQ's UCP is in line with the market, but the claim that low-code cuts delivery effort still needs FinIQ's own data."
+  }
+ ],
+ "precision": {
+  "loose_tagged": 91,
+  "loose_on_topic": 26,
+  "note": "The first tagger counted any item with words such as 'record' or 'platform'. After reading all 91 tagged items, only 26 were on topic. The tagger now also requires a finance or software term, and about two-thirds of tagged items are on topic."
+ },
+ "categories": {
+  "Established by company disclosure": "FinIQ's own public figures say so.",
+  "Supported by external evidence": "Research, competitor filings or news point the same way.",
+  "Supported conditionally by modelling": "Our model shows it, but only under its assumptions.",
+  "Requires primary validation": "Plausible, but needs FinIQ's internal data or interviews to confirm."
+ }
+}

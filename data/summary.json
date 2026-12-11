@@ -1,0 +1,145 @@
+{
+ "updated": "2026-12-11T12:15:34Z",
+ "total_items": 447,
+ "tagged_items": 91,
+ "by_hypothesis": {
+  "H1": 9,
+  "H2": 4,
+  "H3": 24,
+  "H4": 3,
+  "H5": 0,
+  "H6": 34,
+  "H7": 5,
+  "H8": 0,
+  "H9": 22,
+  "H10": 2
+ },
+ "hypothesis_labels": {
+  "H1": "Expertise, not headcount, limits growth",
+  "H2": "Low-code reuse cuts delivery effort",
+  "H3": "Platform and enterprise need different plans",
+  "H4": "Client-facing capacity abroad is tight",
+  "H5": "Specialists build, trained generalists scale",
+  "H6": "Europe and Asia move at different speeds",
+  "H7": "AI widens access to know-how",
+  "H8": "Growth must come from output per hour",
+  "H9": "Platform volume is not fully priced",
+  "H10": "Key-person risk in core teams"
+ },
+ "by_source": {
+  "Finextra": 48,
+  "The Hindu BusinessLine Markets": 60,
+  "Business Standard Finance": 35,
+  "Google News": 188,
+  "Economic Times Tech": 50,
+  "Hacker News": 66
+ },
+ "by_week": {
+  "2026-W37": 2,
+  "2026-W38": 5,
+  "2026-W39": 4,
+  "2026-W40": 1,
+  "2026-W42": 1,
+  "2026-W43": 3,
+  "2026-W44": 7,
+  "2026-W45": 7,
+  "2026-W47": 4,
+  "2026-W48": 5,
+  "2026-W49": 7,
+  "2026-W50": 42,
+  "2027-W03": 2,
+  "2027-W04": 1
+ },
+ "by_region": {
+  "Europe": 19,
+  "Asia": 12,
+  "India": 5,
+  "GCC": 7,
+  "Americas": 9
+ },
+ "matrix": {
+  "H1": {
+   "Europe": 0,
+   "Asia": 0,
+   "India": 2,
+   "GCC": 0,
+   "Americas": 0
+  },
+  "H2": {
+   "Europe": 0,
+   "Asia": 0,
+   "India": 0,
+   "GCC": 0,
+   "Americas": 0
+  },
+  "H3": {
+   "Europe": 2,
+   "Asia": 3,
+   "India": 0,
+   "GCC": 2,
+   "Americas": 3
+  },
+  "H4": {
+   "Europe": 0,
+   "Asia": 0,
+   "India": 0,
+   "GCC": 3,
+   "Americas": 0
+  },
+  "H5": {
+   "Europe": 0,
+   "Asia": 0,
+   "India": 0,
+   "GCC": 0,
+   "Americas": 0
+  },
+  "H6": {
+   "Europe": 19,
+   "Asia": 12,
+   "India": 1,
+   "GCC": 5,
+   "Americas": 4
+  },
+  "H7": {
+   "Europe": 0,
+   "Asia": 0,
+   "India": 0,
+   "GCC": 0,
+   "Americas": 0
+  },
+  "H8": {
+   "Europe": 0,
+   "Asia": 0,
+   "India": 0,
+   "GCC": 0,
+   "Americas": 0
+  },
+  "H9": {
+   "Europe": 1,
+   "Asia": 1,
+   "India": 2,
+   "GCC": 0,
+   "Americas": 3
+  },
+  "H10": {
+   "Europe": 0,
+   "Asia": 1,
+   "India": 0,
+   "GCC": 0,
+   "Americas": 0
+  }
+ },
+ "jobs": {
+  "FinIQ careers": {
+   "business analyst": 1,
+   "developer": 4,
+   "product owner": 0,
+   "project manager": 0,
+   "london": 1,
+   "singapore": 3,
+   "dubai": 1,
+   "zurich": 0,
+   "pune": 6
+  }
+ }
+}

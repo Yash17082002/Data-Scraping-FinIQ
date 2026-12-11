@@ -1,0 +1,236 @@
+[
+ {
+  "time": "2026-12-11T12:15:34Z",
+  "sources": [
+   {
+    "source": "Google News: FinIQ",
+    "ok": true,
+    "items": 4,
+    "error": ""
+   },
+   {
+    "source": "Google News: \"multi-issuer platform\" structured products",
+    "ok": true,
+    "items": 2,
+    "error": ""
+   },
+   {
+    "source": "Google News: structured products platform Europe banks",
+    "ok": true,
+    "items": 25,
+    "error": ""
+   },
+   {
+    "source": "Google News: Leonteq LYNQS",
+    "ok": true,
+    "items": 0,
+    "error": ""
+   },
+   {
+    "source": "Google News: Luma Financial Technologies",
+    "ok": true,
+    "items": 10,
+    "error": ""
+   },
+   {
+    "source": "Google News: Contineo structured products",
+    "ok": true,
+    "items": 0,
+    "error": ""
+   },
+   {
+    "source": "Google News: Temenos results",
+    "ok": true,
+    "items": 12,
+    "error": ""
+   },
+   {
+    "source": "Google News: Intellect Design Arena",
+    "ok": true,
+    "items": 25,
+    "error": ""
+   },
+   {
+    "source": "Google News: wealth management technology hiring India",
+    "ok": true,
+    "items": 25,
+    "error": ""
+   },
+   {
+    "source": "Google News: fintech product managers shortage India",
+    "ok": true,
+    "items": 3,
+    "error": ""
+   },
+   {
+    "source": "Google News: low-code banking software",
+    "ok": true,
+    "items": 25,
+    "error": ""
+   },
+   {
+    "source": "Google News: generative AI software engineers bank productivity",
+    "ok": true,
+    "items": 25,
+    "error": ""
+   },
+   {
+    "source": "Google News: structured products sales record",
+    "ok": true,
+    "items": 25,
+    "error": ""
+   },
+   {
+    "source": "Google News: GCC fintech wealth platform",
+    "ok": true,
+    "items": 9,
+    "error": ""
+   },
+   {
+    "source": "GDELT: FinIQ",
+    "ok": false,
+    "items": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=50&timespan=3months&query=FinIQ"
+   },
+   {
+    "source": "GDELT: \"multi-issuer platform\" structured products",
+    "ok": false,
+    "items": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=50&timespan=3months&query=multi-issuer+platform+structured+products"
+   },
+   {
+    "source": "GDELT: structured products platform Europe banks",
+    "ok": false,
+    "items": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=50&timespan=3months&query=structured+products+platform+Europe+banks"
+   },
+   {
+    "source": "GDELT: Leonteq LYNQS",
+    "ok": false,
+    "items": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=50&timespan=3months&query=Leonteq+LYNQS"
+   },
+   {
+    "source": "GDELT: Luma Financial Technologies",
+    "ok": true,
+    "items": 0,
+    "error": ""
+   },
+   {
+    "source": "GDELT: Contineo structured products",
+    "ok": false,
+    "items": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=50&timespan=3months&query=Contineo+structured+products"
+   },
+   {
+    "source": "GDELT: Temenos results",
+    "ok": false,
+    "items": 0,
+    "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=50&timespan=3months&query=Temenos+results"
+   },
+   {
+    "source": "GDELT: Intellect Design Arena",
+    "ok": true,
+    "items": 0,
+    "error": ""
+   },
+   {
+    "source": "Finextra",
+    "ok": true,
+    "items": 48,
+    "error": ""
+   },
+   {
+    "source": "Economic Times Tech",
+    "ok": true,
+    "items": 50,
+    "error": ""
+   },
+   {
+    "source": "Business Standard Finance",
+    "ok": true,
+    "items": 35,
+    "error": ""
+   },
+   {
+    "source": "The Hindu BusinessLine Markets",
+    "ok": true,
+    "items": 60,
+    "error": ""
+   },
+   {
+    "source": "Reddit r/fintech",
+    "ok": false,
+    "items": 0,
+    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/fintech/new.json?limit=50"
+   },
+   {
+    "source": "Reddit r/FinancialCareers",
+    "ok": false,
+    "items": 0,
+    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/FinancialCareers/new.json?limit=50"
+   },
+   {
+    "source": "Reddit r/developersIndia",
+    "ok": false,
+    "items": 0,
+    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/developersIndia/new.json?limit=50"
+   },
+   {
+    "source": "Reddit r/quant",
+    "ok": false,
+    "items": 0,
+    "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/quant/new.json?limit=50"
+   },
+   {
+    "source": "Hacker News: fintech",
+    "ok": true,
+    "items": 30,
+    "error": ""
+   },
+   {
+    "source": "Hacker News: structured products",
+    "ok": true,
+    "items": 30,
+    "error": ""
+   },
+   {
+    "source": "Hacker News: low-code",
+    "ok": true,
+    "items": 30,
+    "error": ""
+   },
+   {
+    "source": "Hacker News: AI coding assistant bank",
+    "ok": true,
+    "items": 9,
+    "error": ""
+   },
+   {
+    "source": "Hacker News: wealth management software",
+    "ok": true,
+    "items": 14,
+    "error": ""
+   },
+   {
+    "source": "FinIQ news",
+    "ok": true,
+    "items": 0,
+    "error": ""
+   },
+   {
+    "source": "FinIQ careers",
+    "ok": true,
+    "items": 0,
+    "error": ""
+   },
+   {
+    "source": "Leonteq media",
+    "ok": true,
+    "items": 0,
+    "error": ""
+   }
+  ],
+  "new_items": 496
+ }
+]

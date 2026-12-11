@@ -1,28 +1,41 @@
 [
 {
-"id": "c984e412aade049c",
+"id": "edb226dcc87390c9",
 "source": "Finextra",
 "kind": "news",
-"title": "Closing the Dispute Gap: How Closer Collaboration Can Reduce Chargebacks",
-"url": "https://www.finextra.com/event-info/646/closing-the-dispute-gap-how-closer-collaboration-can-reduce-chargebacks?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2027-02-17T15:00:00Z",
-"summary": "What is driving the growing chargeback challenge based on new Mastercard sponsored research \u2018Chargebacks: The Case for Coordination\u2019, and where does the current dispute process create friction?",
+"title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
+"url": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-11T12:20:59Z",
+"summary": "How are financial institutions combatting increasingly complex trade-based financial crime?",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
 {
-"id": "c1c52ae2e947702f",
+"id": "53f0d8f446a821ac",
 "source": "Finextra",
 "kind": "news",
-"title": "Building the agentic future: A blueprint for European banking institutions",
-"url": "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2027-01-28T15:00:00Z",
-"summary": "How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?",
+"title": "How SMEs can simplify cross-border money movement while reducing costs and complexity",
+"url": "https://www.finextra.com/event-info/641/how-smes-can-simplify-cross-border-money-movement-while-reducing-costs-and-complexity?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-11T12:20:59Z",
+"summary": "How can financial institutions build trust through payment certainty, transparent pricing, and consistent execution?",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "ca1d610826852879",
+"source": "Finextra",
+"kind": "news",
+"title": "Agentic commerce at scale: Why trust is the new foundation for payments",
+"url": "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-11T12:20:59Z",
+"summary": "How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -33,53 +46,56 @@
 "kind": "news",
 "title": "Who controls payment initiation? The battle for the future of payments",
 "url": "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2027-01-26T15:00:00Z",
+"date": "2026-12-11T12:20:59Z",
 "summary": "How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
 {
-"id": "ca1d610826852879",
+"id": "c1c52ae2e947702f",
 "source": "Finextra",
 "kind": "news",
-"title": "Agentic commerce at scale: Why trust is the new foundation for payments",
-"url": "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2027-01-21T15:00:00Z",
-"summary": "How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?",
+"title": "Building the agentic future: A blueprint for European banking institutions",
+"url": "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-11T12:20:59Z",
+"summary": "How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
 },
 {
-"id": "53f0d8f446a821ac",
+"id": "c984e412aade049c",
 "source": "Finextra",
 "kind": "news",
-"title": "How SMEs can simplify cross-border money movement while reducing costs and complexity",
-"url": "https://www.finextra.com/event-info/641/how-smes-can-simplify-cross-border-money-movement-while-reducing-costs-and-complexity?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2027-01-20T15:00:00Z",
-"summary": "How can financial institutions build trust through payment certainty, transparent pricing, and consistent execution?",
+"title": "Closing the Dispute Gap: How Closer Collaboration Can Reduce Chargebacks",
+"url": "https://www.finextra.com/event-info/646/closing-the-dispute-gap-how-closer-collaboration-can-reduce-chargebacks?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-11T12:20:59Z",
+"summary": "What is driving the growing chargeback challenge based on new Mastercard sponsored research \u2018Chargebacks: The Case for Coordination\u2019, and where does the current dispute process create friction?",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
-"id": "edb226dcc87390c9",
-"source": "Finextra",
+"id": "694c7823c30bfc1c",
+"source": "Business Standard Finance",
 "kind": "news",
-"title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
-"url": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2027-01-19T15:00:00Z",
-"summary": "How are financial institutions combatting increasingly complex trade-based financial crime?",
+"title": "India's forex reserves decline by $802 million to $698.59 billion: RBI",
+"url": "https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html",
+"date": "2026-12-11T12:19:57Z",
+"summary": "India's forex reserves dropped USD 802 million to USD 698.588 billion in the week ended December 4, the Reserve Bank said on Friday. In the previous reporting week, the overall kitty had dropped USD 1.509 billion USD 699.39 billion. The reserves touched an all-time high of USD 785.706 billion during the week ended September 4, driven by a heavy flow of currency as part of a special concessional sw",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
-"regions": []
+"regions": [
+"India",
+"Americas"
+]
 },
 {
 "id": "17740db4a3409546",
@@ -90,6 +106,7 @@
 "date": "2026-12-11T10:34:02Z",
 "summary": "Sensex, Nifty, Share Prices Highlights: Sensex settled 765.42 pts or 0.91% higher at 84,605.19, and Nifty 50 soared 202.35 pts or 0.79% to 25,921.80",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -102,6 +119,7 @@
 "date": "2026-12-11T10:30:26Z",
 "summary": "Two-thirds of customers opting for loan settlement cite rising household expenses as the reason for repayment difficulties, while fewer than a third cite medical emergencies",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -114,6 +132,7 @@
 "date": "2026-12-11T10:23:12Z",
 "summary": "The rupee \u2060closed at 92.42, up 0.4% from its previous closing level and 0.6% on the week.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -128,6 +147,7 @@
 "date": "2026-12-11T10:19:43Z",
 "summary": "Autocruis will now carry out a buy-back of equity; If the buy-back is completed, SMR Langfang\u2019s holding will rise to 67.78%",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Asia"
@@ -142,6 +162,7 @@
 "date": "2026-12-11T10:19:19Z",
 "summary": "International trips are booked 33 days in advance on average, while domestic getaways remain spontaneous, with a median booking window of seven days, CREW data shows",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -156,9 +177,8 @@
 "date": "2026-12-11T10:12:48Z",
 "summary": "TMC Transformers lists at a premium and extends gains, while Integris Medtech trades higher after a muted debut and Travelstack Tech faces selling pressure.",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -170,6 +190,7 @@
 "date": "2026-12-11T09:57:37Z",
 "summary": "Shares of the company were trading at \u20b9201.40 on the NSE at 3.10 pm, up 4.29% from the previous close of \u20b9193.12",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -184,6 +205,7 @@
 "date": "2026-12-11T09:57:20Z",
 "summary": "InCred Holdings\u2019 \u20b91,494-crore IPO was subscribed 2.49 times as of 3 pm on the final day of bidding",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -196,6 +218,7 @@
 "date": "2026-12-11T09:45:08Z",
 "summary": "The reduced supply outlook for 2027 follows a spike in attacks on Russian oil refineries and ports and an increase in strikes on tankers in the Strait \u200cof Hormuz",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -210,6 +233,7 @@
 "date": "2026-12-11T09:41:38Z",
 "summary": "Money will be paid in two instalments, linked to six and 12 months of service, with a financial literacy course mandatory for the second payment",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -225,6 +249,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -237,6 +262,7 @@
 "date": "2026-12-11T09:06:21Z",
 "summary": "The proposed offer comprises a fresh issue worth up to Rs 450 crore and an offer-for-sale of units worth up to Rs 300 crore",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -249,6 +275,7 @@
 "date": "2026-12-11T08:58:28Z",
 "summary": "22, 24 carat Gold prices down across other cities on December 11",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -263,6 +290,7 @@
 "date": "2026-12-11T08:58:22Z",
 "summary": "22, 24 carat Gold prices down across metro cities on December 11",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -277,6 +305,7 @@
 "date": "2026-12-11T08:52:17Z",
 "summary": "Employees posted in CGHS cities but living outside notified limits can continue under CS(MA) Rules or opt for CGHS once",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -289,6 +318,7 @@
 "date": "2026-12-11T08:40:12Z",
 "summary": "The commercial unit is located in Amelia, Khar West. The purchased unit has a total RERA carpet area of 2,911 sq. ft. (270 sq. m.), spread across the ground and first floors.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -301,6 +331,7 @@
 "date": "2026-12-11T08:36:08Z",
 "summary": "The company may also raise up to \u20b9600 crore through a pre-IPO placement, with the amount raised, if any, to be deducted from the overall IPO size.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -313,6 +344,7 @@
 "date": "2026-12-11T08:29:29Z",
 "summary": "The company has emerged as the lowest bidder for three civil and hydro-mechanical packages of the 1,125 MW Dorjilung project, being developed by a Tata Power-DGPC joint venture.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -325,6 +357,7 @@
 "date": "2026-12-11T08:18:18Z",
 "summary": "Data-sharing does not mean fresh taxes or tighter scrutiny for investors; existing PPF and Sukanya rules remain unchanged",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -337,6 +370,7 @@
 "date": "2026-12-11T07:51:41Z",
 "summary": "Tata Motors Passenger Vehicles lead Nifty gainers, rises 3.16% to \u20b9266.15",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -349,6 +383,7 @@
 "date": "2026-12-11T07:17:34Z",
 "summary": "The company has repeatedly failed to make key disclosures to investors on time, which is a serious issue for the regulator",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -363,9 +398,8 @@
 "date": "2026-12-11T06:51:32Z",
 "summary": "The stock opened at \u20b9849, touched a low of \u20b9848 and a high of \u20b9856.95, against Thursday\u2019s close of \u20b9854. Sellers accounted for 62.25% of total traded quantity",
 "query_tags": [],
-"hypotheses": [
-"H1"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -377,6 +411,7 @@
 "date": "2026-12-11T06:51:28Z",
 "summary": "Persistent inflation, prospect of further US Fed rate hikes weigh on sentiment",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -391,6 +426,7 @@
 "date": "2026-12-11T06:48:59Z",
 "summary": "The hospital chain\u2019s shares extend their recent rally after strong Q2 results, significantly outperforming the benchmark index over the past month.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -403,6 +439,7 @@
 "date": "2026-12-11T06:44:37Z",
 "summary": "Oracle Financial Services Software lead losses at 1.71%, followed by Infosys at 1.49%, Mphasis at 1.48% and HCLTech at 1.37%",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -417,6 +454,7 @@
 "date": "2026-12-11T06:39:15Z",
 "summary": "Readable to humans, illegible to machines -- a new font launched by an Australian university aims to make it difficult for AI crawlers to scrape published text in order to protect original work. But Sans AI, a new typeface developed at Melbourne-based RMIT University and launched earlier this month, is the latest entrant to make written text \"resistant to machines\".",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -429,6 +467,7 @@
 "date": "2026-12-11T06:27:11Z",
 "summary": "Brokerage firms SBI Securities and Anand Rathi recommend subscribing to the issue for a long-term investment horizon",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -444,10 +483,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H3",
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Asia"
 ]
@@ -461,6 +498,7 @@
 "date": "2026-12-11T06:20:19Z",
 "summary": "The stock opened flat at \u20b9313.55, slipped to a low of \u20b9312.35, and then climbed to an intraday high of \u20b9321.95",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -473,6 +511,7 @@
 "date": "2026-12-11T06:07:18Z",
 "summary": "A total of 7 crore shares, or a 1.51% stake in Bengaluru-based Meesho, change hands in transactions executed at an average price of \u20b9266.51 apiece",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -487,6 +526,7 @@
 "date": "2026-12-11T05:47:58Z",
 "summary": "Year-end review: Bitcoin's 2027 trajectory could hinge on institutional flows, US interest rates and regulatory clarity, say industry leaders",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -501,6 +541,7 @@
 "date": "2026-12-11T05:45:52Z",
 "summary": "Spot gold down 3.7% so far this week; US dollar flirts with 21-month peak",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -515,6 +556,7 @@
 "date": "2026-12-11T05:41:58Z",
 "summary": "The benchmark 6.94% 2036 \u200bbond yield fell 3 basis points to \u20607.2264% by 10:25 am",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -527,6 +569,7 @@
 "date": "2026-12-11T05:40:16Z",
 "summary": "The company has fixed the price band at \u20b968-72 per equity share, valuing it at over \u20b92,000 crore at the upper end of the band",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -539,6 +582,7 @@
 "date": "2026-12-11T05:38:12Z",
 "summary": "The issue has been priced in the range of \u20b9104-110 per share, valuing it at around \u20b910,200 crore at the upper end of the price band",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -551,6 +595,7 @@
 "date": "2026-12-11T05:21:33Z",
 "summary": "The proposed offering comprises a fresh issue of 12.3 lakh equity shares and an Offer For Sale of 25.15 lakh shares by promoters",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -563,6 +608,7 @@
 "date": "2026-12-11T05:09:38Z",
 "summary": "At the upper end of the price band, the IPO has become the lowest-priced mainboard offering in terms of per-share issue price in the past decade",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -575,6 +621,7 @@
 "date": "2026-12-11T05:09:27Z",
 "summary": "Here are the stocks that are most likely to see significant action today",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -589,9 +636,8 @@
 "date": "2026-12-11T05:04:02Z",
 "summary": "The rupee rose 8 paise to 92.65 against the US dollar in early trade on Friday, supported by lower crude oil prices and sluggish dollar demand. According to forex traders, sustained foreign fund inflows helped improve sentiment towards the domestic currency. They said the rupee may find further boost by the RBI's 50-bps rate hike, softer Brent crude prices and record November FPI equity inflows of",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Americas"
 ]
@@ -605,6 +651,7 @@
 "date": "2026-12-11T05:01:39Z",
 "summary": "At the interbank foreign exchange market, the rupee opened at 92.77",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -619,6 +666,7 @@
 "date": "2026-12-11T04:48:52Z",
 "summary": "After the Nifty 50 surged 13.4% in November, redemptions from equity mutual funds jumped sharply.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -631,6 +679,7 @@
 "date": "2026-12-11T04:44:58Z",
 "summary": "The Hyderabad-based company is raising funds for expansion and developing future rockets, Pawan Chandana, also the Chief Executive Officer of Skyroot, said at a Bloomberg subscribers\u2019 event in Mumbai.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -645,10 +694,8 @@
 "date": "2026-12-11T04:42:15Z",
 "summary": "Brent crude slips to $88.13 a barrel and WTI falls to $79.85, while MCX crude oil futures decline over 2% amid shifting geopolitical developments in West Asia.",
 "query_tags": [],
-"hypotheses": [
-"H6",
-"H10"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Asia"
 ]
@@ -662,6 +709,7 @@
 "date": "2026-12-11T04:19:02Z",
 "summary": "Prosus-backed Indian fintech firm Navi has filed for an initial public offering to raise up to 30 billion rupees ($323.74 million), according to draft papers dated December 10.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H9"
 ],
@@ -678,8 +726,24 @@
 "date": "2026-12-11T04:11:45Z",
 "summary": "At 9.27 am, the Sensex was at 83,671.29, down 168.48 points, or 0.20%",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "35415999aeb14cd1",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+"url": "https://economictimes.indiatimes.com/tech/technology/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings/articleshow/136654831.cms",
+"date": "2026-12-11T04:04:07Z",
+"summary": "Megaspeed distanced itself from businessman Shuwei Shao following his indictment for smuggling Nvidia technology. Records indicate Megaspeed authorized Shao's subsidiary to sell its computing services. An internal document shows a significant cloud services agreement between Megaspeed and the subsidiary. Nvidia's high-end chips are forbidden for export to China due to their military potential. The",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Asia"
+]
 },
 {
 "id": "19b748886965eafb",
@@ -690,9 +754,8 @@
 "date": "2026-12-11T03:54:55Z",
 "summary": "The SoftBank-backed budget hospitality chain's parent plans to raise $360.25 million in \u200cthe IPO",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Asia"
 ]
@@ -706,6 +769,7 @@
 "date": "2026-12-11T03:34:57Z",
 "summary": "Fidelity, SBI MF among top investors",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -718,6 +782,7 @@
 "date": "2026-12-11T03:29:59Z",
 "summary": "Gold loans helped you borrow more against jewellery. Could falling prices make it harder now?",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -730,6 +795,7 @@
 "date": "2026-12-11T03:16:49Z",
 "summary": "Hearing the appeal filed by Jane Street on Wednesday, the tribunal asked SEBI to share trade and order log data sought by the applicant",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -742,6 +808,7 @@
 "date": "2026-12-11T03:15:14Z",
 "summary": "The success of the exercise puts the Ghost Bat on course to be the first operational US-rated \"collaborative combat aircraft\", perhaps as soon as 2028.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -756,10 +823,8 @@
 "date": "2026-12-11T03:01:11Z",
 "summary": "Big companies are now racing to protect their systems against future quantum computer attacks after dragging their feet for years, IBM chief Arvind Krishna, whose company leads in the technology, told reporters. The system was designed specifically to withstand attacks from quantum computers.",
 "query_tags": [],
-"hypotheses": [
-"H1",
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -771,6 +836,7 @@
 "date": "2026-12-11T02:29:29Z",
 "summary": "The firm classified risk from using AI models to train their successors as \"uncertain,\" raising it from the earlier \"low\" amid advances in its latest models and security concerns.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -783,6 +849,7 @@
 "date": "2026-12-11T00:08:21Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -795,9 +862,8 @@
 "date": "2026-12-11T00:01:00Z",
 "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -812,9 +878,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -828,9 +893,8 @@
 "date": "2026-12-10T20:56:00Z",
 "summary": "Third Coast Bank (the \u201cBank\u201d), the wholly owned subsidiary of Third Coast Bancshares, Inc. (NYSE & NYSE Texas: TCBX) (\u201cThird Coast\u201d), today announced a partnership with Paige, an online estate planning platform and guided digital vault, to provide customers with tools to organize important personal and family information and plan for the future.",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -842,6 +906,7 @@
 "date": "2026-12-10T19:29:06Z",
 "summary": "Author: A finextra community member",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -854,9 +919,8 @@
 "date": "2026-12-10T18:19:00Z",
 "summary": "Mortgage CRM provider, Surecase has partnered with L&amp;G\u2019s Ignite platform, creating a more connected journey for advisers managing a client case and sourcing a mortgage.",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -868,6 +932,7 @@
 "date": "2026-12-10T18:17:00Z",
 "summary": "Sovra, a self-custodial digital wallet built for the Middle East and North Africa (MENA) and its diaspora, today announced an integration with MoneyGram, one of the world\u2019s leading global payments networks, that will enable its users to cash out their stablecoin balance for local currency at participating MoneyGram locations.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -880,9 +945,8 @@
 "date": "2026-12-10T18:15:00Z",
 "summary": "As financial organizations face increasing security and governance concerns, geniosAI, the financial intelligence platform that transforms how institutions analyze, decide, and build on their expertise, today announced the appointment of Derek Whigham as Senior Security Advisor to guide how the company meets the security, risk, and regulatory expectations of banks and financial institutions across",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -894,6 +958,7 @@
 "date": "2026-12-10T18:14:00Z",
 "summary": "Greensboro, N.C.-based Summit Credit Union (\u2018Summit\u2019) has selected Mahalo Banking as its new digital banking provider. The partnership will support Summit\u2019s continued investment in digital banking by enhancing the member experience, strengthening security, and expanding the capabilities available to members.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -906,9 +971,8 @@
 "date": "2026-12-10T18:12:00Z",
 "summary": "CheckAlt, a leader in integrated receivables and payment processing solutions, today announced that Dort Financial Credit Union ($2.4 billion in assets) has expanded its relationship with CheckAlt to include lockbox services. Already leveraging CheckAlt for ATM check capture and item processing, Dort Financial is extending its partnership to streamline receivables operations, improve payment visib",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -920,6 +984,7 @@
 "date": "2026-12-10T16:48:49Z",
 "summary": "Author: A finextra community member",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -934,6 +999,7 @@
 "query_tags": [
 "company"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -946,6 +1012,7 @@
 "date": "2026-12-10T16:14:21Z",
 "summary": "In a letter sent on Thursday, Tata Sons shared details of the board resolution approving the proposed listing and provided an indicative timeline for the initial public offering (IPO)",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -958,6 +1025,7 @@
 "date": "2026-12-10T16:11:19Z",
 "summary": "The overall assets under management of equity schemes rose 10 per cent to \u20b940.95 lakh crore from \u20b937.14 lakh crore, driven by mark-to-market gains",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -970,6 +1038,7 @@
 "date": "2026-12-10T16:10:05Z",
 "summary": "In India, gold prices have fallen 8 per cent as of November-end to Rs 1.25 lakh per 10 gram against \u20b91.37 lakh on January 1",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -984,9 +1053,8 @@
 "date": "2026-12-10T16:07:52Z",
 "summary": "Records of counterparties' trades may help the firm contest the regulator's price-impact assessment as the investigation continues",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -998,9 +1066,8 @@
 "date": "2026-12-10T16:04:42Z",
 "summary": "The October valuation jumped from DeepSeek\u2019s June external funding round of $7.4 billion (valued at 351 billion yuan), according to filings by two Chinese investors in July",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1012,6 +1079,7 @@
 "date": "2026-12-10T15:56:45Z",
 "summary": "Draft norms also propose approval for changes in beneficiaries",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -1026,9 +1094,8 @@
 "date": "2026-12-10T15:43:00Z",
 "summary": "Ampersand Financial, a Midwest-based financial services firm focused on deposit safety and treasury management, announced the appointment of Chris Cahill as Chief Deposit Officer. Cahill joined the firm on Dec. 1, 2026.",
 "query_tags": [],
-"hypotheses": [
-"H10"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1040,9 +1107,8 @@
 "date": "2026-12-10T15:41:00Z",
 "summary": "BillingPlatform, the leader in hybrid monetization for global enterprises, today announced that BP Billing, its AI-native billing and monetization solution, is now available through AWS Marketplace, a digital catalog and commerce platform that makes it easy for customers to find, compare and immediately start using the software and services that run on Amazon Web Services, Inc. (AWS).",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1054,6 +1120,7 @@
 "date": "2026-12-10T15:37:00Z",
 "summary": "Databricks, the Data and AI company, today launched Genie for Financial Services, the first offering in Genie for Industries, built for the core workflows behind trillions of dollars in business decisions at banks, insurers and capital markets firms.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -1066,6 +1133,7 @@
 "date": "2026-12-10T15:28:10Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1078,6 +1146,7 @@
 "date": "2026-12-10T15:19:00Z",
 "summary": "PayPal is bringing its buy now, pay later service to US customers checking out online and in-store with Apple Pay.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1092,6 +1161,7 @@
 "date": "2026-12-10T15:00:05Z",
 "summary": "The regulator has proposed lower net worth requirements and greater flexibility in business models to ease entry barriers",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1104,6 +1174,7 @@
 "date": "2026-12-10T14:54:00Z",
 "summary": "National Australia Bank says that disruption to its digital services this week was caused by a DDoS attack and that its systems were not hacked.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1116,6 +1187,7 @@
 "date": "2026-12-10T14:53:45Z",
 "summary": "Move aims to ease trade-error liquidation norms while preventing brokers from benefiting from misuse of designated accounts",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -1128,6 +1200,7 @@
 "date": "2026-12-10T14:52:22Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1140,6 +1213,7 @@
 "date": "2026-12-10T14:50:00Z",
 "summary": "TD Bank Group (\"TD\" or the \"Bank\") today announced the appointment of Jason Cowles as Chief AI Officer, effective January 4, 2027. In this role, Jason will lead TD's enterprise AI strategy and further accelerate the responsible adoption of AI across the Bank.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1152,6 +1226,7 @@
 "date": "2026-12-10T14:43:23Z",
 "summary": "In the latest round of e-auction, shows there was nearly 95 per cent offtake of wheat by millers",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1164,6 +1239,7 @@
 "date": "2026-12-10T14:33:27Z",
 "summary": "The facility aims to strengthen credit ratings of infrastructure bonds, reduce financing costs for issuers and mobilise long-term capital from institutional investors",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -1176,9 +1252,8 @@
 "date": "2026-12-10T14:30:00Z",
 "summary": "EU states and the European Parliament have reached political agreement on the creation of the digital euro, paving the way for a 2029 launch.",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -1192,6 +1267,7 @@
 "date": "2026-12-10T14:19:41Z",
 "summary": "The tribunal said that a person facing an ex parte interim order is entitled only to documents relied upon by SEBI at that stage, as the investigation remains ongoing",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1204,6 +1280,7 @@
 "date": "2026-12-10T14:06:00Z",
 "summary": "Nasdaq, Inc. (Nasdaq: NDAQ) today announced plans to launch a new trading venue for issuer-sponsored tokenized equities, supporting greater choice for companies and investors in an always-on market.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -1216,6 +1293,7 @@
 "date": "2026-12-10T14:00:58Z",
 "summary": "Banking and finance sectors emerge as the largest wealth creator for 3rd time in a row",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -1228,6 +1306,7 @@
 "date": "2026-12-10T13:58:00Z",
 "summary": "Flutterwave, Africa's leading payments technology company, has officially opened its office in Abuja, marking another milestone in its decade-long journey of building financial infrastructure across Africa and reinforcing its long-term commitment to Nigeria.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1240,6 +1319,7 @@
 "date": "2026-12-10T13:43:30Z",
 "summary": "Author: A finextra community member",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1252,6 +1332,7 @@
 "date": "2026-12-10T12:59:50Z",
 "summary": "Author: A finextra community member",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1264,6 +1345,7 @@
 "date": "2026-12-10T12:33:18Z",
 "summary": "2D Entertainment Private Limited, the production company associated with actor Suriya, has bought a luxury apartment measuring approximately 5,023 sq ft in the Arthouse project on Perry Cross Road.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1276,6 +1358,7 @@
 "date": "2026-12-10T12:17:55Z",
 "summary": "Selling pressure in IT, metal and heavyweight stocks dragged the benchmarks lower, while investors also assessed a sharp decline in equity mutual fund inflows in November.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1290,6 +1373,7 @@
 "date": "2026-12-10T11:40:49Z",
 "summary": "SIP inflows declined slightly to \u20b931,965 crore (\u20b932,160 crore) with contributing accounts at 9.98 crore (\u20b99.99 crore). New fund offers raised \u20b93,185 crore",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1302,6 +1386,7 @@
 "date": "2026-12-10T11:38:42Z",
 "summary": "Choice Institutional",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -1314,6 +1399,7 @@
 "date": "2026-12-10T11:37:22Z",
 "summary": "Anand Rathi Research",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -1326,9 +1412,8 @@
 "date": "2026-12-10T11:37:17Z",
 "summary": "Author: A finextra community member",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -1342,6 +1427,7 @@
 "date": "2026-12-10T11:14:50Z",
 "summary": "Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1356,9 +1442,8 @@
 "date": "2026-12-10T11:10:39Z",
 "summary": "DeepSeek, which is backed by a clutch of state and private investors, was valued at over 600 billion yuan ($90 billion) after raising over 100 billion yuan in a funding round that concluded in October, said one of the people and two separate people with knowledge of the matter.",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1370,9 +1455,8 @@
 "date": "2026-12-10T11:09:11Z",
 "summary": "The proposed demerger aims to create focused and independent business platforms for the EPC business and the remaining businesses, comprising telecom and defence",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1384,6 +1468,7 @@
 "date": "2026-12-10T11:03:10Z",
 "summary": "Sensex, Nifty, Share Prices Highlights: Benchmark stock indices Sensex and Nifty fell nearly 1 per cent each on Thursday as investors assessed the US Federal Reserve's much-anticipated rate hike and booked profits in heavyweight stocks.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1398,6 +1483,7 @@
 "date": "2026-12-10T11:00:40Z",
 "summary": "Following its listing, the stock rose above the \u20b91,027 mark before ending at \u20b9997 level.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1410,6 +1496,7 @@
 "date": "2026-12-10T10:50:49Z",
 "summary": "The local currency hit a high of 92.42 and a low of 92.81 during intra-day trade before settling at 92.75 (provisional) against the dollar, down 17 paise from the previous close",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1424,6 +1511,7 @@
 "date": "2026-12-10T10:36:12Z",
 "summary": "The IPO is a combination of a fresh issue of \u20b9680 crore and an offer-for-sale for up to \u20b9287 crore by promoters",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1436,9 +1524,8 @@
 "date": "2026-12-10T10:27:35Z",
 "summary": "Given that health cover is a must-have, it is always a good idea to check the settlement history of your provider, given rising instances of consumers being caught between the hospital and the insurer",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1450,6 +1537,7 @@
 "date": "2026-12-10T10:11:49Z",
 "summary": "Missing the deadline could cost you 3% interest on the shortfall. Check how much you owe, who is exempt and how to pay",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1462,6 +1550,7 @@
 "date": "2026-12-10T09:54:41Z",
 "summary": "Deposit rates revised following the RBI's December policy move, with several offering higher returns on special tenures",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1474,6 +1563,7 @@
 "date": "2026-12-10T09:48:04Z",
 "summary": "Fund Review : HDFC Small Cap Fund",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1486,6 +1576,7 @@
 "date": "2026-12-10T09:06:09Z",
 "summary": "Non-bank mortgage AUM expected to grow 17-18% in FY27 and FY28; share of non-housing loans to rise to 49% by March 2028 from 45% in March 2026",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1498,6 +1589,7 @@
 "date": "2026-12-10T08:59:18Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1510,6 +1602,7 @@
 "date": "2026-12-10T08:11:56Z",
 "summary": "22, 24 carat Gold prices up across other cities on December 10",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -1524,6 +1617,7 @@
 "date": "2026-12-10T08:11:46Z",
 "summary": "22, 24 carat Gold prices up across metro cities on December 10",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -1538,6 +1632,7 @@
 "date": "2026-12-10T07:51:47Z",
 "summary": "India exported 14.79 lakh tonnes of oilmeals in April-September 2026-27 against 20.93 lt in the corresponding period of 2025-26",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -1552,6 +1647,7 @@
 "date": "2026-12-10T07:50:30Z",
 "summary": "This marks the lowest monthly inflow into equity mutual fund schemes since May 2023, when they had attracted \u20b93,240 crore",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1564,6 +1660,7 @@
 "date": "2026-12-10T07:46:30Z",
 "summary": "The Govt currently holds 65% stake in SAIL",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1576,6 +1673,7 @@
 "date": "2026-12-10T07:39:18Z",
 "summary": "Banks' portfolio shrinks 36%; NBFC-MFIs raise share to 44%",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1588,9 +1686,8 @@
 "date": "2026-12-10T07:32:48Z",
 "summary": "Stock trades largely flat after declining in early trade",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Americas"
 ]
@@ -1607,9 +1704,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1621,6 +1717,7 @@
 "date": "2026-12-10T07:22:38Z",
 "summary": "Sensex declines 134.07 points, or 0.16%, to 84,378.38 from its previous closing level; Nifty 50 falls 85.90 points, or 0.33%, to 25,877.45",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1635,9 +1732,8 @@
 "date": "2026-12-10T07:20:58Z",
 "summary": "NuSummit has launched a new suite of cloud offerings for regulated industries, helping enterprises unify cloud modernization, security, governance, FinOps, and AI readiness through its AWS expertise and Cloud Orchestrate platform.",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1649,6 +1745,7 @@
 "date": "2026-12-10T06:10:41Z",
 "summary": "Year-end review: From tax notices and foreign asset disclosures to new forms and exemptions, key changes taxpayers must prepare for in 2027",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1661,6 +1758,7 @@
 "date": "2026-12-10T05:53:46Z",
 "summary": "RBI wants banks to publish minimum, maximum and average loan rates and explain how borrowing costs are calculated",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1673,6 +1771,7 @@
 "date": "2026-12-10T05:45:16Z",
 "summary": "Blind's latest survey of 2,602 India-based professionals found that they want parity with their U.S. peers and transparent disclosure of gaps in severance terms.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India",
@@ -1688,9 +1787,8 @@
 "date": "2026-12-10T05:35:02Z",
 "summary": "Artificial intelligence (AI) is increasingly capable of identifying weaknesses in existing encryption algorithms, making the transition to quantum-safe cybersecurity systems urgent, Centre for Development of Telematics (C-DOT)in an exclusive interview.",
 "query_tags": [],
-"hypotheses": [
-"H1"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "India"
 ]
@@ -1704,6 +1802,7 @@
 "date": "2026-12-10T05:11:12Z",
 "summary": "HDFC Pixel Times credit card: Movie discounts, dining offers and up to 10X rewards",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1716,6 +1815,7 @@
 "date": "2026-12-10T04:24:48Z",
 "summary": "Broadcom designs custom AI processors for large cloud companies and AI labs. It also makes the networking chips that link those processors inside data centers.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1728,6 +1828,7 @@
 "date": "2026-12-10T04:21:17Z",
 "summary": "The rupee appreciated 12 paise to 92.46 against the US dollar in early trade on Thursday on lower crude oil prices and restrained dollar demand after the US Fed raised key interest rate by 25bps. Forex traders said while the US Fed maintained a hawkish outlook on persistent inflation, the greenback saw muted follow-through because markets had already priced in the move. The Federal reserve has inc",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1742,6 +1843,7 @@
 "date": "2026-12-10T04:10:19Z",
 "summary": "Construction on one of the largest AI data center projects in the United States is being paused for lack of funding, its developer said Wednesday, as talks with chip giant Nvidia over a key loan guarantee reportedly drag on. Nscale has been trying to arrange a bridge loan for the project backed by credit guarantees from Nvidia.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1756,6 +1858,7 @@
 "date": "2026-12-10T03:54:48Z",
 "summary": "Australian Prime Minister Anthony Albanese called on Thursday for a global response to AI-driven cyberattacks after a wave of hacks on some of the country's best-known companies.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1768,9 +1871,8 @@
 "date": "2026-12-10T03:25:23Z",
 "summary": "Britain said on Wednesday it would boost its offensive cyber capabilities to confront adversaries and raise the cost of attacks on the country, backed by \u00a32.5 billion ($3.25 billion) of investment over four years.",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -1782,6 +1884,7 @@
 "date": "2026-12-10T02:47:05Z",
 "summary": "OpenAI on Wednesday unveiled its first detailed study on ChatGPT's energy and water consumption, revealing that an average query consumes as much electricity as slightly more than two minutes of television viewing.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1794,6 +1897,7 @@
 "date": "2026-12-10T02:36:57Z",
 "summary": "The Nvidia filing did not disclose the name of the Taiwanese customer under investigation or any other details.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1806,9 +1910,8 @@
 "date": "2026-12-10T02:35:31Z",
 "summary": "Nvidia filed on Wednesday a delayed quarterly report and a notice that CEO Jensen Huang's pay had been slashed to $1, giving investors the fullest account yet of the fallout from the scandal involving Huang and Singapore-based customer Megaspeed.",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Asia"
 ]
@@ -1824,6 +1927,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1838,6 +1942,7 @@
 "date": "2026-12-10T00:01:00Z",
 "summary": "JPMorgan Chase is setting up an AI Market Lab that will build foundation models designed to find predictive patterns across asset classes.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1850,6 +1955,7 @@
 "date": "2026-12-10T00:01:00Z",
 "summary": "Karta, a fintech that offers affluent international clients a US -issued credit card and \"AI concierge\", has raised $50 million in Series B funding.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1864,6 +1970,7 @@
 "date": "2026-12-09T20:38:00Z",
 "summary": "British real-time clearing and embedded banking player ClearBank is setting its sights on the US after reaching an agreement to buy Inmar Services. Terms were not disclosed.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -1884,7 +1991,8 @@
 "hypotheses": [],
 "regions": [
 "India"
-]
+],
+"on_topic": false
 },
 {
 "id": "3521a5b1f5c98c82",
@@ -1897,6 +2005,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1909,6 +2018,7 @@
 "date": "2026-12-09T18:06:00Z",
 "summary": "UK-based wealth management platform Hargreaves Lansdown says that personal information including National Insurance numbers have been stolen in a cyber-attack.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H3"
 ],
@@ -1923,6 +2033,7 @@
 "date": "2026-12-09T17:32:29Z",
 "summary": "SBI Chairman C S Setty said the 50 bps repo rate hike may moderate consumption credit but is unlikely to affect lending to corporates and SMEs.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1935,9 +2046,8 @@
 "date": "2026-12-09T15:25:00Z",
 "summary": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that anyone could hold in their digital wallet will be capped at around \u20ac3000.",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -1951,9 +2061,8 @@
 "date": "2026-12-09T15:18:34Z",
 "summary": "Knowledge Realty Trust has raised \u20b91,850 crore in fixed-rate debt at 7.53%, taking the share of fixed-rate borrowing in its portfolio to 44% from 29%.",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -1967,6 +2076,7 @@
 "date": "2026-12-09T15:01:00Z",
 "summary": "The London Stock Exchange Group is doubling down on its relationship with Reflexivity, leading a $52 million Series C funding round for the AI investment research engine for institutional investors.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Europe"
@@ -1981,6 +2091,7 @@
 "date": "2026-12-09T15:00:00Z",
 "summary": "In this interview, Vocalink's Brooke DiNatale and Pay.UK's David Morris discuss the unfolding need for greater cybersecurity.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -1993,6 +2104,7 @@
 "date": "2026-12-09T14:39:00Z",
 "summary": "European fintech Mollie has teamed up with Nvidia to develop a proprietary foundation AI model that it claims delivers a 27% increase in card fraud detection.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
@@ -2009,6 +2121,7 @@
 "date": "2026-12-09T14:24:41Z",
 "summary": "At its second meeting, the Payments Regulatory Board took note of policy changes, developments in domestic and cross-border payments, and measures to safeguard digital payments",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2021,6 +2134,7 @@
 "date": "2026-12-09T14:05:00Z",
 "summary": "Indian fintech Slice has secured a $100 million capital injection to build out its AI capabilities and cybersecurity infrastructure.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": [
 "India"
@@ -2035,6 +2149,7 @@
 "date": "2026-12-09T13:48:12Z",
 "summary": "The insurer aims to grow at 1.4-1.5 times the industry's pace through a diversified business portfolio and distribution network, while targeting \u20b91,300 crore in profit for FY27",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2047,9 +2162,8 @@
 "date": "2026-12-09T13:38:32Z",
 "summary": "The expert committee has proposed 21 recommendations under the SETU framework, calling for board-approved quantum policies and phased adoption of post-quantum cryptography",
 "query_tags": [],
-"hypotheses": [
-"H1"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -2061,6 +2175,7 @@
 "date": "2026-12-09T10:04:59Z",
 "summary": "HDFC, ICICI and Canara Bank are changing notification rules from January. Email alerts will continue, but customers must check their settings",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2073,6 +2188,7 @@
 "date": "2026-12-09T08:40:00Z",
 "summary": "A proposed review could also raise life insurers' REIT and InvIT investment limit from 3% to 6%, subject to regulatory approval",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2085,6 +2201,7 @@
 "date": "2026-12-09T06:40:17Z",
 "summary": "Investors are building bond portfolios faster, putting in four times their initial investment within 90 days",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2097,6 +2214,7 @@
 "date": "2026-12-09T06:26:00Z",
 "summary": "Neha Bansal of Lenskart leads at Rs 1.18 lakh crore, followed by Falguni Nayar and Adwaita Nayar of Nykaa at Rs 95,600 crore.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2109,6 +2227,7 @@
 "date": "2026-12-09T06:02:16Z",
 "summary": "Year-end review: A look at the tax, investment, property and disclosure changes that reshaped the rules for NRIs",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2122,7 +2241,8 @@
 "summary": "Embassy Developments Ltd has announced a 18-acre premium residential development in Bhodanahosahalli, off Samethanahalli Road, with an estimated Gross Development Value (GDV) of \u20b92,000 crore",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "f07ee0130ed1688a",
@@ -2133,6 +2253,7 @@
 "date": "2026-12-09T05:23:42Z",
 "summary": "After months of recent AI-driven breakthroughs in mathematics, Anthropic's Claude was used to discover a potential dwarf planet, the company said in a blog post on Tuesday.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2145,9 +2266,8 @@
 "date": "2026-12-09T04:32:34Z",
 "summary": "Artificial intelligence agents accounted for 79 per cent of tokens processed on the OpenRouter platform in November 2026, overtaking human users as the dominant source of activity and highlighting the growing use of systems that can independently plan tasks, use tools and execute multi-step operations, OpenRouter said in its latest report.",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -2159,6 +2279,7 @@
 "date": "2026-12-09T03:50:20Z",
 "summary": "(Adds comments from cybersecurity minister, Australia Post CEO, paragraphs 7-10, 13-15) * Woolworths says first of two attacks affected 14 million customers * Australia Post says hack exposed data of",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2174,6 +2295,7 @@
 "talent",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [
 "H1"
 ],
@@ -2188,6 +2310,7 @@
 "date": "2026-12-09T02:44:45Z",
 "summary": "Smith will call on the US government to require major US cloud providers to monitor the activities of their customers more closely.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -2202,9 +2325,8 @@
 "date": "2026-12-09T02:29:03Z",
 "summary": "The Ethereum Foundation on Tuesday said it aims to upgrade the software underlying Ethereum in the first quarter of next year to protect users against security threats posed by advances in quantum computing and artificial intelligence.",
 "query_tags": [],
-"hypotheses": [
-"H1"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -2216,6 +2338,7 @@
 "date": "2026-12-09T02:19:24Z",
 "summary": "Nobel Peace Prize laureate Dmitry Muratov and the leaders of four Nobel Peace Prize-winning anti-nuclear groups are urging employees of AI labs to define their \"red lines\" for AI development.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2228,6 +2351,7 @@
 "date": "2026-12-09T02:16:47Z",
 "summary": "Leading artificial intelligence (AI) lab Anthropic on Tuesday updated its policies to prohibit the use of its model, Claude, for breaking encryption amid growing concerns about vulnerabilities in current cyber security standards.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2240,6 +2364,7 @@
 "date": "2026-12-09T02:14:02Z",
 "summary": "Bosworth joined Facebook in 2006 and has been Meta's chief technology officer since January 2022, having previously led Reality Labs, which he established in 2017.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2252,6 +2377,7 @@
 "date": "2026-12-08T23:40:43Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2267,6 +2393,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [
 "H9"
 ],
@@ -2283,6 +2410,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India",
@@ -2301,6 +2429,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2316,6 +2445,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2331,6 +2461,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2346,6 +2477,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2358,9 +2490,8 @@
 "date": "2026-12-08T07:45:12Z",
 "summary": "Building a website, creating an app, or starting an online business no longer needs a team of experts and a budget that sometimes blows out of proportion. With AI-powered tools from Hostinger, individuals and small businesses can bring their ideas online, start a blog, or even set up a personal AI assistant with fewer technical hurdles-all without having the expertise",
 "query_tags": [],
-"hypotheses": [
-"H7"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -2375,6 +2506,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2390,9 +2522,8 @@
 "talent",
 "india"
 ],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "India",
 "GCC",
@@ -2408,6 +2539,7 @@
 "date": "2026-12-08T03:18:37Z",
 "summary": "The US Supreme Court turned away a challenge on Monday by Intel and Google to a US Patent and Trademark Office policy that has reduced the number of patent-validity reviews conducted by the agency.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -2422,6 +2554,7 @@
 "date": "2026-12-08T03:04:22Z",
 "summary": "The flood of Silicon Valley money into US defense technology companies is setting the stage for a wave of consolidation, with industry executives and investors predicting mergers, acquisitions and startup failures as competition",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -2436,6 +2569,7 @@
 "date": "2026-12-08T02:55:33Z",
 "summary": "The transcript comes days before Nvidia CEO Jensen Huang is due back at Congress for another round of questions about the national security implications of an affair with Alice Huang, an executive who ran a Nvidia customer, Megaspeed, and was suspected by US intelligence of being a spy for China.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Asia",
@@ -2458,7 +2592,8 @@
 "regions": [
 "India",
 "Americas"
-]
+],
+"on_topic": false
 },
 {
 "id": "770a3c0edd4720f7",
@@ -2471,6 +2606,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2483,6 +2619,7 @@
 "date": "2026-12-07T16:20:46Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2495,6 +2632,7 @@
 "date": "2026-12-07T15:10:53Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2507,6 +2645,7 @@
 "date": "2026-12-07T12:10:46Z",
 "summary": "On November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscape, emphasizing themes such as DevSecOps and cybersecurity. Furthermore, YugabyteDB presented Leadership Awards, honoring remarkable achievements in the field a",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -2521,6 +2660,7 @@
 "date": "2026-12-07T07:51:03Z",
 "summary": "With three distinctive colours, a slim aluminium chassis and a vivid OLED display, the HP ProBook 4 G2iS brings a fresh approach to business computing at a competitive price.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2533,9 +2673,8 @@
 "date": "2026-12-07T05:22:21Z",
 "summary": "Bitcoin, the biggest cryptocurrency by market value, was choppy in Asian hours and last up 1% at $46,994 after slumping over the weekend to $40,952.89, its lowest since January 2024. Ether was 1.8% higher at $1,466.25.",
 "query_tags": [],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Asia"
 ]
@@ -2549,6 +2688,7 @@
 "date": "2026-12-07T03:22:54Z",
 "summary": "Facebook and Instagram owner Meta said on Sunday it removed more than 1.5 million Australian teen social media accounts since the country's landmark ban took effect last year.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2561,6 +2701,7 @@
 "date": "2026-12-07T03:00:10Z",
 "summary": "With model capabilities commoditising and the gap between open source and frontier systems narrowing, companies betting their AI strategy on proprietary model access are building on an eroding advantage, he said.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2573,6 +2714,7 @@
 "date": "2026-12-07T02:33:03Z",
 "summary": "Taiwan is cooperating with US authorities investigating possible illegal transshipment of AI servers to China via third countries, its economy ministry said late Sunday,",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Asia",
@@ -2588,6 +2730,7 @@
 "date": "2026-12-07T02:30:09Z",
 "summary": "The potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -2602,10 +2745,8 @@
 "date": "2026-12-07T02:23:24Z",
 "summary": "The rules, effective November 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil - countries the US considers at higher risk of diverting chips to China.",
 "query_tags": [],
-"hypotheses": [
-"H3",
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Asia",
 "Americas"
@@ -2620,6 +2761,7 @@
 "date": "2026-12-07T02:09:33Z",
 "summary": "OpenAI CEO Sam Altman said the US government wants to oversee the work leading artificial intelligence companies are doing on cryptography, according to a podcast posted online Sunday. The shift from the industry's apparent self-regulation comes amid media reports that US intelligence officials have requested a freeze on AI's encryption work as they develop a framework for cooperation with tech co",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -2636,6 +2778,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": [
 "Europe"
@@ -2650,6 +2793,7 @@
 "date": "2026-12-04T14:55:51Z",
 "summary": "Trump said Nvidia's importance to the global technology sector made continuity in its leadership crucial, warning that even a powerful company could lose its position without the right person at the helm.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2665,6 +2809,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2679,6 +2824,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2691,6 +2837,7 @@
 "date": "2026-12-04T06:32:46Z",
 "summary": "OpenAI is falling behind internal targets it set for fourth-quarter revenue, the Wall Street Journal reported on Thursday, citing people familiar with the matter. * The ChatGPT maker",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2703,9 +2850,8 @@
 "date": "2026-12-04T06:10:06Z",
 "summary": "Cryptocurrencies touting protection against quantum-computing threats surged alongside cybersecurity stocks on Friday, as investors searched for winners in a market shake-up sparked by fears that AI advances could crack today's encryption.",
 "query_tags": [],
-"hypotheses": [
-"H1"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -2717,6 +2863,7 @@
 "date": "2026-12-04T05:31:03Z",
 "summary": "Companies could unlock funds for their next phase of automation by using artificial intelligence (AI) to identify and release cash tied up in equipment spending, inventory and unpaid bills, according to a McKinsey report.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2729,6 +2876,7 @@
 "date": "2026-12-04T04:17:45Z",
 "summary": "Charlie Capp could have any phone he wants but instead the 23-year-old has chosen a basic flip phone, joining other young Americans rejecting a high-tech society turbocharged by AI. \"I grew up being addicted to scrolling,\"in a New York park, holding his mobile, which mimics devices from the early 2000s. Capp, who uses a generic TCL Flip 2, said he has also reaped the benefits of using a dumbphone ",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -2743,9 +2891,8 @@
 "date": "2026-12-04T03:22:31Z",
 "summary": "Members of the Trump administration's AI task force on Thursday met with representatives of companies that had signed on to the administration's AI accord to discuss its implementation and set dates for some control milestones, the White House said in a statement.",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Americas"
 ]
@@ -2759,9 +2906,8 @@
 "date": "2026-12-04T03:01:14Z",
 "summary": "AI startup Cognition said on Thursday it has raised more than $3 billion at a $78 billion valuation, more than 60% higher than the $48 billion valuation it secured in September.",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -2773,6 +2919,7 @@
 "date": "2026-12-04T02:52:19Z",
 "summary": "It was in many ways a remarkable grilling of a man whose advanced chips are at the center of artificial intelligence technology that could transform the economy.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2788,6 +2935,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2803,9 +2951,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -2819,6 +2966,7 @@
 "date": "2026-12-03T13:45:37Z",
 "summary": "Nvidia's chief executive Jensen Huang will be questioned publicly by US senators regarding national security issues and chip diversion. Recent closed-door hearings revealed contradictions in testimonies provided by Huang and Nvidia's general counsel. Allegations center around a suspected Chinese spy and the potential illegal transfer of advanced Nvidia chips to China.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Asia",
@@ -2834,6 +2982,7 @@
 "date": "2026-12-03T06:18:08Z",
 "summary": "Artificial intelligence (AI) is expected to affect up to 75 per cent of the business of Indian IT services companies by the end of FY27, with sector growth likely to recover to mid-single digits from FY29 as the impact of AI-led deflation eases, according to a report by HSBC.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -2848,6 +2997,7 @@
 "date": "2026-12-03T04:29:09Z",
 "summary": "US Commerce Secretary Howard Lutnick has agreed to appear before the Senate Banking Committee on December 17 for a closed-door transcribed interview under oath regarding Nvidia chip exports to China. The agreement follows subpoena threats from Committee Chair Tim Scott, though several Republican lawmakers continue demanding a public hearing.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Asia",
@@ -2866,7 +3016,8 @@
 "hypotheses": [],
 "regions": [
 "Americas"
-]
+],
+"on_topic": false
 },
 {
 "id": "1d2ebb6196c8d2ae",
@@ -2880,6 +3031,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India",
@@ -2895,6 +3047,7 @@
 "date": "2026-12-02T18:02:01Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -2909,6 +3062,7 @@
 "date": "2026-12-02T11:00:00Z",
 "summary": "At Sibos 2026, BankiFi reveals how banks can solve mid-corporate operational complexity and win relationship primacy beyond traditional banking.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2924,6 +3078,7 @@
 "platform",
 "europe"
 ],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
@@ -2943,6 +3098,7 @@
 "platform",
 "europe"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -2957,12 +3113,29 @@
 "query_tags": [
 "market"
 ],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
 "regions": [
 "Europe"
 ]
+},
+{
+"id": "57dc97732193c82e",
+"source": "Google News",
+"kind": "news",
+"title": "Uphold acquires DLT Finance to help banks bring assets onchain under regulation - Invezz",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGlPYTJwbGZNRWpPZkZYSlQ0ZFdKSWp6U3Z6Z2JBaUxtekUxU0Y2SUlveVgwN3hZNGhxNG1FMFB5V04tZGdpQXZ5NExJVDQtTjQzRU9aMW10aWVvNEJZYkh3UDAtaWcwbTVqSG5BZE1NcjFRaU9Rdm5xejZGbk9xendOWFpHNG1LYjhpX2J0aXVnMHplSW9vSXM1YzNZYTNnUHVDbXNzWG1wbWp6Tm8zTGd4NnZ4Zw?oc=5",
+"date": "2026-12-01T14:48:09Z",
+"summary": "Uphold acquires DLT Finance to help banks bring assets onchain under regulation &nbsp;&nbsp; Invezz",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
 },
 {
 "id": "f60f22fd91c85f83",
@@ -2973,6 +3146,7 @@
 "date": "2026-12-01T11:00:00Z",
 "summary": "In this interview, Visa's Mathieu Altwegg explores how payments and commerce are becoming more programmable, and what this could mean for consumers, businesses and financial institutions.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -2987,6 +3161,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3001,6 +3176,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3015,6 +3191,23 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "6774eff6361e901b",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena wins Silver Medal for PF Trade AI innovation - scanx.trade",
+"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU1h1SUlKOFR0Y000cUE5aDBUd0FXYS1TcThrRXM2OEFCbGNLclotaFdhTzFyb0YySlhIRDhMTHV4bG53YzhfWjhUWDlVZjlxTjRPQmluREhrZVRJTDU1WmdRMUV2SDFIS3BNWVBpSVdUXzlCSlR1YkdDMzViRTRDcWtZTFcySS1xV0NXaDVWWTJaSUJPZDBKa1dBdFFKNmh0QnBoSm1zTzhzUElPWlVldS1mNVNxWE1Od2tISg?oc=5",
+"date": "2026-12-01T05:35:56Z",
+"summary": "Intellect Design Arena wins Silver Medal for PF Trade AI innovation &nbsp;&nbsp; scanx.trade",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3030,6 +3223,7 @@
 "platform",
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3042,9 +3236,39 @@
 "date": "2026-11-30T16:22:52Z",
 "summary": "",
 "query_tags": [],
-"hypotheses": [
-"H7"
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "7d7fba003728c338",
+"source": "Google News",
+"kind": "news",
+"title": "Europe\u2019s Only Crypto ETF, BBIT, Now Live with AMINA as Sole Qualified Custodian - Business Wire",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWmJMNUNnb0ZjeDRJLXRsbXprMGtMbnJ2X2pMVkw2ZVAwaEZ5eDVTRE9nb2ZORUdzekcxM215YVNqNUllOVQ5dDF3VUVfTVhiSVg2aC1DY21PcTBULVlfOEkwYTVrS0pUd0dZdFJtTFJ1cElPc29oRV9OZGcxcEJYc0tKM1RiaVhIWUxNZVhlV05pcjlOYkQ2ZVp0YldOandaelB4YnZneVdaNDR3RmJXYVNMRWROSThrY0cyUFZtdTg0SUFXN3FpbkJmdFRKdw?oc=5",
+"date": "2026-11-30T10:03:00Z",
+"summary": "Europe\u2019s Only Crypto ETF, BBIT, Now Live with AMINA as Sole Qualified Custodian &nbsp;&nbsp; Business Wire",
+"query_tags": [
+"platform",
+"europe"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "fd5e30c2351dde90",
+"source": "Hacker News",
+"kind": "forum",
+"title": "David Fincher Says A.I. Isn't \"Hurting Cinema,\" Defends Its Use in 'Cliff Booth'",
+"url": "https://theplaylist.net/david-fincher-cliff-booth-ai-hurting-cinema-controversy-20261128/",
+"date": "2026-11-28T22:13:46Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -3056,6 +3280,7 @@
 "date": "2026-11-28T17:44:08Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3071,10 +3296,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H3",
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -3091,6 +3314,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3105,6 +3329,20 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "a6af788391056979",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Show HN: Slate, a C to Rust Transpiler for multiple targets",
+"url": "https://github.com/takashiidobe/slate",
+"date": "2026-11-26T14:15:40Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3121,7 +3359,8 @@
 "india"
 ],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "921cb09f3f60ec25",
@@ -3135,6 +3374,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3150,6 +3390,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3165,6 +3406,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -3183,7 +3425,8 @@
 "india"
 ],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "d745aeb2c6b0a015",
@@ -3196,6 +3439,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3210,6 +3454,7 @@
 "query_tags": [
 "company"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3225,6 +3470,7 @@
 "platform",
 "europe"
 ],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
@@ -3244,8 +3490,27 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "4287e532122c8f3a",
+"source": "Google News",
+"kind": "news",
+"title": "India's white-collar jobs outlook 2027: 1.38 crore openings, hottest sectors and cities - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxORWRnbEN3YzZjazI3SnZWeFRLdmNOQjR0b3hzVFR4b1ZBZ2lheUhEVExNem5qZEFjR0pWM2k4bWI4YzJTVWJOVnRnYlVyeHE0ekNlWHlTSnZPNGoxSHVhTXFyZDd1WlRUVl8zMFVyTV9GdjlmSXBpWjVoRG1LcUtwWng2bTZtbGN6V1c4T3RvQ3RXUFEwOWVFTVhGSlVzUl9zUlNFTTR0b0tEZTBpWXp6di1iQ1kyLWNFQmppdUVoWEVwRWlYNERMeHY3aXEtbE5uWnA4V2U4RUFaMVZudURXZWE4enpNcXlvcDlHaUNVdjZQSlFmVHVlRzVTWnYtRi1NLThFQm5qdXMzT2QzNDhfM2V5LW1hcjdwT1dHVFQtdTBJUFVNWkk4d2ZMemNYa0ZRUzZuVzkxU3ZoVHA4eVd2QzR5MXVGQVF2VDJB?oc=5",
+"date": "2026-11-24T08:00:00Z",
+"summary": "India's white-collar jobs outlook 2027: 1.38 crore openings, hottest sectors and cities &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
 },
 {
 "id": "6d886daaa0d8cfb4",
@@ -3258,9 +3523,8 @@
 "query_tags": [
 "market"
 ],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -3275,6 +3539,7 @@
 "talent",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [
 "H9"
 ],
@@ -3294,6 +3559,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3306,6 +3572,7 @@
 "date": "2026-11-23T11:07:29Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3321,6 +3588,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [
 "H3",
 "H6"
@@ -3341,6 +3609,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3353,6 +3622,7 @@
 "date": "2026-11-21T10:20:04Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3368,6 +3638,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3383,6 +3654,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3395,6 +3667,7 @@
 "date": "2026-11-20T19:58:11Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3409,6 +3682,7 @@
 "query_tags": [
 "gcc"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3424,6 +3698,7 @@
 "platform",
 "europe"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3438,6 +3713,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3450,6 +3726,7 @@
 "date": "2026-11-19T15:00:00Z",
 "summary": "In this Sibos interview, ACI Worldwide's Bridget Hall discusses the progress of instant payments and AI modernisation, following a session talk.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3462,6 +3739,7 @@
 "date": "2026-11-19T13:46:49Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3474,6 +3752,7 @@
 "date": "2026-11-19T13:21:20Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3486,6 +3765,23 @@
 "date": "2026-11-19T08:01:05Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "19b3cbf3bea12ebb",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena wins two Datos Insights wealth management awards - scanx.trade",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXkwS1QwR3dOM0dkalJJNUpVQkRDeHotaUV5dEtVWDg3d3J3bzExX3dWampiY3F0dWZzQmNsNlRIVGJDb0Q5dUJ3QkxvYnRtR29aR2hYNGhKZFBZUU0yMTlmeXphcW1uZ2dMWFMya0Q5QkZ5NnN0WE9JQmtTQzhNXy14Vmk4VXJEX1lQeEZuRkZhNHlyLUVRWDRfSUdiZ215Qm1NMk1YekFJWTh4TlRKSnZOclp4RkY2MVZvcml3?oc=5",
+"date": "2026-11-19T08:00:00Z",
+"summary": "Intellect Design Arena wins two Datos Insights wealth management awards &nbsp;&nbsp; scanx.trade",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3501,10 +3797,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H3",
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -3518,6 +3812,7 @@
 "date": "2026-11-18T13:00:00Z",
 "summary": "In this interview, Paymentology's Jeff Parker discusses the demand for and management of stablecoin-linked cards.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3530,6 +3825,7 @@
 "date": "2026-11-18T13:00:00Z",
 "summary": "In this interview, Mastercard's Linda Kirkpatrick discusses the impact of trust on the AI conversation, and how, across decades in her role, she has witnessed the industry change.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3545,12 +3841,28 @@
 "platform",
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
 "regions": [
 "Asia"
 ]
+},
+{
+"id": "fb807bf8e321b752",
+"source": "Google News",
+"kind": "news",
+"title": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI - TechTarget",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1VnbzUxY1dNTVQ1X2VxODhWbmdEV0llUDBWWmFONF9JT0hjWmh1LTBtRGcxTzJTWllYM09PbU1TYVlaOC16UGZpaXpmUHIyZDBhTnI3bk10elVxbjR5dnFjSGx0NW5aUnlhTVNjemxPX3ZKMTBUeGw4Vjk3eEI1SlFodmpNSGhwLVpUWU9ndFVrYWJwdTNOYW54ME40UHRjalh0ZjFfMlY1d0k?oc=5",
+"date": "2026-11-18T08:00:00Z",
+"summary": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI &nbsp;&nbsp; TechTarget",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
 },
 {
 "id": "9178e9b90c9b915d",
@@ -3569,19 +3881,19 @@
 ],
 "regions": [
 "GCC"
-]
+],
+"on_topic": true
 },
 {
-"id": "fb807bf8e321b752",
-"source": "Google News",
-"kind": "news",
-"title": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI - TechTarget",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1VnbzUxY1dNTVQ1X2VxODhWbmdEV0llUDBWWmFONF9JT0hjWmh1LTBtRGcxTzJTWllYM09PbU1TYVlaOC16UGZpaXpmUHIyZDBhTnI3bk10elVxbjR5dnFjSGx0NW5aUnlhTVNjemxPX3ZKMTBUeGw4Vjk3eEI1SlFodmpNSGhwLVpUWU9ndFVrYWJwdTNOYW54ME40UHRjalh0ZjFfMlY1d0k?oc=5",
-"date": "2026-11-18T08:00:00Z",
-"summary": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI &nbsp;&nbsp; TechTarget",
-"query_tags": [
-"codification"
-],
+"id": "91be7da4a81b2a5b",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Chainguard announces a self-serve free plan",
+"url": "https://www.chainguard.dev/unchained/chainguard-is-now-self-serve-and-free-to-start",
+"date": "2026-11-17T19:36:30Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3594,6 +3906,7 @@
 "date": "2026-11-17T12:03:39Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3609,6 +3922,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3624,6 +3938,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3638,6 +3953,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3653,6 +3969,7 @@
 "talent",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
@@ -3660,6 +3977,19 @@
 "GCC",
 "Americas"
 ]
+},
+{
+"id": "ba23f37396b72b12",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Italian court places Revolut under supervision over money laundering",
+"url": "https://www.fstech.co.uk/fst/Italian_Court_Places_Revolut_Under_Supervision_Over_Money_Laundering.php",
+"date": "2026-11-16T10:01:11Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
 },
 {
 "id": "f7892c1b6e684103",
@@ -3673,6 +4003,23 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "06f9f077c43c05d5",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena wins three Euromoney Transaction Banking awards - scanx.trade",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMzBxV2ZwUTJ4dkliYVhKaHJNRkFJTWFSZEZwREVBUG50ZERWVmI4RU5HX2FPaURIa3ZUWEdWZVhEWk5nUDRPZEpQdU5DZG1KREpiSldkdzFrSEVBa1BpbHRDTGNZMDdwWm9Cd01VWGVPVDdQcWMwd0ZMdkRJbUk3cU9Rc3ZHSjdSYUIxQURrNHFHTy1EZTNHbWg5TGNuTU5vcjQxWTFnRDJXdWs4TmpnY3VkVVAtakMzNG1LMFcweGp5d0N2T0E?oc=5",
+"date": "2026-11-15T08:00:00Z",
+"summary": "Intellect Design Arena wins three Euromoney Transaction Banking awards &nbsp;&nbsp; scanx.trade",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3685,6 +4032,7 @@
 "date": "2026-11-13T12:00:39Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3699,6 +4047,33 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "9058c841b79b6305",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Free Fitchecks \u2013 Fitmaxxing App",
+"url": "https://apps.apple.com/redeem/?ctx=offercodes&id=6826834829&code=LAUNCH",
+"date": "2026-11-12T12:33:00Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "4e951a41811c00e9",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
+"url": "https://www.counselhealth.com/newsroom/oura-to-acquire-counsel-health-advancing-vision-for-more-connected-personalized-healthcare",
+"date": "2026-11-12T12:06:06Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3711,6 +4086,25 @@
 "date": "2026-11-12T11:00:00Z",
 "summary": "In this interview, Samantha Emery and Harrington Starr's Nadia Edwards-Dashti, describe findings from their recent report into the impact of AI on financial inclusion.",
 "query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "bd221a071456e79b",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena to participate in Avendus Spark INDX on Nov 18 - scanx.trade",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGhWYW1kc09MTnQzYnJzRlJsZm50V19UT25EYTVJTExMUno5SGVDZWtGd1dBNnpDUHhFcVNGM2dzOUkzT1R0d3Nsb2Z0Y3hZVGY5RFVob3BObTJXV1NOY0FhaTR4QmhjNTgtUU9xTVNockl6U2E4T1NrTDQ5dXpIcXZIMURCNEtLbnpJRHdKVURtVzhMMy1tQWZ5ek8xQnRWcUc0X2ZHekpuUk9aUjdmT01ZSTdRWjl2?oc=5",
+"date": "2026-11-12T08:00:00Z",
+"summary": "Intellect Design Arena to participate in Avendus Spark INDX on Nov 18 &nbsp;&nbsp; scanx.trade",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -3728,6 +4122,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3740,8 +4135,26 @@
 "date": "2026-11-12T08:00:00Z",
 "summary": "2027 Banking and Capital Markets Outlook &nbsp;&nbsp; Deloitte",
 "query_tags": [
-"ai"
+"talent",
+"india"
 ],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "6e4d98d82034c9e9",
+"source": "Google News",
+"kind": "news",
+"title": "2027 Insurance Outlook - Deloitte",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUEFOcV9LTjRJYU40TnBFQlI4aDZXTXYtSzhBeEpTTVJEMHNmTlNVTC01d0NZNG5ERHpLWWNVYWRoZmlHb2RPdlhwN2VudWVYUnBJeEd6TGR3eVpybnU4Yng3MzZBN1hvQWdIRDFXYTVoMTVKYmh4a3E0Z2F2R1Z4QS1rbXd5WmJoeHozV3c3b3pUZ0ZOWmRGUk5yZWQxWldOS1dOQWdpa1hlanp5VUJfcU1PTjJtZXdnRjc0S2puMjZPc3pLR3FaS0tDQm94WE5RM1E?oc=5",
+"date": "2026-11-12T08:00:00Z",
+"summary": "2027 Insurance Outlook &nbsp;&nbsp; Deloitte",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3754,6 +4167,7 @@
 "date": "2026-11-11T17:11:56Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3769,6 +4183,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3781,6 +4196,7 @@
 "date": "2026-11-10T11:00:00Z",
 "summary": "At Sibos 2026, ACI Worldwide\u2019s Rachel Hunt reveals how banks can simplify payment modernisation and build a solid data foundation for AI.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3793,6 +4209,7 @@
 "date": "2026-11-09T11:00:00Z",
 "summary": "In this interview, Mastercard's Greg Ulrich discusses the nuances of building a trust framework for enabling secure AI-led transactions.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3808,6 +4225,7 @@
 "talent",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -3822,6 +4240,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3836,6 +4255,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3852,7 +4272,8 @@
 "india"
 ],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "806588f676321e14",
@@ -3867,7 +4288,8 @@
 "india"
 ],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "15b0e01312a67ca0",
@@ -3878,6 +4300,20 @@
 "date": "2026-11-06T21:15:58Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f6414d11e2130d7a",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Show HN: Jev vs. OpenAI Decision vs. Small Financial World Models: FinBench [video]",
+"url": "https://www.youtube.com/watch?v=UN1LIF01uHQ",
+"date": "2026-11-06T16:54:21Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3890,6 +4326,7 @@
 "date": "2026-11-06T13:00:00Z",
 "summary": "In this interview, GlobalData's Phoebe Hodgson comments on the market reaction and implications to the Binance hack.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3902,6 +4339,7 @@
 "date": "2026-11-06T11:00:00Z",
 "summary": "At Sibos 2026, Mastercard\u2019s Marc Pettican talks about how advanced data analytics and AI can unlock working capital and early payment discounts.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3916,9 +4354,8 @@
 "query_tags": [
 "market"
 ],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Americas"
 ]
@@ -3934,9 +4371,8 @@
 "query_tags": [
 "codification"
 ],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -3953,6 +4389,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3967,6 +4404,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3981,6 +4419,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -3995,6 +4434,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4007,6 +4447,7 @@
 "date": "2026-11-04T15:00:00Z",
 "summary": "At Sibos 2026, Quant and Murex discuss the barriers affecting institutional adoption of digital assets and overcoming fragmentation when integrating digital assets with money, liquidity, risk, and existing operating models.",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H1"
 ],
@@ -4021,6 +4462,7 @@
 "date": "2026-11-04T12:14:23Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4035,6 +4477,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4049,6 +4492,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4063,6 +4507,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4077,6 +4522,7 @@
 "query_tags": [
 "gcc"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4089,6 +4535,7 @@
 "date": "2026-11-03T15:00:00Z",
 "summary": "At Sibos 2026, AWS and HCLTech discuss the ways that autonomous AI and robust governance will transform banking and future payments.",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -4103,6 +4550,7 @@
 "date": "2026-11-03T13:36:47Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4118,6 +4566,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4132,6 +4581,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4146,9 +4596,8 @@
 "query_tags": [
 "ai"
 ],
-"hypotheses": [
-"H7"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -4162,6 +4611,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4176,6 +4626,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4190,6 +4641,7 @@
 "query_tags": [
 "gcc"
 ],
+"on_topic": true,
 "hypotheses": [
 "H4",
 "H6"
@@ -4207,6 +4659,7 @@
 "date": "2026-11-03T03:59:46Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H2"
 ],
@@ -4221,6 +4674,7 @@
 "date": "2026-11-02T17:16:01Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4233,6 +4687,7 @@
 "date": "2026-11-02T17:05:25Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4245,9 +4700,23 @@
 "date": "2026-11-02T15:43:51Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H7"
 ],
+"regions": []
+},
+{
+"id": "ac43c24f7b2a55be",
+"source": "Hacker News",
+"kind": "forum",
+"title": "What the Menopause Pathway Predicts for Biotech Innovation",
+"url": "https://femtechledger.substack.com/p/fit-friction-or-force-what-the-menopause",
+"date": "2026-11-02T15:37:57Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -4262,6 +4731,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4277,6 +4747,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India",
@@ -4294,6 +4765,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4306,6 +4778,7 @@
 "date": "2026-10-31T08:36:25Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4321,9 +4794,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Americas"
 ]
@@ -4339,6 +4811,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -4356,6 +4829,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4371,21 +4845,7 @@
 "benchmark",
 "india"
 ],
-"hypotheses": [],
-"regions": []
-},
-{
-"id": "061a50a1b965eac5",
-"source": "Google News",
-"kind": "news",
-"title": "Intellect Design Arena Schedules Q2 FY27 Call for October 30 - Multibagg AI",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWhNcHlwX2ZLUjdzUG9jREx6elpPcmVHc2thNFVrcFFSRnBncnNjVjBycXBSNU9fS0RWcFItWE0zdUswT1Jmc0M2OUlnamNPYXF4RE5yUExacUhTdzJfc2prWXVGT0F4TDVZVkRSaU1MdGt6Tk5vSUFWSFhIV0pPcGJOcmFIcDBiaUxnb1BDN3hpbnowZnU1QzNiVERacS1rcFkzRDZzUQ?oc=5",
-"date": "2026-10-30T07:00:00Z",
-"summary": "Intellect Design Arena Schedules Q2 FY27 Call for October 30 &nbsp;&nbsp; Multibagg AI",
-"query_tags": [
-"benchmark",
-"india"
-],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4400,9 +4860,8 @@
 "query_tags": [
 "ai"
 ],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe"
 ]
@@ -4418,6 +4877,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": true,
 "hypotheses": [
 "H9"
 ],
@@ -4434,6 +4894,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
@@ -4441,6 +4902,22 @@
 "Europe",
 "Asia"
 ]
+},
+{
+"id": "061a50a1b965eac5",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena Schedules Q2 FY27 Call for October 30 - Multibagg AI",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWhNcHlwX2ZLUjdzUG9jREx6elpPcmVHc2thNFVrcFFSRnBncnNjVjBycXBSNU9fS0RWcFItWE0zdUswT1Jmc0M2OUlnamNPYXF4RE5yUExacUhTdzJfc2prWXVGT0F4TDVZVkRSaU1MdGt6Tk5vSUFWSFhIV0pPcGJOcmFIcDBiaUxnb1BDN3hpbnowZnU1QzNiVERacS1rcFkzRDZzUQ?oc=5",
+"date": "2026-10-30T07:00:00Z",
+"summary": "Intellect Design Arena Schedules Q2 FY27 Call for October 30 &nbsp;&nbsp; Multibagg AI",
+"query_tags": [
+"benchmark",
+"india"
+],
+"hypotheses": [],
+"regions": [],
+"on_topic": true
 },
 {
 "id": "513dd0e1b468ef40",
@@ -4451,6 +4928,7 @@
 "date": "2026-10-29T17:49:55Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4466,6 +4944,7 @@
 "talent",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -4482,9 +4961,8 @@
 "query_tags": [
 "market"
 ],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -4498,6 +4976,7 @@
 "query_tags": [
 "gcc"
 ],
+"on_topic": true,
 "hypotheses": [
 "H3",
 "H4"
@@ -4518,6 +4997,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Europe",
@@ -4535,6 +5015,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4550,6 +5031,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4564,10 +5046,8 @@
 "query_tags": [
 "market"
 ],
-"hypotheses": [
-"H6",
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe",
 "Asia"
@@ -4584,6 +5064,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4598,6 +5079,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4612,6 +5094,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4627,6 +5110,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4642,6 +5126,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -4658,6 +5143,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4670,6 +5156,7 @@
 "date": "2026-10-26T20:29:10Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4684,6 +5171,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4696,6 +5184,7 @@
 "date": "2026-10-25T19:50:01Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4711,6 +5200,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4725,6 +5215,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4739,6 +5230,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": true,
 "hypotheses": [
 "H2",
 "H3"
@@ -4756,6 +5248,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4770,6 +5263,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -4786,6 +5280,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4801,6 +5296,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Asia"
@@ -4815,6 +5311,7 @@
 "date": "2026-10-20T18:01:22Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4827,9 +5324,8 @@
 "date": "2026-10-20T14:16:55Z",
 "summary": "",
 "query_tags": [],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -4844,9 +5340,8 @@
 "platform",
 "europe"
 ],
-"hypotheses": [
-"H3"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -4858,6 +5353,7 @@
 "date": "2026-10-20T02:55:31Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4870,6 +5366,7 @@
 "date": "2026-10-19T08:06:45Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4884,6 +5381,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4898,6 +5396,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4910,6 +5409,7 @@
 "date": "2026-10-17T21:15:52Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4924,6 +5424,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4938,6 +5439,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4952,6 +5454,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -4964,6 +5467,7 @@
 "date": "2026-10-15T16:39:43Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4979,6 +5483,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -4993,6 +5498,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -5009,6 +5515,20 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "248ccd79e7f92421",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Auditory processing strategies in humans and zebra finches",
+"url": "https://www.nature.com/articles/s42003-026-11035-9",
+"date": "2026-10-14T19:55:04Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5024,6 +5544,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5038,6 +5559,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5050,6 +5572,7 @@
 "date": "2026-10-13T16:55:21Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5062,6 +5585,7 @@
 "date": "2026-10-13T15:33:19Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H6"
 ],
@@ -5081,6 +5605,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5095,6 +5620,20 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "885d93652d1ea4ad",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Rare Git Hashes",
+"url": "https://engineering.finchlegal.com/blog/rare-git-hashes",
+"date": "2026-10-09T22:38:17Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5110,6 +5649,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -5127,6 +5667,25 @@
 "talent",
 "india"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "17f80c52468f82c2",
+"source": "Google News",
+"kind": "news",
+"title": "AI crowds out fresh grads at Wall Street tech hubs in India - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejFTd2w0LTdYY08wOGhIVHRmN3V3Q1E0dnV0MTZJVkwxSE95N2t0N2dScExmcEtQZ0xzVTUzQWN6a1RuYmpNY2tfakpCb2ZyQnYyZXlIWTBrcnBjbl9QOUdjVkZ1RVN6eGcyeHlpRFpJODdacWh3M0c2X1pqZGg5Vmc3dkRsM0hReXV0VzFaYVhubEFabV9HTV92SjZqUjVIM3hnZXhnUkM2S1ZXTmt0dmJ4bjdyRTFDRFc0anF0SlFhaEdsalFyVWdXNUFZcnBBR1g3MjAyRE42Z9IB3wFBVV95cUxNaFBoa1lobVlCV09CU1ZwOTd0WHNaVk1nM1JQSGZqVkFUeC02eXFUdkFjSWt0dWx4RVVDMUwtTmlCWnQ0eUFST0xPUXBMLUFTbVRET0NsYVhseGR3RXJJXzhoUnlER3pNa19XVnVoRnQ2U3FsUjNuZ1o2UWJwb0pROXpUTUd2MEJMZjh5TzVWSVljcFFiQUthNkRiT1pseGF4aFZwbS1mVjhqQkRfczNPWnU5eURzd1U0OE1McHc5M3cwMHhzNk5iamsxX2VaUDJsWVhNbWNYZG1YaGpQNXln?oc=5",
+"date": "2026-10-08T07:00:00Z",
+"summary": "AI crowds out fresh grads at Wall Street tech hubs in India &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -5143,6 +5702,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5157,7 +5717,25 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
+"regions": []
+},
+{
+"id": "a65f3d5620442662",
+"source": "Google News",
+"kind": "news",
+"title": "Barq Group signs landmark deal with Beyon bringing Beyon Money into a broader hero fintech platform - Zawya",
+"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYXJVQUV1SUlVUVpLU3c2TmVYY2U0VUpUZ1RxemRlejh0VmVOQm9fckxYYWN1MFNTZ0VPc2pmb3Z2ZnBnVlJma1ZQNDFCNGhvNEZ3YWMtV0ltVTFWcWVtTmMwZzgwck1mdVJDVTAwRGtvbnVqQmxaeTRCVXY0dTBIN1FiR2FvM3NCNFhaaXk3Ym1TODhZOWJJeXFPX1RnX1ZQYzlFWWNudkk2LVA0X0RQclNjYk05UjR2WHFCYXhWWUZ6Sk9TNEV3WFhwUE5qY0VNUEQ4dGJJeUJDUTljaC10UHNjcnk2X2trUjdrRVVtM1FjblE?oc=5",
+"date": "2026-10-07T07:00:00Z",
+"summary": "Barq Group signs landmark deal with Beyon bringing Beyon Money into a broader hero fintech platform &nbsp;&nbsp; Zawya",
+"query_tags": [
+"gcc"
+],
+"on_topic": true,
+"hypotheses": [
+"H3"
+],
 "regions": []
 },
 {
@@ -5171,6 +5749,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5185,6 +5764,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5199,6 +5779,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5213,6 +5794,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5227,6 +5809,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5241,6 +5824,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5255,9 +5839,8 @@
 "query_tags": [
 "codification"
 ],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Asia"
 ]
@@ -5273,6 +5856,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5287,6 +5871,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5299,6 +5884,7 @@
 "date": "2026-10-02T03:18:11Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5313,6 +5899,7 @@
 "query_tags": [
 "company"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5327,6 +5914,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5341,6 +5929,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India",
@@ -5356,6 +5945,7 @@
 "date": "2026-10-01T01:21:14Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5370,6 +5960,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5382,6 +5973,7 @@
 "date": "2026-09-30T12:00:28Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5396,6 +5988,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5410,8 +6003,27 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "29da70f6a7022fd1",
+"source": "Google News",
+"kind": "news",
+"title": "Indian family offices ramp up CXO hiring to build institutional capabilities - Livemint",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1lMSEFUbDJyX3hQOEpQcW92SkZtbXQxVWszZ2ItelRwQl9wR3NrWlI1WEM3SnRFbFB4NVNBZGMtMmJFRGlMTFNBSTVDemNOQ2RqQ3lXNFQ4ckcxXzd2bkhmejFidnlta3VUYVptLVM1a2IwU0ZEU0pvYmFORkVOckJqbDd3NXBHS2tkZFBjUnJwZmdSOXp1RmZRck5INlZUR294R29hQk5odFl4Y2tmQi15dkVneXVmYzNXRmVKeEpZQdIBxwFBVV95cUxPRklxTHo3TlNSV0diT2R0cHQ3bGlPdkR2dldpcE9SY1dMc0Q1SlBJV1Z2ZXE5Zko1akpJbkJjbFZaUElSZERPWkVSQmd0aDZBcUpCZmwtRTU0TEdfbU1BZmtIXzFGSmFmVFA1QmI4Mkd4a1liMy0zaWdoZ2ZWN094eDhOYzgyUU12Ty11QV9LQ0ZDSW1QTEt1SGM5aFgzUDNpTS1OOHo0TER2dDhtUXl5S285V19GY3ZKcUxINFRIZ0NjakFZUEVB?oc=5",
+"date": "2026-09-29T07:00:00Z",
+"summary": "Indian family offices ramp up CXO hiring to build institutional capabilities &nbsp;&nbsp; Livemint",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
 },
 {
 "id": "ed7bd86c00362733",
@@ -5424,6 +6036,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5436,8 +6049,24 @@
 "date": "2026-09-28T17:34:36Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "62218acbe5b64ed0",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Fitch Ratings' U.S. Private Credit Default Rate Rose to 6.3% in August 2026",
+"url": "https://www.fitchratings.com/research/corporate-finance/fitch-ratings-us-private-credit-default-rate-rose-to-6-3-in-august-2026-14-09-2026",
+"date": "2026-09-28T10:14:18Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
 },
 {
 "id": "1e616e09eeafe7ad",
@@ -5450,6 +6079,7 @@
 "query_tags": [
 "company"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5464,6 +6094,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5478,6 +6109,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5492,6 +6124,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5506,6 +6139,25 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "76876ab6c2bc21d2",
+"source": "Google News",
+"kind": "news",
+"title": "Axis Bank to increase campus hiring to 12,500 as workforce shrinks by over 3,100 - People Matters - HR News",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWUpaM3VvUXJZeEgxOU1Bc2U2dmtJSHZseVdsME56RnhYMEtYT1JUcFE3a2pYMUFFa3Y2THl0d2RESFZnSUF2bEZFYXBXQkFhZmluV3JxN2s5am1xUnlVR29ob2UybjJQWmZhQVU5aW9WQS0zaEVyaWt3WjFHcC1vWWtlcWpqLW5jWkZBN3RENjQ4U24wYllPdHpWa0FUNzYwUE96cTlvQmVEdmxXaE4wMmc1cExzVTZPX1RQenZpc1c1MWg2T0tYVUF2RzU0a1A1SW5zUTNGVmhSUzJl?oc=5",
+"date": "2026-09-27T07:00:00Z",
+"summary": "Axis Bank to increase campus hiring to 12,500 as workforce shrinks by over 3,100 &nbsp;&nbsp; People Matters - HR News",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -5526,24 +6178,8 @@
 "hypotheses": [
 "H3"
 ],
-"regions": []
-},
-{
-"id": "76876ab6c2bc21d2",
-"source": "Google News",
-"kind": "news",
-"title": "Axis Bank to increase campus hiring to 12,500 as workforce shrinks by over 3,100 - People Matters - HR News",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWUpaM3VvUXJZeEgxOU1Bc2U2dmtJSHZseVdsME56RnhYMEtYT1JUcFE3a2pYMUFFa3Y2THl0d2RESFZnSUF2bEZFYXBXQkFhZmluV3JxN2s5am1xUnlVR29ob2UybjJQWmZhQVU5aW9WQS0zaEVyaWt3WjFHcC1vWWtlcWpqLW5jWkZBN3RENjQ4U24wYllPdHpWa0FUNzYwUE96cTlvQmVEdmxXaE4wMmc1cExzVTZPX1RQenZpc1c1MWg2T0tYVUF2RzU0a1A1SW5zUTNGVmhSUzJl?oc=5",
-"date": "2026-09-27T07:00:00Z",
-"summary": "Axis Bank to increase campus hiring to 12,500 as workforce shrinks by over 3,100 &nbsp;&nbsp; People Matters - HR News",
-"query_tags": [
-"talent",
-"india"
-],
-"hypotheses": [],
-"regions": [
-"Americas"
-]
+"regions": [],
+"on_topic": true
 },
 {
 "id": "90adc4eec5975661",
@@ -5556,6 +6192,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5568,6 +6205,7 @@
 "date": "2026-09-25T12:52:08Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5583,6 +6221,7 @@
 "platform",
 "europe"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5598,6 +6237,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -5614,6 +6254,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": true,
 "hypotheses": [
 "H2"
 ],
@@ -5628,6 +6269,7 @@
 "date": "2026-09-24T14:36:03Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5642,6 +6284,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5656,6 +6299,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5669,7 +6313,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "b73fef1b8cc9e43f",
@@ -5680,6 +6325,7 @@
 "date": "2026-09-23T12:28:40Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5694,6 +6340,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [
 "H3"
 ],
@@ -5710,6 +6357,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [
 "H3"
 ],
@@ -5727,6 +6375,7 @@
 "benchmark",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5742,6 +6391,7 @@
 "talent",
 "india"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -5756,6 +6406,7 @@
 "date": "2026-09-22T13:00:49Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5770,6 +6421,7 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5784,6 +6436,7 @@
 "query_tags": [
 "market"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -5798,6 +6451,7 @@
 "query_tags": [
 "gcc"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "GCC"
@@ -5812,6 +6466,37 @@
 "date": "2026-09-21T12:36:26Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "8b9959cb0e9fbea2",
+"source": "Google News",
+"kind": "news",
+"title": "Romania\u2019s Libra Bank scales agentic testing - QA Financial",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93TkpjTXM2eGZsUlZKTWlUTUhKanVoOEExOW5weWtLa3hteURWMldObWY1NVNZYkpKV3BQOU4wSzdJYlpmQUc1cUNaMWJSajVwSnF1Rmw5em43MFc4QkJZSS1jbWVMNVhKdVJuTWhRWm9MS0Z0OXZ3?oc=5",
+"date": "2026-09-21T07:00:00Z",
+"summary": "Romania\u2019s Libra Bank scales agentic testing &nbsp;&nbsp; QA Financial",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "5c50f0dbdf266613",
+"source": "Google News",
+"kind": "news",
+"title": "Paymob raises $35m to fuel MENA payments growth - FinTech Global",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYVljdWozWUZZUTNuLUtCUFl4V2NiS2V0aW5YMlVsMWt4cjlQM2x2SWNzOGJNcW81NXNmbWthS3c1U0d3RUxEdDdEMmNoZDhhTlFESHdQUkdvN1NPMXV3c0RFTUhYMTlmLVBGNTBfQk5NLUt5S2Q0cmpyc0FaNDlkMl8wUm14Q3Ry?oc=5",
+"date": "2026-09-21T07:00:00Z",
+"summary": "Paymob raises $35m to fuel MENA payments growth &nbsp;&nbsp; FinTech Global",
+"query_tags": [
+"gcc"
+],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5828,35 +6513,8 @@
 "europe"
 ],
 "hypotheses": [],
-"regions": []
-},
-{
-"id": "8b9959cb0e9fbea2",
-"source": "Google News",
-"kind": "news",
-"title": "Romania\u2019s Libra Bank scales agentic testing - QA Financial",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93TkpjTXM2eGZsUlZKTWlUTUhKanVoOEExOW5weWtLa3hteURWMldObWY1NVNZYkpKV3BQOU4wSzdJYlpmQUc1cUNaMWJSajVwSnF1Rmw5em43MFc4QkJZSS1jbWVMNVhKdVJuTWhRWm9MS0Z0OXZ3?oc=5",
-"date": "2026-09-21T07:00:00Z",
-"summary": "Romania\u2019s Libra Bank scales agentic testing &nbsp;&nbsp; QA Financial",
-"query_tags": [
-"codification"
-],
-"hypotheses": [],
-"regions": []
-},
-{
-"id": "5c50f0dbdf266613",
-"source": "Google News",
-"kind": "news",
-"title": "Paymob raises $35m to fuel MENA payments growth - FinTech Global",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYVljdWozWUZZUTNuLUtCUFl4V2NiS2V0aW5YMlVsMWt4cjlQM2x2SWNzOGJNcW81NXNmbWthS3c1U0d3RUxEdDdEMmNoZDhhTlFESHdQUkdvN1NPMXV3c0RFTUhYMTlmLVBGNTBfQk5NLUt5S2Q0cmpyc0FaNDlkMl8wUm14Q3Ry?oc=5",
-"date": "2026-09-21T07:00:00Z",
-"summary": "Paymob raises $35m to fuel MENA payments growth &nbsp;&nbsp; FinTech Global",
-"query_tags": [
-"gcc"
-],
-"hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "92643c104b9c7f35",
@@ -5867,6 +6525,7 @@
 "date": "2026-09-21T02:15:59Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": [
 "Americas"
@@ -5883,6 +6542,7 @@
 "query_tags": [
 "benchmark"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -5897,6 +6557,7 @@
 "query_tags": [
 "gcc"
 ],
+"on_topic": true,
 "hypotheses": [
 "H3",
 "H6"
@@ -5915,7 +6576,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "65e6856d198fe732",
@@ -5928,6 +6590,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": true,
 "hypotheses": [
 "H7"
 ],
@@ -5943,7 +6606,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "33d95ec5050849f3",
@@ -5957,11 +6621,42 @@
 "talent",
 "india"
 ],
-"hypotheses": [
-"H1"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "India"
+]
+},
+{
+"id": "7fa3eb803a7bbe84",
+"source": "Google News",
+"kind": "news",
+"title": "Canadia Impact Fund invests in Cambodian AI startup Newwave - TNGlobal",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wcEVBa05oVUlSTDA5UFdVUlpXN0lXaURTcF9UM1ItYVdBeTNuU3RsVk45NEtTQ0RXY1lWMTcyR2JacUlBR2RRSWpBTHc1LXFPcUtKUzZ6NkcwbFNSNWZMckQxTXU4a3dTQXBvd1JJZ3lwazBlSGJqY2VtbTdGXzQ?oc=5",
+"date": "2026-09-16T07:00:00Z",
+"summary": "Canadia Impact Fund invests in Cambodian AI startup Newwave &nbsp;&nbsp; TNGlobal",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "3d18017cadd1f602",
+"source": "Google News",
+"kind": "news",
+"title": "DIFC to Convene Global Finance Leaders at 85+ Events in Dubai This November - The Recursive",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNazNaNWtqTnBIVkp3MTNKd0E0dUZmajJQMGV4aXVqbktCMzJ6MnhqTER0dGFOT0tmdnJ0cC00SnI1aXpBR3hwR3FHUjUybTdKYllJcU5ybnpWdk4xTExfUk9SZHg0UmlLdENrcFNnSVN6OU5lYVBoLW5UNG1CRTd0SThHRmw1cFYzMlM0NkxNN21lZzNqMlk4T0NJSFVHQ01hck8zSTRoQQ?oc=5",
+"date": "2026-09-16T07:00:00Z",
+"summary": "DIFC to Convene Global Finance Leaders at 85+ Events in Dubai This November &nbsp;&nbsp; The Recursive",
+"query_tags": [
+"gcc"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"GCC"
 ]
 },
 {
@@ -5980,39 +6675,8 @@
 "regions": [
 "India",
 "Americas"
-]
-},
-{
-"id": "7fa3eb803a7bbe84",
-"source": "Google News",
-"kind": "news",
-"title": "Canadia Impact Fund invests in Cambodian AI startup Newwave - TNGlobal",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wcEVBa05oVUlSTDA5UFdVUlpXN0lXaURTcF9UM1ItYVdBeTNuU3RsVk45NEtTQ0RXY1lWMTcyR2JacUlBR2RRSWpBTHc1LXFPcUtKUzZ6NkcwbFNSNWZMckQxTXU4a3dTQXBvd1JJZ3lwazBlSGJqY2VtbTdGXzQ?oc=5",
-"date": "2026-09-16T07:00:00Z",
-"summary": "Canadia Impact Fund invests in Cambodian AI startup Newwave &nbsp;&nbsp; TNGlobal",
-"query_tags": [
-"codification"
 ],
-"hypotheses": [],
-"regions": []
-},
-{
-"id": "3d18017cadd1f602",
-"source": "Google News",
-"kind": "news",
-"title": "DIFC to Convene Global Finance Leaders at 85+ Events in Dubai This November - The Recursive",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNazNaNWtqTnBIVkp3MTNKd0E0dUZmajJQMGV4aXVqbktCMzJ6MnhqTER0dGFOT0tmdnJ0cC00SnI1aXpBR3hwR3FHUjUybTdKYllJcU5ybnpWdk4xTExfUk9SZHg0UmlLdENrcFNnSVN6OU5lYVBoLW5UNG1CRTd0SThHRmw1cFYzMlM0NkxNN21lZzNqMlk4T0NJSFVHQ01hck8zSTRoQQ?oc=5",
-"date": "2026-09-16T07:00:00Z",
-"summary": "DIFC to Convene Global Finance Leaders at 85+ Events in Dubai This November &nbsp;&nbsp; The Recursive",
-"query_tags": [
-"gcc"
-],
-"hypotheses": [
-"H4"
-],
-"regions": [
-"GCC"
-]
+"on_topic": true
 },
 {
 "id": "8714a2c431fc6c5d",
@@ -6023,6 +6687,7 @@
 "date": "2026-09-15T18:05:41Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -6037,6 +6702,7 @@
 "query_tags": [
 "competitor"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -6052,6 +6718,7 @@
 "talent",
 "india"
 ],
+"on_topic": true,
 "hypotheses": [],
 "regions": [
 "India"
@@ -6068,6 +6735,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -6081,7 +6749,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "3ae72152c64ff7d2",
@@ -6094,9 +6763,8 @@
 "query_tags": [
 "codification"
 ],
-"hypotheses": [
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "Europe",
 "Americas"
@@ -6113,6 +6781,7 @@
 "query_tags": [
 "ai"
 ],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -6125,6 +6794,7 @@
 "date": "2026-09-11T15:01:33Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -6138,7 +6808,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "70992456df5aa5ae",
@@ -6150,7 +6821,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "b0555238c2ee221f",
@@ -6161,6 +6833,7 @@
 "date": "2026-09-09T10:56:27Z",
 "summary": "",
 "query_tags": [],
+"on_topic": true,
 "hypotheses": [
 "H2"
 ],
@@ -6175,9 +6848,8 @@
 "date": "2026-09-08T19:31:40Z",
 "summary": "",
 "query_tags": [],
-"hypotheses": [
-"H9"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {
@@ -6189,6 +6861,7 @@
 "date": "2026-09-08T14:16:33Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -6201,6 +6874,7 @@
 "date": "2026-09-03T16:25:55Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -6213,6 +6887,7 @@
 "date": "2026-09-02T20:46:57Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -6226,7 +6901,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "f6283e642034d18e",
@@ -6238,7 +6914,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "c4fc105b3cde4e0b",
@@ -6250,7 +6927,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 },
 {
 "id": "d594e7f36a15adca",
@@ -6262,7 +6940,8 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": true
 },
 {
 "id": "6b0ad9681779b8b6",
@@ -6274,6 +6953,7 @@
 "summary": "",
 "query_tags": [],
 "hypotheses": [],
-"regions": []
+"regions": [],
+"on_topic": false
 }
 ]

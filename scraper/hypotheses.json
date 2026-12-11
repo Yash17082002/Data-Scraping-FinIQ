@@ -1,0 +1,12 @@
+{
+  "H1": {"label": "Expertise, not headcount, limits growth", "terms": ["talent shortage", "skills gap", "quant", "financial engineer", "hard to hire", "specialist"]},
+  "H2": {"label": "Low-code reuse cuts delivery effort", "terms": ["low-code", "low code", "no-code", "configurable", "reusable", "productis", "productiz"]},
+  "H3": {"label": "Platform and enterprise need different plans", "terms": ["platform", "subscription", "saas", "implementation", "on-premise", "licence", "license"]},
+  "H4": {"label": "Client-facing capacity abroad is tight", "terms": ["business analyst", "implementation consultant", "client onboarding", "hiring in london", "singapore hiring", "dubai"]},
+  "H5": {"label": "Specialists build, trained generalists scale", "terms": ["upskill", "certification", "academy", "training programme", "training program", "generalist"]},
+  "H6": {"label": "Europe and Asia move at different speeds", "terms": ["europe", "switzerland", "spain", "uk ", "asia", "hong kong", "singapore", "gcc", "uae"]},
+  "H7": {"label": "AI widens access to know-how", "terms": ["generative ai", "genai", "copilot", "llm", "ai assistant", "coding assistant"]},
+  "H8": {"label": "Growth must come from output per hour", "terms": ["burnout", "working hours", "attrition", "work-life", "overtime"]},
+  "H9": {"label": "Platform volume is not fully priced", "terms": ["pricing", "fee", "volume", "record", "billion", "trades"]},
+  "H10": {"label": "Key-person risk in core teams", "terms": ["key person", "succession", "departure", "steps down", "resign", "appoints"]}
+}

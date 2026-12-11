@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinIQ Signal Tracker | Team QWERTY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#000000; --blue:#14213d; --orange:#fca311; --grey:#e5e5e5; --white:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--white); color:var(--ink); font-family:"EB Garamond", Georgia, serif; font-size:19px; line-height:1.5; }
+  h1, h2, h3 { font-family:Montserrat, Arial, sans-serif; color:var(--blue); margin:0 0 .4em; }
+  h1 { font-size:2rem; color:var(--white); }
+  h2 { font-size:1.15rem; letter-spacing:.02em; }
+  .mono, .meta, th, .pill, .kpi .lab, footer { font-family:"Space Mono", monospace; }
+  header { background:var(--blue); color:var(--white); padding:42px 6vw 30px; border-bottom:8px solid var(--orange); }
+  header p { max-width:820px; margin:.3em 0; font-size:1.05rem; }
+  header .meta { color:var(--grey); font-size:.8rem; margin-top:14px; }
+  main { padding:28px 6vw 60px; max-width:1300px; margin:0 auto; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin:0 0 28px; }
+  .kpi { background:var(--grey); padding:16px 18px; border-left:6px solid var(--blue); }
+  .kpi .num { font-family:Montserrat, sans-serif; font-weight:700; font-size:1.8rem; color:var(--blue); }
+  .kpi .lab { font-size:.72rem; color:var(--ink); }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+  @media (max-width:900px) { .grid2 { grid-template-columns:1fr; } }
+  section { margin-bottom:34px; }
+  .card { border:1px solid var(--grey); padding:18px 20px; background:var(--white); }
+  .note { font-size:.9rem; color:#333; }
+  svg text { font-family:"Space Mono", monospace; font-size:11px; fill:var(--ink); }
+  .flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:10px 0 4px; }
+  .step { background:var(--blue); color:var(--white); font-family:Montserrat, sans-serif; font-size:.8rem; font-weight:600; padding:10px 14px; }
+  .step.alt { background:var(--orange); color:var(--ink); }
+  .arrow { font-family:"Space Mono", monospace; color:var(--blue); font-weight:700; }
+  .filters { display:flex; flex-wrap:wrap; gap:10px; margin:10px 0 14px; }
+  select, input { font-family:"Space Mono", monospace; font-size:.8rem; padding:7px 9px; border:1px solid var(--blue); background:var(--white); color:var(--ink); }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  th { background:var(--blue); color:var(--white); text-align:left; font-size:.72rem; padding:8px; position:sticky; top:0; }
+  td { border-bottom:1px solid var(--grey); padding:7px 8px; vertical-align:top; }
+  td a { color:var(--blue); text-decoration:none; border-bottom:1px solid var(--orange); }
+  .pill { display:inline-block; font-size:.66rem; padding:1px 6px; margin:1px 2px 1px 0; background:var(--grey); color:var(--ink); }
+  .pill.h { background:var(--orange); }
+  .tablewrap { max-height:620px; overflow:auto; border:1px solid var(--grey); }
+  footer { font-size:.75rem; padding:24px 6vw; background:var(--grey); color:var(--ink); }
+  .empty { padding:40px; text-align:center; font-family:"Space Mono", monospace; }
+</style>
+</head>
+<body>
+<header>
+  <h1>FinIQ Signal Tracker</h1>
+  <p>Primary research for our whitepaper, <em>Scaling Expertise, Not Headcount</em>. This page collects public news, forum posts and company updates every day and sorts them against the ten hypotheses we tested.</p>
+  <p class="meta" id="updated">Loading data...</p>
+</header>
+<main>
+  <section>
+    <h2>How it works</h2>
+    <div class="flow">
+      <span class="step">Collect daily</span><span class="arrow">&rarr;</span>
+      <span class="step">Remove duplicates</span><span class="arrow">&rarr;</span>
+      <span class="step">Tag by hypothesis and region</span><span class="arrow">&rarr;</span>
+      <span class="step alt">Review by team</span><span class="arrow">&rarr;</span>
+      <span class="step">Use in the paper</span>
+    </div>
+    <p class="note">Sources: Google News, GDELT, Finextra, Economic Times, Business Standard, BusinessLine, Reddit, Hacker News, and the newsroom and careers pages of FinIQ and Leonteq. A GitHub Action runs the scraper at 06:47 IST each day. Keyword tags only point to items worth reading. They do not prove or disprove a hypothesis, and every item quoted in the paper was read by the team first.</p>
+  </section>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid2">
+    <section class="card"><h2>Items per hypothesis</h2><div id="hyp"></div></section>
+    <section class="card"><h2>Hypothesis by region</h2><div id="matrix"></div><p class="note">Circle area is proportional to the number of items.</p></section>
+  </div>
+  <div class="grid2">
+    <section class="card"><h2>Tagged items per week</h2><div id="weeks"></div></section>
+    <section class="card"><h2>Items per source</h2><div id="sources"></div></section>
+  </div>
+
+  <section>
+    <h2>Latest items</h2>
+    <div class="filters">
+      <select id="fh"><option value="">All hypotheses</option></select>
+      <select id="fr"><option value="">All regions</option></select>
+      <select id="fs"><option value="">All sources</option></select>
+      <input id="fq" placeholder="Search titles" size="24">
+      <label class="mono" style="font-size:.8rem"><input type="checkbox" id="ft" checked> Tagged only</label>
+    </div>
+    <div class="tablewrap"><table><thead><tr><th>Date</th><th>Title</th><th>Source</th><th>Tags</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+</main>
+<footer>Team QWERTY (Mayank Gomekar, Tule Hrishikesh, Yash Patel), IIM Ahmedabad. FinIQ Consulting Case Competition 2026. Public sources only; links go to the original publishers. Code: <a href="https://github.com/Yash17082002/Data-Scraping-FinIQ">github.com/Yash17082002/Data-Scraping-FinIQ</a></footer>
+
+<script>
+const BLUE = "#14213d", ORANGE = "#fca311", GREY = "#e5e5e5";
+const el = (id) => document.getElementById(id);
+const esc = (s) => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function hbars(target, entries, labels) {
+  const max = Math.max(1, ...entries.map(e => e[1]));
+  const rowH = 26, W = 560, L = 250;
+  let s = `<svg viewBox="0 0 ${W} ${entries.length * rowH + 10}" width="100%" role="img">`;
+  entries.forEach(([k, v], i) => {
+    const w = (W - L - 50) * v / max, y = i * rowH + 4;
+    s += `<text x="${L - 8}" y="${y + 15}" text-anchor="end">${esc(labels ? labels(k) : k)}</text>`;
+    s += `<rect x="${L}" y="${y + 3}" width="${w}" height="16" fill="${BLUE}"></rect>`;
+    s += `<text x="${L + w + 6}" y="${y + 15}">${v}</text>`;
+  });
+  el(target).innerHTML = s + "</svg>";
+}
+
+function weeks(target, obj) {
+  const e = Object.entries(obj).slice(-16);
+  if (!e.length) { el(target).innerHTML = '<p class="empty">No data yet</p>'; return; }
+  const max = Math.max(1, ...e.map(x => x[1])), W = 560, H = 200, bw = (W - 40) / e.length;
+  let s = `<svg viewBox="0 0 ${W} ${H + 40}" width="100%" role="img"><line x1="30" y1="${H}" x2="${W}" y2="${H}" stroke="#000"></line>`;
+  e.forEach(([k, v], i) => {
+    const h = (H - 20) * v / max, x = 34 + i * bw;
+    s += `<rect x="${x}" y="${H - h}" width="${bw - 6}" height="${h}" fill="${i === e.length - 1 ? ORANGE : BLUE}"></rect>`;
+    s += `<text x="${x + (bw - 6) / 2}" y="${H - h - 4}" text-anchor="middle">${v}</text>`;
+    if (i % 2 === 0) s += `<text x="${x}" y="${H + 16}">${k.slice(5)}</text>`;
+  });
+  el(target).innerHTML = s + `<text x="0" y="${H + 34}">ISO week; latest week in orange</text></svg>`;
+}
+
+function matrix(target, m) {
+  const hs = Object.keys(m), rs = Object.keys(m[hs[0]] || {});
+  const max = Math.max(1, ...hs.flatMap(h => rs.map(r => m[h][r])));
+  const cw = 80, rh = 28, L = 50, T = 30, rmax = 12;
+  let s = `<svg viewBox="0 0 ${L + rs.length * cw} ${T + hs.length * rh}" width="100%" role="img">`;
+  rs.forEach((r, j) => s += `<text x="${L + j * cw + cw / 2}" y="18" text-anchor="middle">${r}</text>`);
+  hs.forEach((h, i) => {
+    s += `<text x="${L - 8}" y="${T + i * rh + 16}" text-anchor="end">${h}</text>`;
+    rs.forEach((r, j) => {
+      const v = m[h][r], rad = v ? Math.max(2, rmax * Math.sqrt(v / max)) : 0;
+      const cx = L + j * cw + cw / 2, cy = T + i * rh + 12;
+      s += `<line x1="${cx - cw / 2 + 4}" y1="${cy}" x2="${cx + cw / 2 - 4}" y2="${cy}" stroke="${GREY}"></line>`;
+      if (v) s += `<circle cx="${cx}" cy="${cy}" r="${rad}" fill="${BLUE}"><title>${h} / ${r}: ${v}</title></circle>`;
+    });
+  });
+  el(target).innerHTML = s + "</svg>";
+}
+
+let ITEMS = [], LABELS = {};
+function render() {
+  const h = el("fh").value, r = el("fr").value, src = el("fs").value, q = el("fq").value.toLowerCase(), t = el("ft").checked;
+  const rows = ITEMS.filter(i => (!t || i.hypotheses.length) && (!h || i.hypotheses.includes(h)) && (!r || i.regions.includes(r))
+    && (!src || i.source === src) && (!q || i.title.toLowerCase().includes(q))).slice(0, 400);
+  el("rows").innerHTML = rows.map(i => `<tr><td class="mono" style="font-size:.75rem;white-space:nowrap">${i.date.slice(0, 10)}</td>
+    <td><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a></td><td class="mono" style="font-size:.75rem">${esc(i.source)}</td>
+    <td>${i.hypotheses.map(x => `<span class="pill h" title="${esc(LABELS[x])}">${x}</span>`).join("")}${i.regions.map(x => `<span class="pill">${x}</span>`).join("")}</td></tr>`).join("")
+    || '<tr><td colspan="4" class="empty">No items match these filters</td></tr>';
+}
+
+Promise.all([fetch("data/summary.json").then(r => r.json()), fetch("data/items.json").then(r => r.json())]).then(([S, I]) => {
+  ITEMS = I; LABELS = S.hypothesis_labels;
+  el("updated").textContent = `Last updated ${S.updated.replace("T", " ").slice(0, 16)} UTC`;
+  const nsrc = Object.keys(S.by_source).length;
+  el("kpis").innerHTML = [[S.total_items, "items collected (last 120 days)"], [S.tagged_items, "items tagged to a hypothesis"],
+    [nsrc, "sources returning data"], [Object.values(S.by_region).reduce((a, b) => a + b, 0), "region tags"]]
+    .map(([n, l]) => `<div class="kpi"><div class="num">${n}</div><div class="lab">${l}</div></div>`).join("");
+  hbars("hyp", Object.entries(S.by_hypothesis), k => `${k} ${S.hypothesis_labels[k].slice(0, 30)}`);
+  matrix("matrix", S.matrix);
+  weeks("weeks", S.by_week);
+  hbars("sources", Object.entries(S.by_source).sort((a, b) => b[1] - a[1]).slice(0, 12));
+  Object.entries(S.hypothesis_labels).forEach(([k, v]) => el("fh").innerHTML += `<option value="${k}">${k} ${esc(v)}</option>`);
+  Object.keys(S.by_region).forEach(k => el("fr").innerHTML += `<option>${k}</option>`);
+  Object.keys(S.by_source).sort().forEach(k => el("fs").innerHTML += `<option>${esc(k)}</option>`);
+  ["fh", "fr", "fs", "fq", "ft"].forEach(id => el(id).addEventListener("input", render));
+  render();
+}).catch(() => { el("updated").textContent = "Data not available yet. The first scheduled run will fill this page."; });
+</script>
+</body>
+</html>

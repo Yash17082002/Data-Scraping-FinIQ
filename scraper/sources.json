@@ -1,0 +1,134 @@
+{
+  "queries": [
+    {
+      "q": "FinIQ",
+      "tags": [
+        "company"
+      ]
+    },
+    {
+      "q": "\"multi-issuer platform\" structured products",
+      "tags": [
+        "platform",
+        "competitor"
+      ]
+    },
+    {
+      "q": "structured products platform Europe banks",
+      "tags": [
+        "platform",
+        "europe"
+      ]
+    },
+    {
+      "q": "Leonteq LYNQS",
+      "tags": [
+        "competitor"
+      ]
+    },
+    {
+      "q": "Luma Financial Technologies",
+      "tags": [
+        "competitor"
+      ]
+    },
+    {
+      "q": "Contineo structured products",
+      "tags": [
+        "competitor"
+      ]
+    },
+    {
+      "q": "Temenos results",
+      "tags": [
+        "benchmark"
+      ]
+    },
+    {
+      "q": "Intellect Design Arena",
+      "tags": [
+        "benchmark",
+        "india"
+      ]
+    },
+    {
+      "q": "wealth management technology hiring India",
+      "tags": [
+        "talent",
+        "india"
+      ]
+    },
+    {
+      "q": "fintech product managers shortage India",
+      "tags": [
+        "talent",
+        "india"
+      ]
+    },
+    {
+      "q": "low-code banking software",
+      "tags": [
+        "codification"
+      ]
+    },
+    {
+      "q": "generative AI software engineers bank productivity",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "q": "structured products sales record",
+      "tags": [
+        "market"
+      ]
+    },
+    {
+      "q": "GCC fintech wealth platform",
+      "tags": [
+        "gcc"
+      ]
+    }
+  ],
+  "rss": [
+    {
+      "name": "Finextra",
+      "url": "https://www.finextra.com/rss/headlines.aspx"
+    },
+    {
+      "name": "Economic Times Tech",
+      "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms"
+    },
+    {
+      "name": "Business Standard Finance",
+      "url": "https://www.business-standard.com/rss/finance-103.rss"
+    },
+    {
+      "name": "The Hindu BusinessLine Markets",
+      "url": "https://www.thehindubusinessline.com/markets/feeder/default.rss"
+    }
+  ],
+  "pages": [
+    {
+      "name": "FinIQ news",
+      "url": "https://www.finiq.com/NewsPage/news.html",
+      "kind": "news"
+    },
+    {
+      "name": "FinIQ careers",
+      "url": "https://www.finiq.com/JobsPage/jobs.html",
+      "kind": "jobs"
+    },
+    {
+      "name": "Leonteq media",
+      "url": "https://www.leonteq.com/news",
+      "kind": "news"
+    }
+  ],
+  "subreddits": [
+    "fintech",
+    "FinancialCareers",
+    "developersIndia",
+    "quant"
+  ]
+}

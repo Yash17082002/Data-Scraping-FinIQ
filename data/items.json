@@ -5,7 +5,7 @@
 "kind": "news",
 "title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
 "url": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-14T15:48:20Z",
+"date": "2026-12-15T20:25:27Z",
 "summary": "How are financial institutions combatting increasingly complex trade-based financial crime?",
 "query_tags": [],
 "on_topic": false,
@@ -18,7 +18,7 @@
 "kind": "news",
 "title": "How SMEs can simplify cross-border money movement while reducing costs and complexity",
 "url": "https://www.finextra.com/event-info/641/how-smes-can-simplify-cross-border-money-movement-while-reducing-costs-and-complexity?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-14T15:48:20Z",
+"date": "2026-12-15T20:25:27Z",
 "summary": "How can financial institutions build trust through payment certainty, transparent pricing, and consistent execution?",
 "query_tags": [],
 "on_topic": false,
@@ -31,7 +31,7 @@
 "kind": "news",
 "title": "Agentic commerce at scale: Why trust is the new foundation for payments",
 "url": "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-14T15:48:20Z",
+"date": "2026-12-15T20:25:27Z",
 "summary": "How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?",
 "query_tags": [],
 "on_topic": false,
@@ -46,7 +46,7 @@
 "kind": "news",
 "title": "Who controls payment initiation? The battle for the future of payments",
 "url": "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-14T15:48:20Z",
+"date": "2026-12-15T20:25:27Z",
 "summary": "How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?",
 "query_tags": [],
 "on_topic": false,
@@ -59,7 +59,7 @@
 "kind": "news",
 "title": "Building the agentic future: A blueprint for European banking institutions",
 "url": "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-14T15:48:20Z",
+"date": "2026-12-15T20:25:27Z",
 "summary": "How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?",
 "query_tags": [],
 "on_topic": false,
@@ -74,7 +74,7 @@
 "kind": "news",
 "title": "Closing the Dispute Gap: How Closer Collaboration Can Reduce Chargebacks",
 "url": "https://www.finextra.com/event-info/646/closing-the-dispute-gap-how-closer-collaboration-can-reduce-chargebacks?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-14T15:48:20Z",
+"date": "2026-12-15T20:25:27Z",
 "summary": "What is driving the growing chargeback challenge based on new Mastercard sponsored research \u2018Chargebacks: The Case for Coordination\u2019, and where does the current dispute process create friction?",
 "query_tags": [],
 "on_topic": false,
@@ -82,13 +82,1484 @@
 "regions": []
 },
 {
+"id": "8b503ce4319af23b",
+"source": "Finextra",
+"kind": "news",
+"title": "European Parliament approves new payment rules to protect against fraud",
+"url": "https://www.finextra.com/pressarticle/111978/european-parliament-approves-new-payment-rules-to-protect-against-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T19:56:00Z",
+"summary": "On Tuesday, Parliament approved updated payment services rules to increase competition and protect consumers better against fraud, hidden fees and data breaches.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "e3530dcfe570cb2b",
+"source": "Hacker News",
+"kind": "forum",
+"title": "TRACE Act would require AI model platforms to collect IDs",
+"url": "https://idtechwire.com/trace-act-would-require-ai-model-platforms-to-collect-ids-from-uploaders-and-register-downloaders/",
+"date": "2026-12-15T19:06:45Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "56d682ea0a556dba",
+"source": "Finextra",
+"kind": "news",
+"title": "Lloyds offers customers travel eSIMs",
+"url": "https://www.finextra.com/newsarticle/48904/lloyds-offers-customers-travel-esims?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T18:22:00Z",
+"summary": "British banking giant Lloyds has teamed up with Telecom-as-a-Service platform Gigs to offer customers travel eSIMs.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "61b715a8f64e87a5",
+"source": "Finextra",
+"kind": "news",
+"title": "HKEX and HKMA launch digital payments option for derivatives after-hours trading",
+"url": "https://www.finextra.com/pressarticle/111977/hkex-and-hkma-launch-digital-payments-option-for-derivatives-after-hours-trading?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T18:02:00Z",
+"summary": "Hong Kong Exchanges and Clearing Limited (HKEX) and the Hong Kong Monetary Authority (HKMA) are pleased to announce today (Tuesday) the successful launch of a new digital payment solution, now enabling Clearing Participants (CPs) to make advance margin deposits during the After-Hours Trading (AHT) session in the derivatives market.",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [
+"H6"
+],
+"regions": [
+"Asia"
+]
+},
+{
+"id": "718ca8b4318e7d36",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Free AI Video Editor for Mac, Linux and Windows: MiniVidCut",
+"url": "https://minividcut.vercel.app/blog/minividcut-macos-linux/",
+"date": "2026-12-15T17:27:55Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "5f0dc9c9abf616b9",
+"source": "Google News",
+"kind": "news",
+"title": "Top five underlyings Americas 2026: S&P500 leads, USD/MXN ranks fourth - Structured Retail Products",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQWUxQkJ6U3pPM2RMeHBxN0hCX2taYVZuX3VGcUZZTGQ4REh3S1RaeWYyWTg1dFp0M2duZjNOaXozNzVXVlNzdGl0NHg0clNzV3lNN0pLWl80NzNSdmpLdFhQY25NOHlRLUFCVGhFTk0tTEQydlNEMTV2OXhkQlhLNXVNMWRtTW5NbmpJVTBnb09sNVhmYUZBLU82a2hkQU5EbDBvZC1BWXZTal8xZmVIeUhZazN0SE9zZGtHaDI3a3VyaEo5?oc=5",
+"date": "2026-12-15T16:58:30Z",
+"summary": "Top five underlyings Americas 2026: S&amp;P500 leads, USD/MXN ranks fourth &nbsp;&nbsp; Structured Retail Products",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "76d26f0694e95883",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Early settlement of FCNR(B) claims on depositor's death allowed by RBI",
+"url": "https://www.business-standard.com/finance/news/early-settlement-of-fcnr-b-claims-on-depositor-s-death-allowed-by-rbi-126121501573_1.html",
+"date": "2026-12-15T16:54:43Z",
+"summary": "RBI clarifies that banks can settle claims on deceased FCNR(B) depositors before the one-year lock-in ends, but cannot cancel the corresponding swap with the central bank.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "300cb7106e1aea7e",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Bima Sugam's motor insurance goes live for new private cars, 2-wheelers",
+"url": "https://www.business-standard.com/finance/insurance/bima-sugam-rolls-out-motor-insurance-for-new-cars-two-wheelers-in-beta-126121501513_1.html",
+"date": "2026-12-15T16:15:38Z",
+"summary": "Bima Sugam's motor insurance offering, Bima Vahan, allows customers to compare premiums, customise coverage and purchase policies directly from 12 participating general insurers",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "71ddd0dee5db8409",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "NCDEX relaunches cotton futures contract in candy",
+"url": "https://www.thehindubusinessline.com/markets/commodities/ncdex-relaunches-cotton-futures-contract-in-candy/article71817895.ece",
+"date": "2026-12-15T15:43:36Z",
+"summary": "It has redesigned its 29mm Cotton futures contract to align with the demand from the entire value chain.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "e2ed88cb67fe10d5",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "NDR InvIT to use \u20b9450 crore fresh issue for warehousing acquisitions",
+"url": "https://www.thehindubusinessline.com/markets/ndr-invit-to-use-450-crore-fresh-issue-for-warehousing-acquisitions/article71818433.ece",
+"date": "2026-12-15T15:40:07Z",
+"summary": "Trust sees rental upside from existing portfolio, with public listing expected to widen investor participation",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "527c16d90b8de665",
+"source": "Finextra",
+"kind": "news",
+"title": "MetLife confirms data breach",
+"url": "https://www.finextra.com/newsarticle/48901/metlife-confirms-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T15:37:00Z",
+"summary": "MetLife is the latest in string of financial services firms to confirm that it has suffered a data breach that has left some information exposed.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "92429b12871b116d",
+"source": "Finextra",
+"kind": "news",
+"title": "Visa Tap to Phone surpasses one billion transactions",
+"url": "https://www.finextra.com/pressarticle/111976/visa-tap-to-phone-surpasses-one-billion-transactions?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T15:33:00Z",
+"summary": "Visa (NYSE: V) today announced that Tap to Phone surpassed 1 billion transactions in 2026, as businesses increasingly turn compatible mobile devices into a simple, flexible way to accept contactless payments.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "dd358fcb18a9268b",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "RBI overhauls business correspondent norms, prohibits credit risk-sharing",
+"url": "https://www.business-standard.com/finance/news/rbi-overhauls-business-correspondent-norms-prohibits-credit-risk-sharing-126121501443_1.html",
+"date": "2026-12-15T15:28:24Z",
+"summary": "The revised framework, effective April 1, 2027, mandates fixed and variable remuneration for business correspondent banking outlets and prohibits credit risk-sharing with lenders",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "6b30b654d2673d05",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "UK orders Meta to let rival AI agents on WhatsApp",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/uk-orders-meta-to-let-rival-ai-agents-on-whatsapp/articleshow/136764161.cms",
+"date": "2026-12-15T15:28:11Z",
+"summary": "Meta must allow rival AI agents to use its messaging platform WhatsApp, Britain's competition regulator has said, as it investigates whether the US tech giant is abusing its dominant position. The CMA opened its investigation last week, suspecting Meta was abusing its dominance by blocking rival AI assistants from its messaging app.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe",
+"Americas"
+]
+},
+{
+"id": "9659e5e6769e7d85",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "New York Times signs expanded AI content deal with Google",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/new-york-times-signs-expanded-ai-content-deal-with-google/articleshow/136764069.cms",
+"date": "2026-12-15T15:24:12Z",
+"summary": "The New York Times said on Tuesday it would allow Google to use its content in the tech company's AI products and services under an expanded licensing agreement, the latest in a",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "49e0dfe6c60ca2ea",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
+"url": "https://economictimes.indiatimes.com/tech/technology/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger/articleshow/136764026.cms",
+"date": "2026-12-15T15:21:37Z",
+"summary": "Shares of Oracle climbed 5.4% in premarket trading on Tuesday as investors focused on an acceleration in its cloud business and clearer funding plans for its AI build-out, shrugging",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "48023deece83f93b",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "RBI asks banks to settle FCNR claims if depositor dies during lock-in",
+"url": "https://www.business-standard.com/finance/news/rbi-asks-banks-to-settle-fcnr-claims-if-depositor-dies-during-lock-in-126121501418_1.html",
+"date": "2026-12-15T15:21:36Z",
+"summary": "The Reserve Bank of India on Tuesday clarified that banks must settle claims on FCNR (B) deposits mobilised under the swap scheme if a depositor dies within the one-year lock-in period. In a notification, the central bank said the swap undertaken by the bank with the RBI against those deposits will not be cancelled. As per the RBI's guidelines, FCNR (B) deposits mobilised under the swap scheme hav",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "58f5df5764c0e51c",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Rupee appreciates 19 paise on US interim trade deal injects optimism",
+"url": "https://www.thehindubusinessline.com/markets/forex/rupee-appreciates-19-paise-on-us-interim-trade-deal-injects-optimism/article71818660.ece",
+"date": "2026-12-15T15:17:34Z",
+"summary": "Brent crude has been at level below $85 a barrel for the second consecutive session adding to the positive sentiments among currency traders",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "dafcd9b3b7caf8d8",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Tata MF bets on GIFT City, SIFs, passives to drive next phase of growth",
+"url": "https://www.thehindubusinessline.com/markets/tata-mf-bets-on-gift-city-sifs-passives-to-drive-next-phase-of-growth/article71818330.ece",
+"date": "2026-12-15T15:11:49Z",
+"summary": "The fund house is focusing on making international investments accessible to retail investors by lowering entry barriers, while introducing differentiated passive strategies to capture opportunities",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "9d0d2457485ea5e6",
+"source": "Finextra",
+"kind": "news",
+"title": "Go.AI partners Microsoft to bring private AI infrastructure to financial institutions",
+"url": "https://www.finextra.com/newsarticle/48900/goai-partners-microsoft-to-bring-private-ai-infrastructure-to-financial-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T15:06:00Z",
+"summary": "Go.AI, a private AI infrastructure platform for regulated industries has stuck a deal to bring its technology to Microsoft's financial services customers.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "8e55e4416a4e59da",
+"source": "Finextra",
+"kind": "news",
+"title": "RepRisk reports deal with global bank",
+"url": "https://www.finextra.com/pressarticle/111975/reprisk-reports-deal-with-global-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T15:03:00Z",
+"summary": "RepRisk, the world\u2019s most respected Data as a Service company for business conduct risks, announces that it has signed a multimillion-US-dollar deal with a leading European-headquartered global banking group with more than USD 1 trillion in customer deposits.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "c305c6ebb7b3f131",
+"source": "Google News",
+"kind": "news",
+"title": "Temenos and Microsoft Demonstrate Performance at Scale for Composable Banking Modernisation - Financial IT",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc2ZwdXlyMXJTeEx1elBlLU1EV2RsWHY1T1R6MzZ0RXUxaXlmb1U2LUVzY045UDJxang5U2kzMzNjQUFpS01HdVNDRHNHREdiajRBNGh5UUdpODB1SXE0MzRQNUJQaDRwUTVhTTYzcTU4V3hkVTJIaEZqTkFIYzhhbnY0Um4wemdoMHBkLXJIeDdIQlp0UjYxQUxUdUR3d1l5dXAydklfRkxiZkkwTUhzcWg0aXhoTmUwbVpFTUdR?oc=5",
+"date": "2026-12-15T14:56:45Z",
+"summary": "Temenos and Microsoft Demonstrate Performance at Scale for Composable Banking Modernisation &nbsp;&nbsp; Financial IT",
+"query_tags": [
+"benchmark"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "2c96bcf5ac20f9b0",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "SEBI rejigs MF pay disclosures to protect employee privacy",
+"url": "https://www.thehindubusinessline.com/markets/sebi-eases-executive-pay-disclosure-rules-for-amcs-and-mutual-funds/article71818511.ece",
+"date": "2026-12-15T14:47:45Z",
+"summary": "Individual details of highly paid staff dropped for privacy; top 10 and CEO-to-median ratio retained, with scheme-level requests allowed",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "bcb101f7587c98e6",
+"source": "Finextra",
+"kind": "news",
+"title": "Lloyds and Ordnance Survey test AI to match property addresses",
+"url": "https://www.finextra.com/newsarticle/48899/lloyds-and-ordnance-survey-test-ai-to-match-property-addresses?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T14:27:00Z",
+"summary": "Lloyds Banking Group has teamed up with UK mapping agency Ordnance Survey to develop an AI-powered property address matching system designed to smooth mortgage applications and customer onboarding.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "1661027f5a7ccec9",
+"source": "Finextra",
+"kind": "news",
+"title": "RedStone and Securitize bring post-quantum-signed oracle data to Ethereum",
+"url": "https://www.finextra.com/pressarticle/111974/redstone-and-securitize-bring-post-quantum-signed-oracle-data-to-ethereum?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T14:24:00Z",
+"summary": "RedStone, the data layer for institutional DeFi, today announced that it has delivered the first post-quantum-signed oracle data to Ethereum, in partnership with Securitize (NYSE: SECZ), the leader in tokenized assets.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "352748dba8b2032b",
+"source": "Finextra",
+"kind": "news",
+"title": "Elio Mortgage buys Lendid Loans",
+"url": "https://www.finextra.com/pressarticle/111973/elio-mortgage-buys-lendid-loans?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T14:22:00Z",
+"summary": "Elio Mortgage, an AI-native mortgage company, today announced the acquisition of Texas-based brokerage Lendid Loans and the appointment of Lendid founder Trey Bolen as Chief Strategy Officer.",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "a4d46e653fe3fc30",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
+"url": "https://www.thehindubusinessline.com/markets/kotak-neo-sees-nifty-50-at-28980-by-december-2027-on-earnings-recovery/article71818405.ece",
+"date": "2026-12-15T14:21:11Z",
+"summary": "Brokerage expects Nifty companies\u2019 profits to grow 17 per cent in FY27 and 14 per cent in each of the next two years",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "8bcada4b97700627",
+"source": "Finextra",
+"kind": "news",
+"title": "DTCC brings machine learning to trade reporting analytics",
+"url": "https://www.finextra.com/pressarticle/111972/dtcc-brings-machine-learning-to-trade-reporting-analytics?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T14:21:00Z",
+"summary": "The Depository Trust & Clearing Corporation (DTCC), the premier post-trade market infrastructure for the global financial services industry, today announced the launch of Notional Anomaly Detection, a new machine-learning capability within DTCC\u2019s Trade Reporting Analytics (TRA) service.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "0e73fe8c4a22fd23",
+"source": "Finextra",
+"kind": "news",
+"title": "Broadridge and Superstate collaborate on tokenised securities",
+"url": "https://www.finextra.com/pressarticle/111971/broadridge-and-superstate-collaborate-on-tokenised-securities?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T14:19:00Z",
+"summary": "Broadridge (NYSE: BR) and Superstate today announced a collaboration giving public companies issuing shares onchain a direct path to proxy voting and shareholder communications.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "9291ea7137b36de3",
+"source": "Finextra",
+"kind": "news",
+"title": "Chainlink brings Nyse real-time data onchain",
+"url": "https://www.finextra.com/pressarticle/111970/chainlink-brings-nyse-real-time-data-onchain?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T14:16:00Z",
+"summary": "Chainlink, the leading onchain finance infrastructure, is bringing NYSE's real-time quote and trading data to 70+ public and private blockchains.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f6b8f3eedbdb81e3",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Atomberg Technologies IPO receives stellar response on closing day",
+"url": "https://www.thehindubusinessline.com/markets/atomberg-technologies-ipo-subscribed-90-times-so-far-on-closing-day/article71817476.ece",
+"date": "2026-12-15T14:11:23Z",
+"summary": "The \u20b91,329-crore public issue comprises a fresh issue of shares worth \u20b9425 crore and an offer-for-sale (OFS) of 7.12 crore shares by existing shareholders",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "fb2512bbf3544800",
+"source": "Google News",
+"kind": "news",
+"title": "How engineers at American Express, U.S. Bank own AI work - CIO Dive",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDkzS2hoS2gxd0NqNHNuSE92enBnNmQza1BZOFZnOGttblZoQnlScHlKRDk5QnBIMFF0N18zQWtEdXBQY3lidmxjdWgyTUYtQ0t3bGo3Zm5XYUNjVVJiQXhXWkoxVzNYRkpCQ3lEWUxtYlJGMS1fMEdpVTJZc0dNdGtn?oc=5",
+"date": "2026-12-15T14:10:34Z",
+"summary": "How engineers at American Express, U.S. Bank own AI work &nbsp;&nbsp; CIO Dive",
+"query_tags": [
+"ai"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "a8c1ef1f453acfa2",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "HDFC Bank appoints Anshula Kant, two others as new independent directors",
+"url": "https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html",
+"date": "2026-12-15T14:08:31Z",
+"summary": "The appointments come ahead of the completion of the tenures of existing independent directors Sandeep Parekh and M D Ranganath in January and are subject to shareholders' approval",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "a44411e988a706af",
+"source": "Finextra",
+"kind": "news",
+"title": "Circle applies for Brazilian license",
+"url": "https://www.finextra.com/newsarticle/48898/circle-applies-for-brazilian-license?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T14:03:00Z",
+"summary": "USDC issuer Circle Internet Group is targeting the lucrative Brazilian market, applying for a virtual asset service provider (Vasp) license in the country and opening a S\u00e3o Paulo office.",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [
+"H3"
+],
+"regions": []
+},
+{
+"id": "f1d85885d7636a8e",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "OYO IPO Day 3: Issue subscribed nearly 2X on final day",
+"url": "https://www.thehindubusinessline.com/markets/oyo-ipo-day-3-issue-subscribed-128-times-so-far-on-final-day/article71817108.ece",
+"date": "2026-12-15T14:01:41Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "b3642ded1750bfe4",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Corporate bond issuances set to surge in Q4 as firms seek cheaper funds",
+"url": "https://www.business-standard.com/finance/news/corporate-bond-issuances-set-to-surge-in-q4-as-firms-seek-cheaper-funds-126121501250_1.html",
+"date": "2026-12-15T13:44:30Z",
+"summary": "Corporate bond issuances could exceed \u20b91 trillion a month between December and March as banks, NBFCs, PSUs and companies tap the debt market for relatively cheaper funding",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "82931337adf8e4c5",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Karnataka HC pauses probe of Myntra after potential $535 million penalty warning",
+"url": "https://economictimes.indiatimes.com/tech/startups/karnataka-hc-pauses-probe-of-myntra-after-potential-535-million-penalty-warning/articleshow/136760754.cms",
+"date": "2026-12-15T13:28:39Z",
+"summary": "The Enforcement Directorate had warned fashion retail website Myntra it could face penalties and a seizure of shares, accusing it of using a \"dummy company\" years ago to get around a ban on foreign-funded firms retailing directly to consumers in India, Reuters reported this week, citing confidential notices sent by a federal agency.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "35dbfa56d237319b",
+"source": "Finextra",
+"kind": "news",
+"title": "Saledock Integrates Shift4 into Celerant One to power unified commerce for UK retailers",
+"url": "https://www.finextra.com/pressarticle/111969/saledock-integrates-shift4-into-celerant-one-to-power-unified-commerce-for-uk-retailers?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T13:21:00Z",
+"summary": "Saledock, a Celerant Technology company, today announced a partnership with Shift4 (NYSE: FOUR), a global commerce technology provider powering the experience economy.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "46152874970ee182",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "ADB, AU Small Finance Bank sign $200 mn pact for agri solar, MSME lending",
+"url": "https://www.business-standard.com/finance/news/adb-au-small-finance-bank-sign-200-mn-pact-for-agri-solar-msme-lending-126121501182_1.html",
+"date": "2026-12-15T13:19:23Z",
+"summary": "The financing package aims to promote distributed solar energy generation in agriculture and expand access to affordable credit for MSMEs, particularly in economically lagging states",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "ed9d71c97b8ac548",
+"source": "Finextra",
+"kind": "news",
+"title": "Nasdaq AxiomSL integrates agentic AI capabilities for regulatory reporting",
+"url": "https://www.finextra.com/pressarticle/111968/nasdaq--axiomsl-integrates-agentic-ai-capabilities-for-regulatory-reporting?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T13:18:00Z",
+"summary": "Nasdaq (Nasdaq: NDAQ) today launched agentic AI capabilities within Nasdaq AxiomSL, a regulatory data, reporting and intelligence platform used by 90% of Global Systemically Important Banks.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "23016c16cd1e3ddd",
+"source": "Finextra",
+"kind": "news",
+"title": "Caxton targets travel resilience through prepaid card",
+"url": "https://www.finextra.com/pressarticle/111967/caxton-targets-travel-resilience-through-prepaid-card?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T13:16:00Z",
+"summary": "Payments specialist Caxton has launched its Travel Resilience Solution, giving an independent way to pay and access funds abroad that does not rely on a main bank.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "c9eef64d4a51b703",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "India\u2019s sugar production 25% up, reaches near 10 million tonnes, says ISMA",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/indias-sugar-production-25-up-reaches-near-10-million-tonnes-says-isma/article71817876.ece",
+"date": "2026-12-15T13:05:39Z",
+"summary": "The early surge reflects recent policy interventions aimed at shoring up domestic sweetener availability",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "d05f7bbeef0469cb",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Rupee settles at 92/$, highest since March 10, on India-US interim deal",
+"url": "https://www.business-standard.com/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html",
+"date": "2026-12-15T13:04:19Z",
+"summary": "The rupee touched an intraday high of 91.87 against the dollar following the India-US interim trade agreement before paring some gains amid intervention by the RBI",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India",
+"Americas"
+]
+},
+{
 "id": "86bb98b83f363353",
 "source": "Hacker News",
 "kind": "forum",
 "title": "How Coverage.py Is Going",
 "url": "https://nedbatchelder.com/blog/202612/how_coveragepy_is_going",
-"date": "2026-12-14T15:47:19Z",
+"date": "2026-12-15T13:04:12Z",
 "summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "37b850057e75aa58",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Nifty slips below 26,000 as inflation worries overshade US trade deal",
+"url": "https://www.thehindubusinessline.com/markets/nifty-slips-below-26000-again-as-trade-deal-cheer-fades/article71817824.ece",
+"date": "2026-12-15T12:39:39Z",
+"summary": "The Nifty closed at 25,900.60, down 30.90 points or 0.12%, after touching an intraday high of 26,048. The Sensex fell 142.64 points, or 0.17%, to 84,459.91. India VIX declined 4.94% to 14.25",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India",
+"Americas"
+]
+},
+{
+"id": "4700e5b7995045c5",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Broker\u2019s call: MCX (Buy)",
+"url": "https://www.thehindubusinessline.com/markets/brokers-call-mcx-buy/article71817792.ece",
+"date": "2026-12-15T11:41:53Z",
+"summary": "JM Financial",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "38f9b01bea2914d7",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Broker\u2019s call: Voltas (Buy)",
+"url": "https://www.thehindubusinessline.com/markets/brokers-call-voltas-buy/article71817766.ece",
+"date": "2026-12-15T11:38:18Z",
+"summary": "Jefferies",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f6884d58dd3b36c1",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Loan settlement and its key risks: When should borrowers consider it?",
+"url": "https://www.business-standard.com/finance/personal-finance/loan-settlement-and-its-key-risks-when-should-borrowers-consider-it-126121500884_1.html",
+"date": "2026-12-15T11:08:27Z",
+"summary": "Lower repayment comes at a cost: Credit score damage and reduced loan eligibility",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "7c28fdc89fb2c021",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Sensex today | Stock Market Highlights: Sensex closes 140 pts down, Nifty at 25,900 as FMCG, IT, Banks drag; Sun Pharma, SBI Life top gainers",
+"url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-15-december-2026/article71814692.ece",
+"date": "2026-12-15T10:54:39Z",
+"summary": "Sensex, Nifty, Share Prices Highlights: Market benchmark indices Sensex and Nifty ended lower on Tuesday amid an elevated domestic inflation reading and weak global trends",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "c1bc3d2a160c851b",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
+"url": "https://www.thehindubusinessline.com/markets/forex/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/article71817649.ece",
+"date": "2026-12-15T10:25:58Z",
+"summary": "The rupee \u2060ended at 91.99 per dollar, up 0.2% from its previous closing level of 92.18.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "398e9474877d3336",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "OpenAI taps Chinese ad firms to boost revenue ahead of IPO",
+"url": "https://www.thehindubusinessline.com/markets/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo/article71817543.ece",
+"date": "2026-12-15T10:14:08Z",
+"summary": "For OpenAI, which the Wall Street Journal reported was significantly behind its revenue targets in the fourth quarter, topline growth is now a paramount concern",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "19be3668241beb58",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "From used cooking oil to cleaner skies: M11 Energy Transition charts green growth path",
+"url": "https://www.thehindubusinessline.com/economy/agri-business/from-used-cooking-oil-to-cleaner-skies-m11-energy-transition-charts-green-growth-path/article71816995.ece",
+"date": "2026-12-15T10:12:14Z",
+"summary": "Manan Khan, Director of M11 Energy Transition, says the firm\u2019s mission remains rooted in the idea of turning waste into sustainable value while building India\u2019s domestic renewable fuels ecosystem.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "a5d6b5d9a988d372",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "SpiceJet suffers setback as SAT rejects appeal against share trading suspension",
+"url": "https://www.thehindubusinessline.com/markets/stock-markets/spicejet-suffers-setback-as-sat-rejects-appeal-against-share-trading-suspension/article71816849.ece",
+"date": "2026-12-15T10:01:34Z",
+"summary": "The ruling comes amid mounting financial pressure on the airline, which has suspended scheduled flights and faces multiple insolvency petitions",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "90477244928c0e3b",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "City Union Bank launches 333, 444 and 555-day FDs with rates up to 7.80%",
+"url": "https://www.business-standard.com/finance/personal-finance/city-union-bank-launches-333-444-and-555-day-fds-with-rates-up-to-7-80-126121500752_1.html",
+"date": "2026-12-15T09:55:39Z",
+"summary": "The 555-day option offers the best rate for general customers, while super senior citizens can earn the highest return on two special tenures",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "8a779a263d41358f",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "ICICI Bank to withdraw free insurance, INOX movie benefits on select cards",
+"url": "https://www.business-standard.com/finance/personal-finance/icici-bank-to-withdraw-free-insurance-inox-movie-benefits-on-select-cards-126121500743_1.html",
+"date": "2026-12-15T09:51:21Z",
+"summary": "ICICI Bank is removing select travel insurance covers and complimentary movie tickets. Check the affected cards and what cardholders need to do",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "48cf106a9fcc934f",
+"source": "Finextra",
+"kind": "news",
+"title": "Role-based access in a bank or a fintech: where it stops, and who owns the rule",
+"url": "https://www.finextra.com/blogposting/33773/role-based-access-in-a-bank-or-a-fintech-where-it-stops-and-who-owns-the-rule?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T09:04:23Z",
+"summary": "Author: A finextra community member",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "c0b8b443260d262e",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "NDR InvIT Trust's \u20b9750-cr public issue to open on Dec 18; sets price band at \u20b9144-145",
+"url": "https://www.thehindubusinessline.com/markets/stock-markets/ndr-invit-trusts-750-cr-public-issue-to-open-on-dec-18-sets-price-band-at-144-145/article71817304.ece",
+"date": "2026-12-15T09:04:13Z",
+"summary": "The proposed public offer comprises a fresh issue of units worth up to \u20b9450 crore and an offer for sale of units worth up to \u20b9300 crore by Investcorp India Warehousing IFSC Trust",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "fa74cc4e38e6fcaa",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Tech Mahindra shares hit 52-week high as stock extends rally",
+"url": "https://www.thehindubusinessline.com/markets/stock-markets/tech-mahindra-hits-52-week-high-as-stock-extends-rally/article71816878.ece",
+"date": "2026-12-15T08:57:47Z",
+"summary": "The stock\u2019s strong performance comes alongside corporate developments involving employee stock options and the incorporation of a new overseas subsidiary",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "5dd420dd95f741b0",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Invest in stocks or funds? Your salary TDS may not cover your tax bill",
+"url": "https://www.business-standard.com/finance/personal-finance/invest-in-stocks-or-funds-your-salary-tds-may-not-cover-your-tax-bill-126121500607_1.html",
+"date": "2026-12-15T08:36:00Z",
+"summary": "Nearly 48% of salaried taxpayers with capital gains paid interest for advance-tax shortfalls, compared with 21.7% of those earning only a salary, according to ClearTax data",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "9f1e3d314cb409cf",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+"url": "https://economictimes.indiatimes.com/tech/technology/memory-chip-prices-set-to-slide-from-2028-as-supply-outpaces-demand/articleshow/136751695.cms",
+"date": "2026-12-15T08:34:41Z",
+"summary": "Prices of key memory chips used in AI data centres, smartphones and personal computers are expected to fall from 2028 when semiconductor supply is seen exceeding demand,",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "1f68607d8b756dd7",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Nifty capped below 26,000 as autos, insurers rise; oil & gas drags",
+"url": "https://www.thehindubusinessline.com/markets/nifty-capped-below-26000-as-autos-insurers-rise-oil-gas-drags/article71817190.ece",
+"date": "2026-12-15T08:27:59Z",
+"summary": "ICICI Bank, Reliance Industries and Kotak Mahindra Bank were the largest drags on the Nifty",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "0446c3f936e1bcb9",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Solara raises \u20b9250 crore in growth funding from Faering Capital",
+"url": "https://www.thehindubusinessline.com/markets/solara-raises-250-crore-in-growth-funding-from-faering-capital/article71816550.ece",
+"date": "2026-12-15T08:16:26Z",
+"summary": "More recently, the company has expanded into offline retail in South India, where it is now present in 1,000 outlets, and plans to take this to the rest of India over the next year",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "d42c7ee54e27d09f",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Today\u2019s Gold Rate in India December 15: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+"url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-15-2026/article71817149.ece",
+"date": "2026-12-15T08:06:19Z",
+"summary": "22, 24 carat Gold prices down across metro cities on December 15",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "6d937f9652dee087",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Today\u2019s Gold Rate in India December 15: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+"url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-15-2026/article71817150.ece",
+"date": "2026-12-15T08:06:13Z",
+"summary": "22, 24 carat Gold prices down across other cities on December 15",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "3315000d0c4594d8",
+"source": "Finextra",
+"kind": "news",
+"title": "The Economic Friction of Financial Crime: Analysis of Retail Banking Fraud Trends",
+"url": "https://www.finextra.com/blogposting/33772/the-economic-friction-of-financial-crime-analysis-of-retail-banking-fraud-trends?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T07:56:59Z",
+"summary": "Author: A finextra community member",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "90f3d511f79c158c",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "India has explored only 30% of gold potential: WGC",
+"url": "https://www.thehindubusinessline.com/markets/gold/india-has-explored-only-30-of-gold-potential-wgc/article71816991.ece",
+"date": "2026-12-15T07:54:55Z",
+"summary": "Over 700 ancient gold workings identified across 12 States, but domestic production remains at just 1.6 tonnes annually",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "43f2c5a04291c2f4",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Gold imports may shift to unofficial channels despite 40% fall in official imports: Kotak report",
+"url": "https://www.thehindubusinessline.com/markets/gold/gold-imports-may-shift-to-unofficial-channels-despite-40-fall-in-official-imports-kotak-report/article71817011.ece",
+"date": "2026-12-15T07:44:57Z",
+"summary": "The brokerage recommends a combination of higher GST and import duties, arguing that the current 15 per cent import duty has failed to deliver a sustained reduction in gold consumption.",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "c2b677364bfca607",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "India's palm oil imports in November rose over 10% month-on-month, trade body says",
+"url": "https://www.thehindubusinessline.com/markets/commodities/indias-palm-oil-imports-in-november-rose-over-10-month-on-month-trade-body-says/article71816945.ece",
+"date": "2026-12-15T07:42:44Z",
+"summary": "Imports of soyoil fell \u200c39.3% to \u200b401,164 metric tonnes \u2060and sunflower oil imports \u200cdecreased 48.7% to 114,855 metric tonnes",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "803fa15f08b14431",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Ujjivan SFB raises FD rates; City Union Bank introduces new tenures",
+"url": "https://www.business-standard.com/finance/personal-finance/ujjivan-sfb-raises-fd-rates-city-union-bank-introduces-new-tenures-126121500541_1.html",
+"date": "2026-12-15T07:41:31Z",
+"summary": "Ujjivan SFB has raised its maximum FD rate for regular depositors to 8.20 per cent, while City Union Bank is offering up to 7.80 per cent to super senior citizens under its new tenures",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "0db99421d030b0ee",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Nvidia offers Amazon up to a year to pay for AI chips: FT",
+"url": "https://economictimes.indiatimes.com/tech/technology/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft/articleshow/136749984.cms",
+"date": "2026-12-15T07:21:31Z",
+"summary": "Earlier this year, Nvidia signed a contract with Amazon giving the company 364 days to pay for deliveries of its most advanced graphics processing units, the report said. In a separate deal, Meta got 90 days to pay for Nvidia's chips, the newspaper reported.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f61dec8941be29f8",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Explained: Your \u20b91 cr AIF investment could take 8 yrs or more to come back",
+"url": "https://www.business-standard.com/finance/personal-finance/explained-your-1-cr-aif-investment-could-take-8-yrs-or-more-to-come-back-126121500484_1.html",
+"date": "2026-12-15T07:02:16Z",
+"summary": "AIFs promise access to private markets, but can you afford to lock in your money?",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "14265cbc557c6388",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "ABB to spend $200 million expanding factories for data centres, electrification components",
+"url": "https://economictimes.indiatimes.com/tech/technology/abb-to-spend-200-million-expanding-factories-for-data-centres-electrification-components/articleshow/136749364.cms",
+"date": "2026-12-15T06:58:08Z",
+"summary": "The Swiss engineering group will spend around $110 million expanding a circuit breaker factory in Frosinone, Italy and the rest at sites in Bulgaria, France, Finland, Germany, Switzerland, and the Czech Republic.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "581b567ab58fb2dc",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "SoftBank-backed Indian hotel chain Oyo's $360 million IPO fully booked on final day",
+"url": "https://www.thehindubusinessline.com/markets/softbank-backed-indian-hotel-chain-oyos-360-million-ipo-fully-booked-on-final-day/article71816754.ece",
+"date": "2026-12-15T06:51:38Z",
+"summary": "OYO\u2019s sale raises questions about growth versus leverage as investors weigh the brand\u2019s international exposure and the impact of deferred tax benefits on short-term profitability",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India",
+"Americas"
+]
+},
+{
+"id": "63eaf258d9c34f85",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Fixed deposit rates up to 8.75%: SBI, BoB, DCB Bank and NBFCs revise rates",
+"url": "https://www.business-standard.com/finance/personal-finance/fixed-deposit-rates-up-to-8-75-sbi-bob-dcb-bank-and-nbfcs-revise-rates-126121500462_1.html",
+"date": "2026-12-15T06:42:35Z",
+"summary": "Several banks and NBFCs have revised deposit rates in December, with senior citizens getting higher returns on select tenures",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "07ff43cdc17312c0",
+"source": "Finextra",
+"kind": "news",
+"title": "The GCC Is Building Its Own Financial Infrastructure. What Comes Next?",
+"url": "https://www.finextra.com/blogposting/33770/the-gcc-is-building-its-own-financial-infrastructure-what-comes-next?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T06:41:39Z",
+"summary": "Author: A finextra community member",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"GCC"
+]
+},
+{
+"id": "b0c62f66ae5e3270",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "ESIC extends amnesty scheme deadline to Dec 31: Know who can use it",
+"url": "https://www.business-standard.com/finance/personal-finance/esic-extends-amnesty-scheme-deadline-to-dec-31-know-who-can-use-it-126121500457_1.html",
+"date": "2026-12-15T06:38:57Z",
+"summary": "Employers can now settle eligible ESI disputes, seek relief from damages and withdraw certain pending court cases until December 31, 2026",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "10814553bbbbf21c",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "HDFC Bank edges higher after management reshuffle, ESOP grant",
+"url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-edges-higher-after-management-reshuffle-esop-grant/article71816775.ece",
+"date": "2026-12-15T06:36:46Z",
+"summary": "The stock opened at \u20b9878, up from Monday\u2019s close of \u20b9875, and touched a high of \u20b9886.30 against a low of \u20b9875.30",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "c85cde4e2fca9108",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Rupee reclaims 92 mark, bond yields ease on US trade deal optimism",
+"url": "https://www.thehindubusinessline.com/markets/forex/rupee-reclaims-92-mark-bond-yields-ease-on-us-trade-deal-optimism/article71816573.ece",
+"date": "2026-12-15T06:10:20Z",
+"summary": "Softer crude oil prices and renewed foreign portfolio inflows lend support to the domestic currency, while the 10-year government bond yield eases to 7.18 per cent.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "5fcc77868e8ee13d",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Tax penalty shock: 1 in 3 taxpayers paid interest for missing advance tax",
+"url": "https://www.business-standard.com/finance/personal-finance/tax-penalty-shock-1-in-3-taxpayers-paid-interest-for-missing-advance-tax-126121500347_1.html",
+"date": "2026-12-15T05:50:26Z",
+"summary": "Getting TDS deducted every month? You could still be paying a tax penalty",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "7197a6dc13d1750f",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "Gold duty hike backfires? Unofficial imports estimated at $6 bn in Q3",
+"url": "https://www.business-standard.com/finance/personal-finance/11-gold-duty-hike-backfires-unofficial-imports-estimated-at-6-bn-in-q3-126121500313_1.html",
+"date": "2026-12-15T05:33:46Z",
+"summary": "Sharp decline in reported gold imports in 7 months of FY27 highlights the efficacy of the government's taxation policy on gold, but the sharp increase in unofficial gold imports masks its weakness",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "a7e83903b064ca32",
+"source": "Finextra",
+"kind": "news",
+"title": "The Sunday Afternoon Liquidity Trap: Why UK Instant Cross-Border Rails Test Bank Balance Sheets",
+"url": "https://www.finextra.com/blogposting/33768/the-sunday-afternoon-liquidity-trap-why-uk-instant-cross-border-rails-test-bank-balance-sheets?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T05:28:11Z",
+"summary": "Author: A finextra community member",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "8eeabf29631aa6b7",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts/articleshow/136747027.cms",
+"date": "2026-12-15T05:18:28Z",
+"summary": "Cloudflare said on Monday it signed a seven-year agreement worth more than $8.6 billion with an unnamed US-based AI company, as it looks to meet the surging demand for computing power needed to run AI agents at scale.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "a8531aa271d9705f",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "SEBI proposes freezing debit transactions in demat accounts inactive for five years",
+"url": "https://www.thehindubusinessline.com/markets/sebi-proposes-freezing-debit-transactions-in-demat-accounts-inactive-for-five-years/article71816529.ece",
+"date": "2026-12-15T05:08:26Z",
+"summary": "Regulator proposes closing zero-balance accounts after seven years and aligning dormancy norms for demat and trading accounts",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "74f6befddf55e047",
+"source": "Finextra",
+"kind": "news",
+"title": "Beyond Automation: Who Is Accountable When AI Agents Make Banking Decisions?",
+"url": "https://www.finextra.com/blogposting/33767/beyond-automation-who-is-accountable-when-ai-agents-make-banking-decisions?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T05:05:47Z",
+"summary": "Author: A finextra community member",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "735c13e1709cc7ce",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Australian regulators urge financial firms to bolster cyber defences as attacks mount",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount/articleshow/136746913.cms",
+"date": "2026-12-15T05:04:34Z",
+"summary": "The council said it would prioritise engagement with financial institutions on system-wide resilience and crisis preparedness, beginning with discussions among senior executives at major financial firms focused on cybersecurity.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "30fe44724c3585c3",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Crude oil price today: Brent edges up as OPEC projects higher demand outlook",
+"url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-edges-lower-despite-opecs-higher-demand-outlook/article71816544.ece",
+"date": "2026-12-15T05:02:32Z",
+"summary": "Brent oil futures at 10.09 am Tuesday: $85.08, up 0.35%. WTI February crude at $77.20, up 0.42%",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "5af77d3787d3897b",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Market may open positive on India-US deal but inflation may temper bulls",
+"url": "https://www.thehindubusinessline.com/markets/market-may-open-positive-on-india-us-deal-but-inflation-may-temper-bulls/article71816400.ece",
+"date": "2026-12-15T04:53:22Z",
+"summary": "The combination of weak global cues and an elevated domestic inflation reading could temper the optimism surrounding the positive GIFT Nifty indication",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India",
+"Americas"
+]
+},
+{
+"id": "390b4bd3a50b0699",
+"source": "Business Standard Finance",
+"kind": "news",
+"title": "EPFO 2026 year-ender: 5 changes subscribers should watch out for in 2027",
+"url": "https://www.business-standard.com/finance/personal-finance/epfo-2026-year-ender-5-changes-subscribers-should-watch-out-for-in-2027-126121500270_1.html",
+"date": "2026-12-15T04:51:14Z",
+"summary": "From a higher wage ceiling and faster claim settlements to proposed systematic withdrawals, here's how the retirement savings framework is changing",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "6ec3ff7ab45a0b08",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Govt benchmark bond yield drops to 3-week low on easing oil, Treasury yields",
+"url": "https://www.thehindubusinessline.com/markets/govt-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields/article71816563.ece",
+"date": "2026-12-15T04:46:52Z",
+"summary": "The benchmark 6.94% 2036 bond \u2060yield was at 7.1845%, as of 09:45 a.m. IST, its lowest level since November 25, after ending at 7.2050% on Monday.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "e89ef272cc46ce08",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Stocks to Watch, Dec 15: L&T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech",
+"url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
+"date": "2026-12-15T04:45:13Z",
+"summary": "Buzzing stocks: L&amp;T, Apollo Hospital, Happiest Minds, Fedbank, Ultratech, Acme Solar, PNC Infratech, Dynacons",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "d89709a57f3ed0dd",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Anjali Labtech to launch \u20b91,100-cr IPO on Dec 18; valuation pegged at \u20b99,000 crore",
+"url": "https://www.thehindubusinessline.com/markets/anjali-labtech-to-launch-1100-cr-ipo-on-dec-18-valuation-pegged-at-9000-crore/article71816556.ece",
+"date": "2026-12-15T04:44:14Z",
+"summary": "The IPO will close on December 22, while bidding for anchor investors will take place on December 17",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "b5e867ff311ed8f7",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Rupee rises 15 paise to 92.02/$ in early trade",
+"url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-15-paise-to-9202-in-early-trade/article71816557.ece",
+"date": "2026-12-15T04:34:57Z",
+"summary": "A marginally stronger greenback prevented a sharper rise in the local unit, according to forex traders.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "dd5cf6f2f55a46d9",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Sensex, Nifty rise as India-US trade deal lifts investor sentiment",
+"url": "https://www.thehindubusinessline.com/markets/sensex-nifty-rise-as-india-us-trade-deal-lifts-investor-sentiment/article71816516.ece",
+"date": "2026-12-15T04:07:18Z",
+"summary": "Investors weighed export-sector opportunities, crude oil prices, institutional flows and global cues as the domestic market began the session on a positive note",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India",
+"Americas"
+]
+},
+{
+"id": "78d9c525d7e2f5ef",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Gold drifts higher, US inflation data on radar",
+"url": "https://www.thehindubusinessline.com/markets/gold/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/article71816360.ece",
+"date": "2026-12-15T03:55:46Z",
+"summary": "Spot gold rose 0.9% at $3,695.95 per ounce, as of 0312 GMT, after registering a \u200csession low of $3,653.89 on Monday; US gold futures edged \u200c0.8% \u2060higher to $3,717.20",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "e8a7319828da7b54",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Rupee climbs to two-week high on US-India trade deal boost",
+"url": "https://www.thehindubusinessline.com/markets/forex/rupee-climbs-to-two-week-high-on-us-india-trade-deal-boost/article71816496.ece",
+"date": "2026-12-15T03:47:12Z",
+"summary": "The \u2060rupee rose 0.2% to 91.97, its strongest since December \u200b1",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "176ec9eb748a748c",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Google launches Gemini AI assistant to handle emails and errands",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-launches-gemini-ai-assistant-to-handle-emails-and-errands/articleshow/136745682.cms",
+"date": "2026-12-15T03:44:18Z",
+"summary": "Alphabet's Google on Monday launched a Gemini agent that flags urgent emails, manage schedules and carry out errands in the background as it pushes deeper into AI assistants. The launch comes as tech companies race to sell AI that can act on its own.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f12c88b897c7416b",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Apple delays some AI smartwatch features over privacy concerns",
+"url": "https://economictimes.indiatimes.com/tech/technology/apple-delays-some-ai-smartwatch-features-over-privacy-concerns/articleshow/136745299.cms",
+"date": "2026-12-15T03:15:03Z",
+"summary": "The delay comes amid growing backlash against AI-powered wearable devices, especially smart glasses, that have drawn scrutiny from countries around the world.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f48347042e9f0de4",
+"source": "Google News",
+"kind": "news",
+"title": "Temenos (SWX:TEMN) Stock May Be 40% Undervalued After Tokenisation Push - Yahoo Finance",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX2d4aUt6TUVqVXY2enRkOENrcFZpSm9ZNllGa0hnT1JzWWwwa1o1el9GX3hUZmQzdFVmTFVEMFRJX3BFb2RPSUVMa3BPaU1NSUxMLVM4RE1UWWRORnN4LXV1UXRoemVtWEp0V1dodE1VY0hwMGxqQmN0c25DU0YyejR4NW1jNHlVam9tOHFZUVVuUzFMN2c?oc=5",
+"date": "2026-12-15T03:15:00Z",
+"summary": "Temenos (SWX:TEMN) Stock May Be 40% Undervalued After Tokenisation Push &nbsp;&nbsp; Yahoo Finance",
+"query_tags": [
+"benchmark"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "a667d521b09ac96d",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Elon Musk's SpaceX faces mass litigation over AI-generated child sexual abuse images",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/elon-musks-spacex-faces-mass-litigation-over-ai-generated-child-sexual-abuse-images/articleshow/136745248.cms",
+"date": "2026-12-15T03:10:43Z",
+"summary": "An MDL brings related lawsuits before a single judge for pretrial proceedings, allowing the parties to coordinate evidence gathering and reducing the risk of conflicting rulings.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "1c537194168afb55",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Indian bonds may gain as inflation undershoots, oil eases",
+"url": "https://www.thehindubusinessline.com/markets/indian-bonds-may-gain-as-inflation-undershoots-oil-eases/article71816428.ece",
+"date": "2026-12-15T03:09:52Z",
+"summary": "The benchmark 6.94% \u20602036 bond yield is expected to move in a 7.16% to 7.22% band, a private bank trader said, after \u200cending at 7.2050% on Monday",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "bc7f27a70f90f31f",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say",
+"url": "https://economictimes.indiatimes.com/tech/technology/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say/articleshow/136744801.cms",
+"date": "2026-12-15T02:50:19Z",
+"summary": "The revelations come amid heightened concern around cyberattacks, which increasingly involve tools that deploy AI agents in multi-step hacks. Last week, several states took their unemployment portals offline because of cybersecurity issues.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "daccfd93eb0e06e1",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Macquarie Technology signs Anthropic lease for $709.5 million data centre",
+"url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/articleshow/136744759.cms",
+"date": "2026-12-15T02:32:17Z",
+"summary": "Macquarie Technology said on Tuesday it had signed a 15-year deal to lease a Sydney data centre to AI firm Anthropic, with the facility expected to cost about A$1.1 billion ($709.5 million) to build.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f3781697cf0cd843",
+"source": "Finextra",
+"kind": "news",
+"title": "UK fintech hiring growth slows in 2026",
+"url": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-15T00:01:00Z",
+"summary": "UK fintech vacancies are forecast to rise by just six per cent in 2026, a slowdown from growth of 28% in 2025, according to a report from Morgan McKinley and Vacancysoft Fintech.",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [
+"H6"
+],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "65597f3134939b2b",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena Limited Says Cloud Services Unaffected - Multibagg AI",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVnEtQnU5THZLSDJRMDhKU1I4bk1UMVNwbEZ1WFVCZmVETzNNSGpfcEpKS292UEMya3JoekNRVGpkdThnaTRDTWw5Qy1GaTc1Vmw2ajNCS1UwY0dVZS05MFpVTXRydXFDRjQwVWdSTGxubHd4QmVwQTJaYUlmSmluLWZWR1dUaUttbFlWV1JXeTJ1REU?oc=5",
+"date": "2026-12-14T21:43:07Z",
+"summary": "Intellect Design Arena Limited Says Cloud Services Unaffected &nbsp;&nbsp; Multibagg AI",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "34c7f734bef08802",
+"source": "Finextra",
+"kind": "news",
+"title": "Plaid eyes early 2027 IPO - WSJ",
+"url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj?utm_medium=rssfinextra&utm_source=finextrafeed",
+"date": "2026-12-14T19:44:00Z",
+"summary": "Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal.",
+"query_tags": [],
+"on_topic": true,
+"hypotheses": [
+"H9"
+],
+"regions": []
+},
+{
+"id": "bd84059408a00b8d",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "SEBI panel backs scrapping additional disclosure norms for FPIs",
+"url": "https://www.thehindubusinessline.com/markets/sebi-panel-backs-scrapping-additional-disclosure-norms-for-fpis/article71814565.ece",
+"date": "2026-12-14T16:14:08Z",
+"summary": "Proposal likely to get approved by SEBI board on December 22 as majority responses to consultation paper favour withdrawal",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f2f9e46453dec210",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "SEBI open to allowing mutual fund distributors to sell insurance, pension products",
+"url": "https://www.thehindubusinessline.com/markets/sebi-open-to-allowing-mutual-fund-distributors-to-sell-insurance-pension-products/article71814963.ece",
+"date": "2026-12-14T16:06:04Z",
+"summary": "The regulator says distributors could undertake multiple financial activities through separate entities, provided investor grievances are adequately addressed",
 "query_tags": [],
 "on_topic": false,
 "hypotheses": [],
@@ -289,16 +1760,14 @@
 "id": "7ccd26d93731e14b",
 "source": "Business Standard Finance",
 "kind": "news",
-"title": "Rupee closes at 9-month high, emerges as best-performing Asian currency",
+"title": "Rupee appreciates 22 paise to close at nine-month high of 92.19/$",
 "url": "https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html",
-"date": "2026-12-14T14:14:50Z",
+"date": "2026-12-14T14:14:31Z",
 "summary": "The rupee appreciated 0.27 per cent against the dollar on Monday, supported by easing commodity prices and expectations of fresh inflows, despite a record trade deficit",
 "query_tags": [],
 "on_topic": false,
 "hypotheses": [],
-"regions": [
-"Asia"
-]
+"regions": []
 },
 {
 "id": "be8c517aa3a848f2",
@@ -314,6 +1783,21 @@
 "regions": [
 "Europe"
 ]
+},
+{
+"id": "17bbcfff3915149d",
+"source": "Google News",
+"kind": "news",
+"title": "Best Online Banks Of 2026 - Forbes",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yLW82c3R4MGlNMGdfNDJoUlNLS09LS25JYnY3YTFIN1p6clZXaTA5WUNVWjZYbnFVTnZUcFkxelhXbnZ4QVBEOS1iWEtMQ2hqaWo0MWpiYnpXTUxReFJIU29Nd2ZsSUJQ?oc=5",
+"date": "2026-12-14T14:07:00Z",
+"summary": "Best Online Banks Of 2026 &nbsp;&nbsp; Forbes",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
 },
 {
 "id": "54e80e80d0dcf711",
@@ -746,7 +2230,7 @@
 "kind": "news",
 "title": "Building a women's health startup? First, convince your bank you're not an adult entertainment business - Tech.eu",
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3lmVWNEQWZHTmVRUE5paU9xZjlhWk96cWo2dktxU3ktUy1ySkdlVUVlZ3FFMzJDOXBfUHdMajNCUEw5OGM1ekJ5SHlQOHJBQXdLRERFWU41RGZSYlYtLURuMWZ3R0Q0QzlmdXljQWh5bXZBMXBxVGZFVGx3cWlKME90MXU5TFVBZ2lnRmVZZ3NhaW5tYk5FRUNhRDRla0Nxam9LUVMyeFFVMTdvYWplVXc2OG1hX202ZzJEWEZwUHBfbkNtV1E?oc=5",
-"date": "2026-12-14T09:00:56Z",
+"date": "2026-12-14T09:00:57Z",
 "summary": "Building a women's health startup? First, convince your bank you're not an adult entertainment business &nbsp;&nbsp; Tech.eu",
 "query_tags": [
 "platform",
@@ -2980,6 +4464,24 @@
 "regions": []
 },
 {
+"id": "45f6314e84635088",
+"source": "Google News",
+"kind": "news",
+"title": "Amazon's qcomm edge; Banking GCCs cut jobs - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPblpCdzVvaDZmMDlWRTcyQTZIc2VUcE9nTDNVaFlSQ2R4MFR3eldYNHdhSlUyZEozS2x4QTl6MUswU3JfWVFxU1VLcnhHSmU0QXUtTVdzRnlHbkZFN2c5UDVnbC11VmdJYlAzd2ZUQnhxRGNCYTFxN1ZQcjRRSVZISzlwUDVYclhxNFZ4VkZTemliRFRHR2puTnh1ZDVKRU81YXdwLUoxdTJTZHJaTXUwV1lwalpkaWNqM2J3dkN5Qjl6NmFqa19F0gHMAUFVX3lxTE1lWlpicV9QTkpCajk3LWU2ejVlZDYyMDk2N0xhY0t0T1RlZTJDM1JoLVlyaUJiLTdaOEcyRFZGczhWQjlFdE1UZFhXS0VSbzFSbm5oUmVlNVRtN2JvVndsM3VLaTJ2dkRheXNGWDVSb243T2xKaS1lWGprZ1B2T2RWSl9wRlpoeEVDNnI5WEFVQ29mUGNHQVhLSHdNM29mczJLNFZOTldlbFRUTGxXaWlCX1lhbkc2OHZ5UmM1RzNSaU8zbWJ0dGlpRmhfMA?oc=5",
+"date": "2026-12-11T02:06:00Z",
+"summary": "Amazon's qcomm edge; Banking GCCs cut jobs &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"GCC"
+]
+},
+{
 "id": "64ba925ed8ca19be",
 "source": "Hacker News",
 "kind": "forum",
@@ -3782,6 +5284,21 @@
 "regions": [
 "India"
 ]
+},
+{
+"id": "4db5005cff8f8347",
+"source": "Google News",
+"kind": "news",
+"title": "Temenos (SWX:TEMN) Stock Forecast & Analyst Predictions - Simply Wall St",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TYllIaVlnaWhLR2d3R3BUUmhDQmphTS1zOU1FVk05VTRDQkNfcUZDeU5iT3BVb3ZiN2YzVEJXSnVka0NfRWZKME1ES3J2SWFKNnEyNTFKcGtfNm9hYWVIY0d4VHBQUFZ5RnFLU1E1dGZHaVJ3RDZ0Qi1XYw?oc=5",
+"date": "2026-12-10T08:00:00Z",
+"summary": "Temenos (SWX:TEMN) Stock Forecast & Analyst Predictions &nbsp;&nbsp; Simply Wall St",
+"query_tags": [
+"benchmark"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
 },
 {
 "id": "c266eab6f46158cd",
@@ -4831,21 +6348,6 @@
 "regions": []
 },
 {
-"id": "17bbcfff3915149d",
-"source": "Google News",
-"kind": "news",
-"title": "Best Online Banks Of 2026 - Forbes",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yLW82c3R4MGlNMGdfNDJoUlNLS09LS25JYnY3YTFIN1p6clZXaTA5WUNVWjZYbnFVTnZUcFkxelhXbnZ4QVBEOS1iWEtMQ2hqaWo0MWpiYnpXTUxReFJIU29Nd2ZsSUJQ?oc=5",
-"date": "2026-12-07T14:07:00Z",
-"summary": "Best Online Banks Of 2026 &nbsp;&nbsp; Forbes",
-"query_tags": [
-"codification"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": []
-},
-{
 "id": "b9e44352da276340",
 "source": "Economic Times Tech",
 "kind": "news",
@@ -5179,24 +6681,6 @@
 "regions": []
 },
 {
-"id": "4f7216ba4121e72e",
-"source": "Google News",
-"kind": "news",
-"title": "People moves: PensionsEurope names new board line-up - Investment & Pensions Europe",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0dNTVlMZ1B4aUxYLUh5eng2RThna1VtOUx2b2RvWElkeEVsWWp5Tm9va0c3RTZHbWVyQ29NbzVJZ1BhMlFwaWVlcmQtRFV4aXpOUi1ZMWUzOFZlNDlpRWxHOGFPUkF6MHJDX3VnaUF4VjZVNS1IRXlCY2ZCRzV4OWNjT3duZDJnN29POEI1TnJyeElOSEJIZQ?oc=5",
-"date": "2026-12-03T13:49:23Z",
-"summary": "People moves: PensionsEurope names new board line-up &nbsp;&nbsp; Investment & Pensions Europe",
-"query_tags": [
-"platform",
-"europe"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": [
-"Europe"
-]
-},
-{
 "id": "adda2b33f8c671d9",
 "source": "Economic Times Tech",
 "kind": "news",
@@ -5209,6 +6693,43 @@
 "hypotheses": [],
 "regions": [
 "Asia",
+"Americas"
+]
+},
+{
+"id": "4f7216ba4121e72e",
+"source": "Google News",
+"kind": "news",
+"title": "People moves: PensionsEurope names new board line-up - Investment & Pensions Europe",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV0dNTVlMZ1B4aUxYLUh5eng2RThna1VtOUx2b2RvWElkeEVsWWp5Tm9va0c3RTZHbWVyQ29NbzVJZ1BhMlFwaWVlcmQtRFV4aXpOUi1ZMWUzOFZlNDlpRWxHOGFPUkF6MHJDX3VnaUF4VjZVNS1IRXlCY2ZCRzV4OWNjT3duZDJnN29POEI1TnJyeElOSEJIZQ?oc=5",
+"date": "2026-12-03T08:00:00Z",
+"summary": "People moves: PensionsEurope names new board line-up &nbsp;&nbsp; Investment & Pensions Europe",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "b3d7597d3abc230f",
+"source": "Google News",
+"kind": "news",
+"title": "US financial firms to hire 2,700 in India as global operations shift to cheaper hubs - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLUZId0ZVTUE2N0xJcG9yd1B0RkVDdXF3WlluS296TzI5Sm9HSGtwLVZJOUFyQXJkQkR1ZTlDbkx6TFF2YVBrWHl2TmJ3WG5wb0loYTVTNjRKN3Q5MWxqZGcwaC04aExobWc0czcxU2R0N1pRVFQxMnJqX0Q1QWhKVTJGbkM1bFFMaU5kb05kVE9PcDZidVFQTGVpWndlaWF4d0dpUVU1YWE5WFMtNFp0VlB0Q0NLRU84LUhzMFV2dzh0dGRRaThmYTZ4WVB3MXk3YmhRMnBISDl2YmpsTElCcGlsQlM1cVBVem5YcEdjSHljckloazdYZW8tQdIBgAJBVV95cUxQZWg1QlJKUTlKcmxBdjFTRk1BZlVQdVdJLVN6MmdwZlEySEI4V0oxWlB2bzBsV1c2VmtxbWJhRXFDNDI0b0RJNTdqcUJJVmxrRVhnTTZzem5vNnZSSjBYb2oxdWdXSHZxcV9tQmptX2lXN3hveTRzZHNUQlFkZXljS0tldmJnemM5QWhIOGYxdXViYnlrMWZEYWFnSEYyOHZoMUV5MTVYcnJpOWdJSDNBcFBabXp2RHpqYzg3RG5VSFlrRndjSFpiRE13U3lKRENLejlZZzlQR2Q4U29GQ3ZIb2Z3T010aUdBNFd1dzlUbFJpUFlSXzMtZHRLRHo5TUhF?oc=5",
+"date": "2026-12-03T08:00:00Z",
+"summary": "US financial firms to hire 2,700 in India as global operations shift to cheaper hubs &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India",
 "Americas"
 ]
 },
@@ -5404,6 +6925,42 @@
 "regions": []
 },
 {
+"id": "2bdb05b919aea159",
+"source": "Google News",
+"kind": "news",
+"title": "Uphold buys Germany\u2019s DLT Finance in high-eight-figure deal - CoinDesk",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnI1RThtTmVOS2ZZVFVQOUttRHJHNWs3bHdjRXY5Sm85OTNZdHV6YU1OYTlRUW05WWJEOV9RMjlGbWZjM2FYWG80cTVCOGVRSGd3Q1dSQlFUc0lKMUZzTlIwUlk4UDBQTXlZTjd5eF9abVg2bS02SmdZS2YtNEVnd3d5dndwOENLM3hCRlRvUGpDcGJ4OE9kVG5QZTNxTnVRRzduVFJtZDhzMjZhQmp6Wmxpb2NObTBIZGNsX3RRWjZkUQ?oc=5",
+"date": "2026-12-01T08:00:00Z",
+"summary": "Uphold buys Germany\u2019s DLT Finance in high-eight-figure deal &nbsp;&nbsp; CoinDesk",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
+"id": "0752c77a2d5a202e",
+"source": "Google News",
+"kind": "news",
+"title": "24 million jobs at risk? JP Morgan report flags AI's impact on employment - India Today",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUliNkExQWtSS0hfMVBHMmx5c212ZDlsNWlfSGNyaHBLcUE0b2IxMTVOWWJJTjdvclRKU0IyMWM2X1k5WWdYeXNPcHRVUDBOaWVOWEJQdHhEUV9KU0sxYTV2QXpHSTYybGNfT1RUWGhsM3hKR1QxVThWZGRGQXZsZTZRNmN2YWpqWXYwUDAtSU1XSGtXR0lCbWVGdE9EcUpfRHRzaFhjdTlueEFhZlExVVNRa0J4eGZfZVY4bW9wNnluZWNkX0Yw0gHMAUFVX3lxTE50T2tyTzhMSWZjWktwNlYzRU11SXNMb25RWEZ2V3lLNjlwWS1CbFlpSDFaZDBJVzB4d2R4c3ROLXlPdUI4ckhyMEIzQ3BqY0NQeVZhV1hKcTdpT3EwNUFqZ0dIRjFDczB4Y2djTjVvQzNBd2E0WUwtbW5kLTlZdWZ4a0xkZ0dyZFdYVXpoUjM4aXVqUXZJVTlRSFVDZGdmeU8xdjB1VERxSmlQZzliVkl3d1AyWGx4NWtIUGhQWk9PZ3ZTM2xQNWpYUS0tdQ?oc=5",
+"date": "2026-12-01T08:00:00Z",
+"summary": "24 million jobs at risk? JP Morgan report flags AI's impact on employment &nbsp;&nbsp; India Today",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
 "id": "700b985a09b6346f",
 "source": "Google News",
 "kind": "news",
@@ -5411,6 +6968,21 @@
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCLWhMSjZONjhCNDR1MFhGN0ZwTTNRYVRPdnFqSFltbVZZWHRBZXhqTHZnTTA3LWhndXg5RVpCWU9GNE9TUThuVk5QRkUzM2hac3hiS25jZmhkOHN1cDE4NnltN0RBbkJxVTJv?oc=5",
 "date": "2026-12-01T08:00:00Z",
 "summary": "Conversational AI for Sales: Benefits and Use Cases &nbsp;&nbsp; Shopify",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "870be95bdc5945b9",
+"source": "Google News",
+"kind": "news",
+"title": "Your Ecommerce Catalog Management Guide (2026) - Shopify",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMbXBQX0JzcjVyaUFUS25zeFVMUnhWQl9ZUkdwdUN3b1kwaUthanJVZm9IbVFfMGYtYklhUExLS0s5dEZYVTlsdjBnSWlSSnUtUnNlZ3g5Uk44ckFaSkdaZldKcktWUmM0TnUxR0RyeWw?oc=5",
+"date": "2026-12-01T08:00:00Z",
+"summary": "Your Ecommerce Catalog Management Guide (2026) &nbsp;&nbsp; Shopify",
 "query_tags": [
 "market"
 ],
@@ -5530,7 +7102,7 @@
 "kind": "news",
 "title": "Europe\u2019s Only Crypto ETF, BBIT, Now Live with AMINA as Sole Qualified Custodian - Business Wire",
 "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWmJMNUNnb0ZjeDRJLXRsbXprMGtMbnJ2X2pMVkw2ZVAwaEZ5eDVTRE9nb2ZORUdzekcxM215YVNqNUllOVQ5dDF3VUVfTVhiSVg2aC1DY21PcTBULVlfOEkwYTVrS0pUd0dZdFJtTFJ1cElPc29oRV9OZGcxcEJYc0tKM1RiaVhIWUxNZVhlV05pcjlOYkQ2ZVp0YldOandaelB4YnZneVdaNDR3RmJXYVNMRWROSThrY0cyUFZtdTg0SUFXN3FpbkJmdFRKdw?oc=5",
-"date": "2026-11-30T10:03:00Z",
+"date": "2026-11-30T08:00:00Z",
 "summary": "Europe\u2019s Only Crypto ETF, BBIT, Now Live with AMINA as Sole Qualified Custodian &nbsp;&nbsp; Business Wire",
 "query_tags": [
 "platform",
@@ -5632,6 +7204,39 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "d1f43279d1e2a540",
+"source": "Google News",
+"kind": "news",
+"title": "AI may put 24 million knowledge-worker jobs at risk globally over five years: JP Morgan - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObE1zSnpyOGdKWGpXTjlqWF90cER5b0xLaWtxcEYyWkhtQWxYVWdSdzZ6cWlwaklLNVFRc1pXWjRNTmRDVHJna3A4V1VDa0stLXRaU0tRcnBNbTROcEdZcEZNYjNyQURSWEtjVDBoWlRWNURhSHZIRnhYeDVoSmdVYjNLdHc3VW44NUFld1lxZTVNdllqQ1o5dkMwbGdNZ2IyNkZRSU96UDFCeFJNV0JMQmJxZ1Q0cGYtYXNyRVVYaGstWkFacS1xek5pYXpkWUYxZzdObWFKd1pNNmVPTXdfMnhXQWxLM2FoVEJLVjduTzRaVC12M3RyT1NBMlVnQdIBgwJBVV95cUxQRkZ5dU1FR1dzVEFqWkxZT2s2ZV84ZUJ0XzM5TnVLSzJOVWtXdkVfVGYzWWtoN3VBa2hfTTRvZHltME0xOVRpRktjMjlDa0Y3QjhXdWdfV3B1Vm83MDhQUl9yOERWd0w4U1BBd1pzSHdkQmo5Wk1wRkQzTU1WZjBLXzdCejFveWJtR2daOTFxMU1XWXpIaElUazY2aTExOWUya3ljdTh2T2dmczNVTU1xcnFkVE5VbVFYNUI1cE8xeUh4amxlQ2wwMm43c2VzZXEwc0U1ZGxwMC1aV3dXRFYyV1ZZZ2d6TFllNFlGVFpSb1BLdDhLQm5jQmlKWlprWFRMUWdv?oc=5",
+"date": "2026-11-27T08:00:00Z",
+"summary": "AI may put 24 million knowledge-worker jobs at risk globally over five years: JP Morgan &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f3b8183f368fdb4f",
+"source": "Google News",
+"kind": "news",
+"title": "Tata Motors tightens screws on quality as sales grow - Autocar India",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlZrazVFU2Z2ZFk2SmtWZWdCNUplb1owSWJDaUhQZVUtLUhQSXRBcnlCZGNJUU15amFqQmVBNFhlbVNMeGJyT0V0SS1qNVNqbzhVemNvZW0zbmZHTFdjdTBveTkxSHczelM2LXExTUItTnBvWmptUkFsYnJoakR0SzBqZ1VFbXNHZy1Mb3JER3k5cWc4enVUZG9wa3pTd9IBowFBVV95cUxNNHBoMzRRVFNSTk5PXzFXWXlVTFFWY05RYlA0bW5vR3owOFVBaElHUl9nTDFobllIbHc0cF9SZWNncjAwNW15emdWcVRxSjdjQUtnbnhLN29Za3h4WXBqelZFN1VSQk9lMmVaS2tDdmoyckJ0Q1pUNTBrbGxOa1RoMFdUWm1tMXcteXkyVFk1SE9lRWdPX3BzWG1wRDhxM0VPZVRZ?oc=5",
+"date": "2026-11-27T08:00:00Z",
+"summary": "Tata Motors tightens screws on quality as sales grow &nbsp;&nbsp; Autocar India",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
 },
 {
 "id": "20bc34951be80db4",
@@ -5992,13 +7597,13 @@
 "regions": []
 },
 {
-"id": "06b12c96cb8033f4",
+"id": "2bd57767acfdb41f",
 "source": "Google News",
 "kind": "news",
-"title": "Gwalior\u2019s \u20b95500-crore telecom zone enters allotment stage: Investment, jobs and technological self-relia.. - ET Government",
-"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEVqeFlBWFo3anJTamNfM1JDQjczamNSRUM5RVpUQW5RanFnQlFwcTl0T241MklNRFN6aXJiclVKLUx1RXFlVENGX2dvejZXdU8xWWJRVWhTaS1zR2JKQ3I4YWt6b19PeC1nNkZqQlVEUi1fZDhqaXhXLTVhVDJGT0xsTzZLTWFwTTYtdGdLRkdhX0VoQ1lNcHJUNDA1UDBzTW1SanlNRUZmYjlqTlJhdVduR1lmNGJGZGNaTjVCRzhXRzhtakREdUg0OHJHZGtrZkdrdkl2REVwWjE0dDJnRTRLNjMwa2xnTVR6OHRiSUd2cWdHSnpuZGRGSHduc0c5NVJhR0lGcDFkS1lt0gGSAkFVX3lxTFAxVklvYUFLeEp2elh0bFpvVzVoZmU2WjFweHB5bFJoX2NyWG5lLUZsZ0tCX1prWWNqUnl5aUwyS1lKdFY4RE4tWGdUT3lFLTgwbTUtUlhwYktSbzRLMHdNam1UQW5VdXdibzQyWUxodWxTbEtZX1k1WExzV3ZCZXQ5enpqNG9HTTdNVnRyUUtMenI4OW9wQ0ttd3dLUlVSVEswd0FaZUpURmlNRFBCNkdBbXFrLXlaMGxzbmZUSnBHX1lYQWVldU9PeVZZckZUWWVJRGxXb0dld01fYVJ4R3E2OVJodWRhaG9aUktMWm5uSllFQzZjdVdnLU5GZFNPVzhZak5QQnRhc2dMYzNTNkJSS0E?oc=5",
+"title": "Federal Bank Brings AI Interviews to Graduate Apprentice Hiring - Elets BFSI",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMVBfNEdLQWNQc1pRWkdJSEp5YVZmVWhBU3dEZmNaLXpVaTNOU3JhX1RxMzhCd3ZsX2RwazFIUFZmNnBNbTRVS0RSbndrU1dMUWFyQnhEeEo4ZnlteGtQbUQ3ZjlBbmM?oc=5",
 "date": "2026-11-21T08:00:00Z",
-"summary": "Gwalior\u2019s \u20b95500-crore telecom zone enters allotment stage: Investment, jobs and technological self-relia.. &nbsp;&nbsp; ET Government",
+"summary": "Federal Bank Brings AI Interviews to Graduate Apprentice Hiring &nbsp;&nbsp; Elets BFSI",
 "query_tags": [
 "talent",
 "india"
@@ -6008,13 +7613,13 @@
 "regions": []
 },
 {
-"id": "2bd57767acfdb41f",
+"id": "06b12c96cb8033f4",
 "source": "Google News",
 "kind": "news",
-"title": "Federal Bank Brings AI Interviews to Graduate Apprentice Hiring - Elets BFSI",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lMVBfNEdLQWNQc1pRWkdJSEp5YVZmVWhBU3dEZmNaLXpVaTNOU3JhX1RxMzhCd3ZsX2RwazFIUFZmNnBNbTRVS0RSbndrU1dMUWFyQnhEeEo4ZnlteGtQbUQ3ZjlBbmM?oc=5",
+"title": "Gwalior\u2019s \u20b95500-crore telecom zone enters allotment stage: Investment, jobs and technological self-relia.. - ET Government",
+"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOcEVqeFlBWFo3anJTamNfM1JDQjczamNSRUM5RVpUQW5RanFnQlFwcTl0T241MklNRFN6aXJiclVKLUx1RXFlVENGX2dvejZXdU8xWWJRVWhTaS1zR2JKQ3I4YWt6b19PeC1nNkZqQlVEUi1fZDhqaXhXLTVhVDJGT0xsTzZLTWFwTTYtdGdLRkdhX0VoQ1lNcHJUNDA1UDBzTW1SanlNRUZmYjlqTlJhdVduR1lmNGJGZGNaTjVCRzhXRzhtakREdUg0OHJHZGtrZkdrdkl2REVwWjE0dDJnRTRLNjMwa2xnTVR6OHRiSUd2cWdHSnpuZGRGSHduc0c5NVJhR0lGcDFkS1lt0gGSAkFVX3lxTFAxVklvYUFLeEp2elh0bFpvVzVoZmU2WjFweHB5bFJoX2NyWG5lLUZsZ0tCX1prWWNqUnl5aUwyS1lKdFY4RE4tWGdUT3lFLTgwbTUtUlhwYktSbzRLMHdNam1UQW5VdXdibzQyWUxodWxTbEtZX1k1WExzV3ZCZXQ5enpqNG9HTTdNVnRyUUtMenI4OW9wQ0ttd3dLUlVSVEswd0FaZUpURmlNRFBCNkdBbXFrLXlaMGxzbmZUSnBHX1lYQWVldU9PeVZZckZUWWVJRGxXb0dld01fYVJ4R3E2OVJodWRhaG9aUktMWm5uSllFQzZjdVdnLU5GZFNPVzhZak5QQnRhc2dMYzNTNkJSS0E?oc=5",
 "date": "2026-11-21T08:00:00Z",
-"summary": "Federal Bank Brings AI Interviews to Graduate Apprentice Hiring &nbsp;&nbsp; Elets BFSI",
+"summary": "Gwalior\u2019s \u20b95500-crore telecom zone enters allotment stage: Investment, jobs and technological self-relia.. &nbsp;&nbsp; ET Government",
 "query_tags": [
 "talent",
 "india"
@@ -6052,22 +7657,6 @@
 "regions": []
 },
 {
-"id": "eb8bdb8d1831efec",
-"source": "Google News",
-"kind": "news",
-"title": "UBS, Chainlink Develop Blockchain for Structured Products - Markets Media",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTlAtNm44S21QU010U2t3cFFodG1sWEtraWpqNHFxVnBROGtLVEFET1RnQl9oU2hlRmo3VVp5NkFxa0RFWFNnVlBjc2VNS3V5c0xxc2lXVnZDb2RGZHlrNmV2SG84N3dnNXRxLTdqdzVkajhiZkpOQUxOdXpncmc5Y3dSTHRZdnBKTDQ5dXJDaFhtRk5OUGd2ZDV4UUNqVE00d3c?oc=5",
-"date": "2026-11-20T08:00:00Z",
-"summary": "UBS, Chainlink Develop Blockchain for Structured Products &nbsp;&nbsp; Markets Media",
-"query_tags": [
-"platform",
-"europe"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
-},
-{
 "id": "13ed020d356dc656",
 "source": "Google News",
 "kind": "news",
@@ -6094,6 +7683,37 @@
 "codification"
 ],
 "on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "dd71cc8743610c87",
+"source": "Google News",
+"kind": "news",
+"title": "GTA VI shatters records with $3.8 billion in first-day sales - Euronext Markets: Real-time Stock Market Data | live",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV1ZFVkJuT0tOdDRiNElkOFpRY3ZOT3htOHlFUFBSaHBjS0poM01aYU5ocXdBVWM2emJOWG9tTDhocUpNNUI0S2RqMjMyX1Z3SkhOcEZJNS1RbWVqX19Ob0JoTWRjM1lHWG1LTnNsSVpsSUxoVXdWRW56TURyYVdpY3BaVG1nX1ExMUlUZG5yVm1mOUxuS0ltbTJB?oc=5",
+"date": "2026-11-20T08:00:00Z",
+"summary": "GTA VI shatters records with $3.8 billion in first-day sales &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "eb8bdb8d1831efec",
+"source": "Google News",
+"kind": "news",
+"title": "UBS, Chainlink Develop Blockchain for Structured Products - Markets Media",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTlAtNm44S21QU010U2t3cFFodG1sWEtraWpqNHFxVnBROGtLVEFET1RnQl9oU2hlRmo3VVp5NkFxa0RFWFNnVlBjc2VNS3V5c0xxc2lXVnZDb2RGZHlrNmV2SG84N3dnNXRxLTdqdzVkajhiZkpOQUxOdXpncmc5Y3dSTHRZdnBKTDQ5dXJDaFhtRk5OUGd2ZDV4UUNqVE00d3c?oc=5",
+"date": "2026-11-20T08:00:00Z",
+"summary": "UBS, Chainlink Develop Blockchain for Structured Products &nbsp;&nbsp; Markets Media",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -6150,6 +7770,22 @@
 "regions": []
 },
 {
+"id": "f3157295304dbad5",
+"source": "Google News",
+"kind": "news",
+"title": "Chainlink Develops Blockchain Solution with UBS for the $2+ Trillion Global Structured Products Market - PR Newswire",
+"url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObFlvZXc3TGkzbzdvLVppRGZkbVZaYjZNc2VfY3VwNUo3WGF2YXVoRXJNa0JFeHNWRG5ISFJkZ05EdGJMUGVsWTVaMm82LW1OdnloQXRLNFR0UFBNVHh6Rm1qbzNWWW9YYjhCQ2tfOTdoRnpoRlc5ZGJSVXlJRFd0RUhUMUdnZThGV0tGejdqV2loVHZVeWhnOFZobG1UcnpIZVB0aXRyNzkzbjJqbFBtcG5kWVpCS3AtU2U3bFhoLVFaQTR2QWhiZURsQW5SWlgwOXQzNHEtZ3NhcVM1TTktRVI3dkltdjF2ZFE3Wg?oc=5",
+"date": "2026-11-19T08:00:00Z",
+"summary": "Chainlink Develops Blockchain Solution with UBS for the $2+ Trillion Global Structured Products Market &nbsp;&nbsp; PR Newswire",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "19b3cbf3bea12ebb",
 "source": "Google News",
 "kind": "news",
@@ -6159,6 +7795,38 @@
 "summary": "Intellect Design Arena wins two Datos Insights wealth management awards &nbsp;&nbsp; scanx.trade",
 "query_tags": [
 "benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "39278e29dcb57d6d",
+"source": "Google News",
+"kind": "news",
+"title": "West Bengal\u2019s new investment policy prioritises jobs, investor confidence: Principal Secretary - ET Government",
+"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM0JXc01Cc25abldzMWVmVFkwbG5kNnl3SWxPMEl5RTVLejdpNGV5d2lqd0h5NDczVEtUMEZ0dEc3cTFfazQ5SGUzZ3h6N1VIdlNLazJHU2pwbUJJUzJhdUI4WlAtcWY3dGRhRGxJLWFKRGY1TnRkb0ZidmlGdFZiSmRHbnlfdFgyNmQ2SS1IOUtJZWwzNW54d1JyUWhUS3hYTktKZWF4STFkNU9OQlVCaG5NN3NaQzd4c0FaRFZoQzdyMkdwQzcxallvS1RTZnU4VmRGSXlyMVdRQ05PTkt1QXNoMEVzQWlTcE1icTVFQkRnZVHSAfgBQVVfeXFMT1NHNkNxeEVvNDJCMzE0N1p5aXl2M3FWY0FqcjJzcTMtQnZjWTZuS3VFa1E2QW1UbHVuWGNSdl9oM2IwS3E1eFNCRDBaZFZYcUR0ZkpQcmp3dmN4bDF1TkNyUm1NaWJxRzdhbTdYNXN6UDlTQkVaLXhMX1Y4cjJXaFhOZXdVUFRycFA3RUZ1TE50cHUzM0k2ZVdWMmZ1MHB0UGNMcFE5ZjRJbXBSblpwTENXWmFtMXVZV2N4SjloVGlub2Q5OTZTcE9CalRPVUpMa0gxdWFiWnJpYU5KeHhhRlVUS2N4SzR4bURBWkhDWThLbkxOdzVKenM?oc=5",
+"date": "2026-11-19T08:00:00Z",
+"summary": "West Bengal\u2019s new investment policy prioritises jobs, investor confidence: Principal Secretary &nbsp;&nbsp; ET Government",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "e7c4943fe28defa1",
+"source": "Google News",
+"kind": "news",
+"title": "Bank of Baroda Wealth Executive Online Exam Scheduled for 28 November 2026 - Elets BFSI",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTBxZkZJWjY3WXFKOG9kMEJKZnNCM01JTGR6LWhZZTNseUhpWHdDaFdoX01ocndnNTBDbEVtQWl3UThwa2ZibER1R1h2eXktM1BiUlJId1RiVUlQdVM0VzRGQ3VMcF9hSlFSR1p1d2k1c2t2WU0yX1dCWTN6X1dtWldfSUwzSk1fczF6eThkM3A4cVA2cWhpSFF6Nms2b0xl?oc=5",
+"date": "2026-11-19T08:00:00Z",
+"summary": "Bank of Baroda Wealth Executive Online Exam Scheduled for 28 November 2026 &nbsp;&nbsp; Elets BFSI",
+"query_tags": [
+"talent",
 "india"
 ],
 "on_topic": true,
@@ -6230,24 +7898,22 @@
 ]
 },
 {
-"id": "7bf91ff28dca04a6",
+"id": "addc952d17302c19",
 "source": "Google News",
 "kind": "news",
-"title": "Intellect Design Arena launches SaaS-based banking platform in Asia - CNBC TV18",
-"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMGJpSUh2RWJuNEVTdk5zR01hVjRLRWRmbVNMOVdyUHc4ZXBtX3czSkZOWDhvVUZKWDJ1R2lkWjB0amVnVmgyVTBiNkNHS09NMkw3M090eXhGZlJnRW1jeXJCa0paNGtnZVE3ZElzbVEtUFkyb0E0TkF5ZGNWR1JHdTBwS0VYcm5jUlBCcV9XM2p2a3oxZUVIVFZVTzZqem5Ib0RlZ3VhQ2k2MGVYSkttR0dhbHltOHg2bTFnSEx4R0JrNGxLR1hQLU1IOVo2ZUhXM3fSAdcBQVVfeXFMTTF1VW1FYmxiTWVGZUVXQzVONUdoYnlzWFlGNmVRcVhOQUh2Zy1WbVpvbDBrUlhaUU11X3ZpT3RnNlJQYl9QNkFBTE5FZWNnc2s5SG5qRHNWRnlPOWhQcXVzQXlObHphQ19sSXBISTY1QVNieVB2aWp2NUt1WW1pM1BUdHd2TE93TnJzUmlYN1JpUWFvYTBUTVNMS183VEZQMzhrZnJtY2R0RWQwbGljNWJxMlh1RE1xMGJEV1BXeUNRRWJuUnk5VTVrLWF6UEU3S1BiNF9KUUk?oc=5",
+"title": "Mobius Life Secures Major Partnership to Power Marsh UK Pension Platform - FF News",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2czLUhyb3ZfTUZZQ3d0WnFYaHlIUDRfeDYtSmd0c0tzVUc2M0RiUTBhQ2dseU0wMElrT0pzRzNfVk1jNEtxa0VNRE5XcnJLQkhKMUlOdWtZZGQyQVp0eTNsSzNGdmNhY2V3eEEyeDNsMHNRTG8xSGZQdFUxZmd5c2NXUnM2M1hJSEdEZktQd0x1bDkzel91eHQ5el9takdoejhtN09JaXQ?oc=5",
 "date": "2026-11-18T08:00:00Z",
-"summary": "Intellect Design Arena launches SaaS-based banking platform in Asia &nbsp;&nbsp; CNBC TV18",
+"summary": "Mobius Life Secures Major Partnership to Power Marsh UK Pension Platform &nbsp;&nbsp; FF News",
 "query_tags": [
-"benchmark",
-"india"
+"platform",
+"europe"
 ],
-"on_topic": true,
-"hypotheses": [
-"H3",
-"H6"
-],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
-"Asia"
+"Europe",
+"Americas"
 ]
 },
 {
@@ -6284,6 +7950,27 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "7bf91ff28dca04a6",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena launches SaaS-based banking platform in Asia - CNBC TV18",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMGJpSUh2RWJuNEVTdk5zR01hVjRLRWRmbVNMOVdyUHc4ZXBtX3czSkZOWDhvVUZKWDJ1R2lkWjB0amVnVmgyVTBiNkNHS09NMkw3M090eXhGZlJnRW1jeXJCa0paNGtnZVE3ZElzbVEtUFkyb0E0TkF5ZGNWR1JHdTBwS0VYcm5jUlBCcV9XM2p2a3oxZUVIVFZVTzZqem5Ib0RlZ3VhQ2k2MGVYSkttR0dhbHltOHg2bTFnSEx4R0JrNGxLR1hQLU1IOVo2ZUhXM3fSAdcBQVVfeXFMTTF1VW1FYmxiTWVGZUVXQzVONUdoYnlzWFlGNmVRcVhOQUh2Zy1WbVpvbDBrUlhaUU11X3ZpT3RnNlJQYl9QNkFBTE5FZWNnc2s5SG5qRHNWRnlPOWhQcXVzQXlObHphQ19sSXBISTY1QVNieVB2aWp2NUt1WW1pM1BUdHd2TE93TnJzUmlYN1JpUWFvYTBUTVNMS183VEZQMzhrZnJtY2R0RWQwbGljNWJxMlh1RE1xMGJEV1BXeUNRRWJuUnk5VTVrLWF6UEU3S1BiNF9KUUk?oc=5",
+"date": "2026-11-18T08:00:00Z",
+"summary": "Intellect Design Arena launches SaaS-based banking platform in Asia &nbsp;&nbsp; CNBC TV18",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [
+"H3",
+"H6"
+],
+"regions": [
+"Asia"
+]
 },
 {
 "id": "91be7da4a81b2a5b",
@@ -6359,22 +8046,6 @@
 "regions": []
 },
 {
-"id": "648b29b1bde930ab",
-"source": "Google News",
-"kind": "news",
-"title": "2027 Engineering and Construction Industry Outlook - Deloitte",
-"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
-"date": "2026-11-17T08:00:00Z",
-"summary": "2027 Engineering and Construction Industry Outlook &nbsp;&nbsp; Deloitte",
-"query_tags": [
-"talent",
-"india"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": []
-},
-{
 "id": "ae5a53abd8df86df",
 "source": "Google News",
 "kind": "news",
@@ -6394,6 +8065,22 @@
 "GCC",
 "Americas"
 ]
+},
+{
+"id": "648b29b1bde930ab",
+"source": "Google News",
+"kind": "news",
+"title": "2027 Engineering and Construction Industry Outlook - Deloitte",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZW9fNElleEEzblpsRjR0YjBVdHEyS1dEdDM2ZktYUEd5VDYzQklySVRfX1laQW5TSmJ0M3lzenFxNGs4NlpVYmR0RE9XWTBhdTJsOXlEYVNNbWFMWS1jczlVWFhBb2cweDE4WWxRQkFzM2VDckd3N0RGU29RNEZlZ1VxcXUwclFXT3Y3cVFxWExkUk1hZ0RBV0toaXJSbW1UbjdwdFdNZkp1S0wycUhBa1FyM2dKTVlxUjFoUDgxUHFsbFU1TFpr?oc=5",
+"date": "2026-11-17T08:00:00Z",
+"summary": "2027 Engineering and Construction Industry Outlook &nbsp;&nbsp; Deloitte",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
 },
 {
 "id": "ba23f37396b72b12",
@@ -6863,6 +8550,22 @@
 "regions": []
 },
 {
+"id": "faf60191cb366a0e",
+"source": "Google News",
+"kind": "news",
+"title": "The world\u2019s best software provider for cash management 2026: Intellect Design Arena - Euromoney",
+"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWlljMGc1UGpXZHcta1hFMVl4dnJkanJEekdobm1yc1JtbDBiUDUxd1p5aDhod3NDWktLNHEzN2tvUkdsTW1EY3hOREdyQlR3UVFWSWtTTlBkNmJ2d05MZEYyTEVwUWlzcHpGbmNwQXRrUkJHbEI2bU5haWozbzNWVGFNU1BOVTB6Y2NaYXNzWjVLTUQzd0k0Y3U3VF9abUxlNHVhbWRXZzFKT2NfQzNRbzl0MkhrbHhjeGl0NVNMUy1tMlZKNnl1TTdsN1VwdEtfVzFRaUZuUmR5YzlDZERsX056MlJ2ajhwNjQ5RlFIUVNUdw?oc=5",
+"date": "2026-11-05T08:00:00Z",
+"summary": "The world\u2019s best software provider for cash management 2026: Intellect Design Arena &nbsp;&nbsp; Euromoney",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "592fa596195fdb0a",
 "source": "Google News",
 "kind": "news",
@@ -6878,13 +8581,13 @@
 "regions": []
 },
 {
-"id": "dd29aee57804fa5a",
+"id": "6e9b21c5c3d43a9a",
 "source": "Google News",
 "kind": "news",
-"title": "Newgen Fell 54% While Profit Rose - Simply Wall St",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUx3bmlvd28tck9ONGp4dE5DamtERDA1cXA1S2d1OTc1Zk5YbzBySVRNQjVXVVhYa3pPNmtQdFRaNkdiWFNfRUxLN1hyNldpV3dQTGxObTJSUkpMUkw1RE1wMHFMTHBFQmtzV2U1MFcwT1ZnenB2QnVPYUtMNEFIbHRxcXplUG5WdllodkJvVWNtZG5TTjRVTjFvTERCMENrRHQwMDhtLXZSamJaU2dDcGp1NUs3LWt5RFI4WS1DT2RiTXc?oc=5",
+"title": "CECOM town hall highlights leadership transitions, workforce initiatives, and modernization priorities - Army.mil",
+"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlp5NE5tZW9kdWtkbmN6WVhYOEJOU2NnQU1hdVN2MmNSSndzUU1pRDk4RWZXS1hNTG5FNGNOMnFUWVR1cm1rZmVXUmd4Z0h6cFJoZUZjamtoNmM0cVp0Mk1sLV94MXVrT1dGSkZsR1ZBRjZaT2o3cDFGNEVNenUzN3RLWnpWME5ERU80b3pMT2c2RWZpOWQwejZXejVMa0JoejJMN3NvaEREZWZXd3JHY1F5SnNNY254M01vanR1Z2Yzd2NTSElLT2NOVUlnY05DRVHSAdcBQVVfeXFMUEt6ZDFXNGdIdkU5bHFESnhlUUEtc2NtdXR4Yk5HVEpsQUhWNXNvcFV6TURYU3EyWW5KQzQ5ek80a0ZTdGFnRjNPanpKaU56U0JwNTZQYWpzWV9pVWlzeGR6bWRFQ2NUZnBJSEtCSzZxZHNnUVhvSlFwSHhDcmNCZnp2RlozWGpXTmIycHdBVGRDZTRmdXVxZ2FUaUVpSF9OdWVCeFA5X1NZV2N6UDFoQzlRRF94bDdnNDFNU0FidmlaUzBFUzBacURZT2ZtOV9oMkQ2bnBLa3M?oc=5",
 "date": "2026-11-05T08:00:00Z",
-"summary": "Newgen Fell 54% While Profit Rose &nbsp;&nbsp; Simply Wall St",
+"summary": "CECOM town hall highlights leadership transitions, workforce initiatives, and modernization priorities &nbsp;&nbsp; Army.mil",
 "query_tags": [
 "codification"
 ],
@@ -6893,13 +8596,28 @@
 "regions": []
 },
 {
-"id": "6e9b21c5c3d43a9a",
+"id": "8c139905cc5ac78a",
 "source": "Google News",
 "kind": "news",
-"title": "CECOM town hall highlights leadership transitions, workforce initiatives, and modernization priorities - Army.mil",
-"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlp5NE5tZW9kdWtkbmN6WVhYOEJOU2NnQU1hdVN2MmNSSndzUU1pRDk4RWZXS1hNTG5FNGNOMnFUWVR1cm1rZmVXUmd4Z0h6cFJoZUZjamtoNmM0cVp0Mk1sLV94MXVrT1dGSkZsR1ZBRjZaT2o3cDFGNEVNenUzN3RLWnpWME5ERU80b3pMT2c2RWZpOWQwejZXejVMa0JoejJMN3NvaEREZWZXd3JHY1F5SnNNY254M01vanR1Z2Yzd2NTSElLT2NOVUlnY05DRVHSAdcBQVVfeXFMUEt6ZDFXNGdIdkU5bHFESnhlUUEtc2NtdXR4Yk5HVEpsQUhWNXNvcFV6TURYU3EyWW5KQzQ5ek80a0ZTdGFnRjNPanpKaU56U0JwNTZQYWpzWV9pVWlzeGR6bWRFQ2NUZnBJSEtCSzZxZHNnUVhvSlFwSHhDcmNCZnp2RlozWGpXTmIycHdBVGRDZTRmdXVxZ2FUaUVpSF9OdWVCeFA5X1NZV2N6UDFoQzlRRF94bDdnNDFNU0FidmlaUzBFUzBacURZT2ZtOV9oMkQ2bnBLa3M?oc=5",
+"title": "Tata Motors Crosses 6 Lakh Car Sales in 2026 for the First Time \u2013 Punch, Nexon and Sierra Drive Record Growth - Autopunditz",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tMEV0dWdWaUpHWmRLcE9vN2hqRHJJRU1TWWo0T0dKZU12SGFvTGZYbXVjVEhzTmVVMnM5dEJWUm1JdDNwWjhPWXExY21sS3M1bjAxTWZVcXZLMmxVWTFjX2VLSGpwWVVwT0tvdTNoWEZDLUYtdkNKRU4wT2hrZ2s?oc=5",
 "date": "2026-11-05T08:00:00Z",
-"summary": "CECOM town hall highlights leadership transitions, workforce initiatives, and modernization priorities &nbsp;&nbsp; Army.mil",
+"summary": "Tata Motors Crosses 6 Lakh Car Sales in 2026 for the First Time \u2013 Punch, Nexon and Sierra Drive Record Growth &nbsp;&nbsp; Autopunditz",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "dd29aee57804fa5a",
+"source": "Google News",
+"kind": "news",
+"title": "Newgen Fell 54% While Profit Rose - Simply Wall St",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUx3bmlvd28tck9ONGp4dE5DamtERDA1cXA1S2d1OTc1Zk5YbzBySVRNQjVXVVhYa3pPNmtQdFRaNkdiWFNfRUxLN1hyNldpV3dQTGxObTJSUkpMUkw1RE1wMHFMTHBFQmtzV2U1MFcwT1ZnenB2QnVPYUtMNEFIbHRxcXplUG5WdllodkJvVWNtZG5TTjRVTjFvTERCMENrRHQwMDhtLXZSamJaU2dDcGp1NUs3LWt5RFI4WS1DT2RiTXc?oc=5",
+"date": "2026-11-05T08:00:00Z",
+"summary": "Newgen Fell 54% While Profit Rose &nbsp;&nbsp; Simply Wall St",
 "query_tags": [
 "codification"
 ],
@@ -7204,6 +8922,22 @@
 "regions": []
 },
 {
+"id": "8803162bf9604817",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena rises 4.85% in Monday's session - Global Banking & Finance Review",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZk9Nb3VrU21KNnAyZlFKcVlCa3VsRkV3OUtSREJIQkZzMlRxVng0V3p2SEhST3puc09aUzltSnkxeTRBSDYxZVNyeGxhUWJCTWg0cENBeFdxT3Z0NHcxVnR0cTQtdC05RlV3bDhtcndSeTFuY3RZclVaU1JzTUtrWlhwamV3MkF0UG1oNEZ2V25jYU50Wjk4Uw?oc=5",
+"date": "2026-11-02T08:00:00Z",
+"summary": "Intellect Design Arena rises 4.85% in Monday's session &nbsp;&nbsp; Global Banking & Finance Review",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "0f857c2ebc49f376",
 "source": "Google News",
 "kind": "news",
@@ -7223,10 +8957,10 @@
 "id": "9750f52f1008d8cb",
 "source": "Google News",
 "kind": "news",
-"title": "Jefferies CEO Visits India as US Firm Eyes Expansion, Hiring - Bloomberg",
+"title": "Jefferies CEO Visits India as US Firm Eyes Expansion, Hiring - Bloomberg.com",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMk8zcFhVUTdJVTktWXRvN0FnNEdNbTFXMVZYbDA3cTJYdk14djVYeVpMS2ZGSzlZYmpEb2kweWhkNkRQMHBPZmxJVnk0eVNBUlpHLUQ2OGhoelp6S1N0UzQ5aFphSnp1Rm9pUHlST2NBRmwyYXBNWnhOb0xYOHh6a1d3dml5SkJheVUxbG1jSURaeHdwZW5ZcG5qQXp1dWtfbGwyTU9pcml3ajJmdzcw?oc=5",
 "date": "2026-11-02T08:00:00Z",
-"summary": "Jefferies CEO Visits India as US Firm Eyes Expansion, Hiring &nbsp;&nbsp; Bloomberg",
+"summary": "Jefferies CEO Visits India as US Firm Eyes Expansion, Hiring &nbsp;&nbsp; Bloomberg.com",
 "query_tags": [
 "talent",
 "india"
@@ -7273,22 +9007,6 @@
 ]
 },
 {
-"id": "8803162bf9604817",
-"source": "Google News",
-"kind": "news",
-"title": "Intellect Design Arena rises 4.85% in Monday's session - Global Banking & Finance Review",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZk9Nb3VrU21KNnAyZlFKcVlCa3VsRkV3OUtSREJIQkZzMlRxVng0V3p2SEhST3puc09aUzltSnkxeTRBSDYxZVNyeGxhUWJCTWg0cENBeFdxT3Z0NHcxVnR0cTQtdC05RlV3bDhtcndSeTFuY3RZclVaU1JzTUtrWlhwamV3MkF0UG1oNEZ2V25jYU50Wjk4Uw?oc=5",
-"date": "2026-11-02T08:00:00Z",
-"summary": "Intellect Design Arena rises 4.85% in Monday's session &nbsp;&nbsp; Global Banking & Finance Review",
-"query_tags": [
-"benchmark",
-"india"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
-},
-{
 "id": "aa75ce934c35443c",
 "source": "Hacker News",
 "kind": "forum",
@@ -7320,13 +9038,31 @@
 ]
 },
 {
-"id": "f3d10cf2ed943eab",
+"id": "0672a76b505d5033",
 "source": "Google News",
 "kind": "news",
-"title": "Intellect Design Arena Q2: Shares plunge 17% on margin contraction, subdued profit growth - CNBC TV18",
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRXNubDdjT1BNb0lLMDlFbGY5NGFzektXbm9WX2JkQ3AxX3RaQ1dJeWlCcGFIZ2Z0Y0JZYjFZNEcxbjlqNDQ2Rks2NHp5SkMtRXlyVHFhY3NweDB4OGd4T1lvR2p1ajlZRU1NWE1yOTdtWGlLNzlzQS0tOHVCS1JsWTJFWDVaZDkxa1d2TjBCY2RXenVHYVJ6YVN6dEJDclhndkhValpWT0tyU2w1eF9LY2k3UC1CTWsxSGs1WS01Ykd2aTdsY2FIX2VpY21INDFHVGVMZENNLUpSb2t6SmZHR3NB0gHnAUFVX3lxTE9kNWFtZ2d1N01SQjhvay1QTV83Ul93TUlBUHNfbEdOX0FtOG9UVEFmWDczMDNHbDFFQXVpZXI2amRKYkh6OWlKQ3RTZHdzNDlHVDIwbTBLNzJUejZnWmJBS2FQdkZPN2UtRW5kcDFVaTdYME5BWjhWMEE0XzdjX3FlMEp1QktMWWVwNUNSd01aWGNpamplQ2JGQzR3ZUdWckRQeUhvTzd4ZDdhck1CUWp2VHNBdy1kVmVDeEJFVlhwajA4RnFfM0VVdVRnSDFGNjU0WU9oQzRLcmV2YnBpZElGc0Z2QWhKRQ?oc=5",
+"title": "SBI Holdings and CRB Group plan Japan joint venture - The Paypers",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEU4UzFvS0dDNDlHMnZRRGNHOEwwZ2xEZzJqOUxHMUtVVjhpNHEzVnRyVXl4aXFkLUxEVDA3Y1VUQVBQN0JPdWdvYkxKWjdyYTFROHhPbGp2MzZzX1NBQWRIVXg5YlFndlV3bHVUQ2dnM3FzaDVQbld6Y0RNM3ZqSFVGMEY5U0J0RENlVHlXQVNKUjdUSEhxV2FkUUxPSXZLWW8zVlpVVHlOWnR4d1E?oc=5",
 "date": "2026-10-30T07:00:00Z",
-"summary": "Intellect Design Arena Q2: Shares plunge 17% on margin contraction, subdued profit growth &nbsp;&nbsp; CNBC TV18",
+"summary": "SBI Holdings and CRB Group plan Japan joint venture &nbsp;&nbsp; The Paypers",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Asia"
+]
+},
+{
+"id": "bf93676aebf9a06e",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena net profit flat in Q2, shares tank 17% - BusinessLine",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWUdHUHZXU3dPX01qMHVGLU1uOVBuM1NMVlBYamtUcHl6TDJ0MTZZU3NseVFiSTVxT3RYSVVCeHFYcVYxbEdrMFpsQW1qb2tOTzNXdm1WVjV1QV82c1FRQjlFOGd0enczUmh6ODcxQ0RGV1R3NGM3QzllNUxHVTYwc2dpel8zT3ZHQzR0SzhfWkMxVU1sX1Vyb0JycUJYWGNuN3djUFgxMW1LZzJxR0tJWHJ2V0x5bUx0c2NDZU1TRldyQTU50gHLAUFVX3lxTE1fVURob1oxNEdLdk15VGZSQ1RqZ0JxMWtYbGVOMDJVM2RqbDI3QkVDb1RUUVQ5dHdJclY1aTY1bXJwTHdtQVVweEU0YnFQZF9TaDkwMFZWenlLYnZwTFBvS1VEUGg0NVhJMVFQbE13UG94eTBFUlNtQTR0MGE4Z2pqUWxQV2NMVUNReW11ekY2OVRPTVc2eXN0OGtnc2dKUkE5QkJTaWhBNVk4NWc2bFdnU19LbmJad0VZNlFyWkhudVctRDVIakR0OTBr?oc=5",
+"date": "2026-10-30T07:00:00Z",
+"summary": "Intellect Design Arena net profit flat in Q2, shares tank 17% &nbsp;&nbsp; BusinessLine",
 "query_tags": [
 "benchmark",
 "india"
@@ -7343,22 +9079,6 @@
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbUhwbjN1WGdCaURMUURacEp3MWZDQ3M1VUJaTUtQOXBWYnFtS2NqSzB5dDFDMEg5VUY0TGxQTGZGZlptaGZhNV9jeXlhUVMyLWtKWHBMVVlIYUVPUlBvdU1IeW1CSWdyYjJJbjBCODBWdDV4bHo1QVc4OWxFRmpNSDRvMU9OU29xM1lXcmZ1YkZLMk9FcDNEVjFVX21DRXhZYlI0ZnptVS1DWkJsTi1nYUFaVGl6QQ?oc=5",
 "date": "2026-10-30T07:00:00Z",
 "summary": "Intellect Design Arena Q2FY27 Results: Revenue rises 11.7% YoY to \u20b9846.7 crore &nbsp;&nbsp; scanx.trade",
-"query_tags": [
-"benchmark",
-"india"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
-},
-{
-"id": "bf93676aebf9a06e",
-"source": "Google News",
-"kind": "news",
-"title": "Intellect Design Arena net profit flat in Q2, shares tank 17% - BusinessLine",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWUdHUHZXU3dPX01qMHVGLU1uOVBuM1NMVlBYamtUcHl6TDJ0MTZZU3NseVFiSTVxT3RYSVVCeHFYcVYxbEdrMFpsQW1qb2tOTzNXdm1WVjV1QV82c1FRQjlFOGd0enczUmh6ODcxQ0RGV1R3NGM3QzllNUxHVTYwc2dpel8zT3ZHQzR0SzhfWkMxVU1sX1Vyb0JycUJYWGNuN3djUFgxMW1LZzJxR0tJWHJ2V0x5bUx0c2NDZU1TRldyQTU50gHLAUFVX3lxTE1fVURob1oxNEdLdk15VGZSQ1RqZ0JxMWtYbGVOMDJVM2RqbDI3QkVDb1RUUVQ5dHdJclY1aTY1bXJwTHdtQVVweEU0YnFQZF9TaDkwMFZWenlLYnZwTFBvS1VEUGg0NVhJMVFQbE13UG94eTBFUlNtQTR0MGE4Z2pqUWxQV2NMVUNReW11ekY2OVRPTVc2eXN0OGtnc2dKUkE5QkJTaWhBNVk4NWc2bFdnU19LbmJad0VZNlFyWkhudVctRDVIakR0OTBr?oc=5",
-"date": "2026-10-30T07:00:00Z",
-"summary": "Intellect Design Arena net profit flat in Q2, shares tank 17% &nbsp;&nbsp; BusinessLine",
 "query_tags": [
 "benchmark",
 "india"
@@ -7388,10 +9108,10 @@
 "id": "1db5b19d1dc09a54",
 "source": "Google News",
 "kind": "news",
-"title": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge - SRP (Structured Retail Products)",
+"title": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge - Structured Retail Products",
 "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcjVldDJJaGdma3o0enlCX0p0aVlvaTFJbUROeFBMSjJtZmIwOG9SRnY4V1E3eWlMZlg0ZHhQZC1aUTY4dko3bVFldUJjdGtxZExzcWtySi1GWVI0Z3pzYU9BTnN2bUR5Y3NJWl9DdTYzczlkSmU1NXJQbU5sOWRhUjhkYXdrQ2xNcTFocEtEVzdzWi0tcEFiQ1JKUVVSN1ZOLVppT2g4WkJHUmo1OWxHY1RVZjhpeUVfdVJIYzl5ZUN2MnQ1am5tZm5IeFlPSmtxcmp4bVpwTTZOdnJYQ3c?oc=5",
 "date": "2026-10-30T07:00:00Z",
-"summary": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge &nbsp;&nbsp; SRP (Structured Retail Products)",
+"summary": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge &nbsp;&nbsp; Structured Retail Products",
 "query_tags": [
 "market"
 ],
@@ -7420,6 +9140,22 @@
 "Europe",
 "Asia"
 ]
+},
+{
+"id": "f3d10cf2ed943eab",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena Q2: Shares plunge 17% on margin contraction, subdued profit growth - CNBC TV18",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRXNubDdjT1BNb0lLMDlFbGY5NGFzektXbm9WX2JkQ3AxX3RaQ1dJeWlCcGFIZ2Z0Y0JZYjFZNEcxbjlqNDQ2Rks2NHp5SkMtRXlyVHFhY3NweDB4OGd4T1lvR2p1ajlZRU1NWE1yOTdtWGlLNzlzQS0tOHVCS1JsWTJFWDVaZDkxa1d2TjBCY2RXenVHYVJ6YVN6dEJDclhndkhValpWT0tyU2w1eF9LY2k3UC1CTWsxSGs1WS01Ykd2aTdsY2FIX2VpY21INDFHVGVMZENNLUpSb2t6SmZHR3NB0gHnAUFVX3lxTE9kNWFtZ2d1N01SQjhvay1QTV83Ul93TUlBUHNfbEdOX0FtOG9UVEFmWDczMDNHbDFFQXVpZXI2amRKYkh6OWlKQ3RTZHdzNDlHVDIwbTBLNzJUejZnWmJBS2FQdkZPN2UtRW5kcDFVaTdYME5BWjhWMEE0XzdjX3FlMEp1QktMWWVwNUNSd01aWGNpamplQ2JGQzR3ZUdWckRQeUhvTzd4ZDdhck1CUWp2VHNBdy1kVmVDeEJFVlhwajA4RnFfM0VVdVRnSDFGNjU0WU9oQzRLcmV2YnBpZElGc0Z2QWhKRQ?oc=5",
+"date": "2026-10-30T07:00:00Z",
+"summary": "Intellect Design Arena Q2: Shares plunge 17% on margin contraction, subdued profit growth &nbsp;&nbsp; CNBC TV18",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
 },
 {
 "id": "81ecc810a62e6644",
@@ -7654,21 +9390,6 @@
 ]
 },
 {
-"id": "ea81908c102aec55",
-"source": "Google News",
-"kind": "news",
-"title": "Temenos AG Reports Earnings Results for the Nine Months Ended September 30, 2026 - www.marketscreener.com",
-"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkI0NU9EWEp1WUFqTzUyYktyM21ya29FU1drNUd3ZG9Xb1I1di13N1c2anJ6dzA0UHBVWWVRT1RhcEJ4SjNNLXVJZ3BJeS1Cc3FpNmcxVVdWS1gweGRjSDMyMmZVOVdtZmFjeTBsTVNiakFHTXlGUFFMVFFUNm9VNFF3enhTekV3NS1jR0dXcWgtUmdmaGhsMkdMLTBnVjEyb200LXlpUlBWOFo3UDdpX1lsZ2x3MDVOM18xM0JvX1FxLWxtV2FDSy1fV28?oc=5",
-"date": "2026-10-27T07:00:00Z",
-"summary": "Temenos AG Reports Earnings Results for the Nine Months Ended September 30, 2026 &nbsp;&nbsp; www.marketscreener.com",
-"query_tags": [
-"benchmark"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
-},
-{
 "id": "957ca140e5e4eca5",
 "source": "Google News",
 "kind": "news",
@@ -7699,22 +9420,6 @@
 "regions": []
 },
 {
-"id": "4a9b6aa2a439ad36",
-"source": "Google News",
-"kind": "news",
-"title": "AssetMark launches global capability centre in Hyderabad, announces hiring - Telangana Today",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSTBDMVFybThmVkpDR0NpMm43YkFvd3oyZkQ4VXpPdnZNZWlISnBJNFJFQTlTQmVFNkVTcFRuVS1PNllsUE1qeXlkSF9Fb3gza0lsN3NYOFVQVVZ1Wld0b0dmaDBVckNUaW9udWxTU3VIMUctZmpWWkIwRGdFV2FXYWFTOUVoMW5IeGtxVzJaY2NxSU1fWjFKWkRMY1Y5RDRaQ0E?oc=5",
-"date": "2026-10-27T07:00:00Z",
-"summary": "AssetMark launches global capability centre in Hyderabad, announces hiring &nbsp;&nbsp; Telangana Today",
-"query_tags": [
-"talent",
-"india"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": []
-},
-{
 "id": "4cc22c10f1025575",
 "source": "Google News",
 "kind": "news",
@@ -7733,13 +9438,13 @@
 ]
 },
 {
-"id": "de327f8d29a1049c",
+"id": "3771f4fee8518e0e",
 "source": "Google News",
 "kind": "news",
-"title": "Sundararajan S - Co-founder and CEO, i-exceed - yespress.io",
-"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xeUtoSGM2ZXVydmRkQm9hNXd5NE9LV0RXVGF3cHRTNVBkbWRqa3Z5MTRfd1E3ZjB1cndJRncxVnM5dVB2Skp0V0ln?oc=5",
+"title": "Digital ID in banking: scanning the QR code is just the beginning - ATM Marketplace",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUnNGYUg0YXdVLTZCdkJHV2ZtMDNpNVV2M2x6VGEtWTBmZ0NhY0dzbmtJdUxHdUpUTUUxNzhYWkVYMzlBS2gwekV1M2Jzd0ZXQVRiUWFQU1NZU2lIU1UyX2tScDlFS3JBNnhHMV94bGVOLWt1OGhqUnZOUmpwOWplRWpmRDR4akxOYnV4R0U0LXV3cmpfdC04QUh2dWo4eDR3Q2M5VA?oc=5",
 "date": "2026-10-27T07:00:00Z",
-"summary": "Sundararajan S - Co-founder and CEO, i-exceed &nbsp;&nbsp; yespress.io",
+"summary": "Digital ID in banking: scanning the QR code is just the beginning &nbsp;&nbsp; ATM Marketplace",
 "query_tags": [
 "codification"
 ],
@@ -7748,13 +9453,44 @@
 "regions": []
 },
 {
-"id": "3771f4fee8518e0e",
+"id": "ea81908c102aec55",
 "source": "Google News",
 "kind": "news",
-"title": "Digital ID in banking: scanning the QR code is just the beginning - ATM Marketplace",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUnNGYUg0YXdVLTZCdkJHV2ZtMDNpNVV2M2x6VGEtWTBmZ0NhY0dzbmtJdUxHdUpUTUUxNzhYWkVYMzlBS2gwekV1M2Jzd0ZXQVRiUWFQU1NZU2lIU1UyX2tScDlFS3JBNnhHMV94bGVOLWt1OGhqUnZOUmpwOWplRWpmRDR4akxOYnV4R0U0LXV3cmpfdC04QUh2dWo4eDR3Q2M5VA?oc=5",
+"title": "Temenos AG Reports Earnings Results for the Nine Months Ended September 30, 2026 - www.marketscreener.com",
+"url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkI0NU9EWEp1WUFqTzUyYktyM21ya29FU1drNUd3ZG9Xb1I1di13N1c2anJ6dzA0UHBVWWVRT1RhcEJ4SjNNLXVJZ3BJeS1Cc3FpNmcxVVdWS1gweGRjSDMyMmZVOVdtZmFjeTBsTVNiakFHTXlGUFFMVFFUNm9VNFF3enhTekV3NS1jR0dXcWgtUmdmaGhsMkdMLTBnVjEyb200LXlpUlBWOFo3UDdpX1lsZ2x3MDVOM18xM0JvX1FxLWxtV2FDSy1fV28?oc=5",
 "date": "2026-10-27T07:00:00Z",
-"summary": "Digital ID in banking: scanning the QR code is just the beginning &nbsp;&nbsp; ATM Marketplace",
+"summary": "Temenos AG Reports Earnings Results for the Nine Months Ended September 30, 2026 &nbsp;&nbsp; www.marketscreener.com",
+"query_tags": [
+"benchmark"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "4a9b6aa2a439ad36",
+"source": "Google News",
+"kind": "news",
+"title": "AssetMark launches global capability centre in Hyderabad, announces hiring - Telangana Today",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSTBDMVFybThmVkpDR0NpMm43YkFvd3oyZkQ4VXpPdnZNZWlISnBJNFJFQTlTQmVFNkVTcFRuVS1PNllsUE1qeXlkSF9Fb3gza0lsN3NYOFVQVVZ1Wld0b0dmaDBVckNUaW9udWxTU3VIMUctZmpWWkIwRGdFV2FXYWFTOUVoMW5IeGtxVzJaY2NxSU1fWjFKWkRMY1Y5RDRaQ0E?oc=5",
+"date": "2026-10-27T07:00:00Z",
+"summary": "AssetMark launches global capability centre in Hyderabad, announces hiring &nbsp;&nbsp; Telangana Today",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "de327f8d29a1049c",
+"source": "Google News",
+"kind": "news",
+"title": "Sundararajan S - Co-founder and CEO, i-exceed - yespress.io",
+"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xeUtoSGM2ZXVydmRkQm9hNXd5NE9LV0RXVGF3cHRTNVBkbWRqa3Z5MTRfd1E3ZjB1cndJRncxVnM5dVB2Skp0V0ln?oc=5",
+"date": "2026-10-27T07:00:00Z",
+"summary": "Sundararajan S - Co-founder and CEO, i-exceed &nbsp;&nbsp; yespress.io",
 "query_tags": [
 "codification"
 ],
@@ -7849,6 +9585,22 @@
 "regions": []
 },
 {
+"id": "0ac0ff277402ef88",
+"source": "Google News",
+"kind": "news",
+"title": "MBA Hiring Trends 2026: Which Industries Are Hiring More Management Graduates? - Shiksha.com",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjZMSm9Ga0EtazNpb19JcU5ISHI1UEVwUE5qVHBlZllOQmRpN0s2eUJmWDJrRUJCMnZOU210aDhPRl9ZUnRNd0E1OTd3UE9HcnY5SDdaSldYc09hdVpiTjJTcGNsMHJMSDl5eVk5VUdGS0tPYkdSbUxqYXhNR250LWhKRFZneXdGVFNlbnVmeTI4LWp0ZS01NlVDSlJ1dDhubkhDdGRoeWlMNGFERFA0eWNBaFVVMEdiWEZnUGJwb1drOUkyVGc?oc=5",
+"date": "2026-10-24T07:00:00Z",
+"summary": "MBA Hiring Trends 2026: Which Industries Are Hiring More Management Graduates? &nbsp;&nbsp; Shiksha.com",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "b37b94b243dfb3d6",
 "source": "Google News",
 "kind": "news",
@@ -7894,24 +9646,6 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
-},
-{
-"id": "38c3ec4d38ba8034",
-"source": "Google News",
-"kind": "news",
-"title": "Compare 7 UK Business Accounts in 2026: Fees, Features & More - WorldFirst",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVh4Mkw5b25HNzlfRDc2MnFZUTZDRWlUaDlXMzZNUm5Sa2h3YURDS2VjakRmVTVLckE2Sm9JMm1KaWx4ZG53S20xVGp0ZERfZFlNLWdybWdyM2ZOVXBIMFB4Qmd0RlpXSlZ5RlI1MmxFbEE2Smo4QVU4djJkNDkzUHdXRGFYZFl0RXYyR01rMGQ?oc=5",
-"date": "2026-10-22T07:00:00Z",
-"summary": "Compare 7 UK Business Accounts in 2026: Fees, Features & More &nbsp;&nbsp; WorldFirst",
-"query_tags": [
-"platform",
-"europe"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": [
-"Europe"
-]
 },
 {
 "id": "5286522841c936fe",
@@ -7977,6 +9711,24 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "38c3ec4d38ba8034",
+"source": "Google News",
+"kind": "news",
+"title": "Compare 7 UK Business Accounts in 2026: Fees, Features & More - WorldFirst",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVh4Mkw5b25HNzlfRDc2MnFZUTZDRWlUaDlXMzZNUm5Sa2h3YURDS2VjakRmVTVLckE2Sm9JMm1KaWx4ZG53S20xVGp0ZERfZFlNLWdybWdyM2ZOVXBIMFB4Qmd0RlpXSlZ5RlI1MmxFbEE2Smo4QVU4djJkNDkzUHdXRGFYZFl0RXYyR01rMGQ?oc=5",
+"date": "2026-10-22T07:00:00Z",
+"summary": "Compare 7 UK Business Accounts in 2026: Fees, Features & More &nbsp;&nbsp; WorldFirst",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
 },
 {
 "id": "6f90217fa7bcfa60",
@@ -8143,6 +9895,21 @@
 "regions": []
 },
 {
+"id": "13aeed6acdf44470",
+"source": "Google News",
+"kind": "news",
+"title": "Geely Holding sales exceed 3 million units in first three quarters, NEV penetration rate nears 60% - Gasgoo",
+"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb3JDdW9zUTNNOVA2UmgwOFdXLS01bWpCSVh3YUF6RGdSTlFZWWJsZlVDVERlNkhiLTJibDZJNHEtYmFjTmNSd3QyVmZmcTQ0TUlFRFhBNkRlNjBzUlZRcEFESUlWYXlGaXBXU2dwa0hfd1B5MW1FTENnNnlmVjgzNXdvMk5iV0k5LV84dDRpUFhNd1hCbGNNdnpEZnA5c1BIRFlWcV9NRDBhckdDMVhlZC1TeTNZRUZzLVVYV3pUTDJ4T0RpUTRfOVk3VGFyZ1A0X05TMTJwMFA0V1lzdU5VRV9BdlB4am1KbkRYN3ZxUQ?oc=5",
+"date": "2026-10-17T07:00:00Z",
+"summary": "Geely Holding sales exceed 3 million units in first three quarters, NEV penetration rate nears 60% &nbsp;&nbsp; Gasgoo",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "774dafc718eb7495",
 "source": "Google News",
 "kind": "news",
@@ -8153,21 +9920,6 @@
 "query_tags": [
 "talent",
 "india"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": []
-},
-{
-"id": "13aeed6acdf44470",
-"source": "Google News",
-"kind": "news",
-"title": "Geely Holding sales exceed 3 million units in first three quarters, NEV penetration rate nears 60% - Gasgoo",
-"url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb3JDdW9zUTNNOVA2UmgwOFdXLS01bWpCSVh3YUF6RGdSTlFZWWJsZlVDVERlNkhiLTJibDZJNHEtYmFjTmNSd3QyVmZmcTQ0TUlFRFhBNkRlNjBzUlZRcEFESUlWYXlGaXBXU2dwa0hfd1B5MW1FTENnNnlmVjgzNXdvMk5iV0k5LV84dDRpUFhNd1hCbGNNdnpEZnA5c1BIRFlWcV9NRDBhckdDMVhlZC1TeTNZRUZzLVVYV3pUTDJ4T0RpUTRfOVk3VGFyZ1A0X05TMTJwMFA0V1lzdU5VRV9BdlB4am1KbkRYN3ZxUQ?oc=5",
-"date": "2026-10-17T07:00:00Z",
-"summary": "Geely Holding sales exceed 3 million units in first three quarters, NEV penetration rate nears 60% &nbsp;&nbsp; Gasgoo",
-"query_tags": [
-"market"
 ],
 "on_topic": false,
 "hypotheses": [],
@@ -8288,6 +10040,21 @@
 "query_tags": [
 "platform",
 "europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "88547beb5d796401",
+"source": "Google News",
+"kind": "news",
+"title": "What does AI really cost? - McKinsey & Company",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaHRLUDYwZTFVeU9abnNORGJ1U0lFN3Z6M0NQU1FrVEd6NVNUNGhnN25wWEV3S1h2VTBJSW5zeklLcnNvYjFHZEtudkR3M1lHSXF1TjdzWDBtMDF4ajRUNUFyazR6UTVRWXNKOFBIbDlqcnA4ZlUxb05fTEdDYV96d1Nha3VwVWZZME5WbFNNQzE?oc=5",
+"date": "2026-10-14T07:00:00Z",
+"summary": "What does AI really cost? &nbsp;&nbsp; McKinsey & Company",
+"query_tags": [
+"ai"
 ],
 "on_topic": false,
 "hypotheses": [],
@@ -8454,6 +10221,24 @@
 ]
 },
 {
+"id": "17f80c52468f82c2",
+"source": "Google News",
+"kind": "news",
+"title": "AI crowds out fresh grads at Wall Street tech hubs in India - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejFTd2w0LTdYY08wOGhIVHRmN3V3Q1E0dnV0MTZJVkwxSE95N2t0N2dScExmcEtQZ0xzVTUzQWN6a1RuYmpNY2tfakpCb2ZyQnYyZXlIWTBrcnBjbl9QOUdjVkZ1RVN6eGcyeHlpRFpJODdacWh3M0c2X1pqZGg5Vmc3dkRsM0hReXV0VzFaYVhubEFabV9HTV92SjZqUjVIM3hnZXhnUkM2S1ZXTmt0dmJ4bjdyRTFDRFc0anF0SlFhaEdsalFyVWdXNUFZcnBBR1g3MjAyRE42Z9IB3wFBVV95cUxNaFBoa1lobVlCV09CU1ZwOTd0WHNaVk1nM1JQSGZqVkFUeC02eXFUdkFjSWt0dWx4RVVDMUwtTmlCWnQ0eUFST0xPUXBMLUFTbVRET0NsYVhseGR3RXJJXzhoUnlER3pNa19XVnVoRnQ2U3FsUjNuZ1o2UWJwb0pROXpUTUd2MEJMZjh5TzVWSVljcFFiQUthNkRiT1pseGF4aFZwbS1mVjhqQkRfczNPWnU5eURzd1U0OE1McHc5M3cwMHhzNk5iamsxX2VaUDJsWVhNbWNYZG1YaGpQNXln?oc=5",
+"date": "2026-10-08T07:00:00Z",
+"summary": "AI crowds out fresh grads at Wall Street tech hubs in India &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
 "id": "538aa5b768bbac49",
 "source": "Google News",
 "kind": "news",
@@ -8499,22 +10284,20 @@
 "regions": []
 },
 {
-"id": "17f80c52468f82c2",
+"id": "22bc778f7e9d8bc3",
 "source": "Google News",
 "kind": "news",
-"title": "AI crowds out fresh grads at Wall Street tech hubs in India - The Economic Times",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejFTd2w0LTdYY08wOGhIVHRmN3V3Q1E0dnV0MTZJVkwxSE95N2t0N2dScExmcEtQZ0xzVTUzQWN6a1RuYmpNY2tfakpCb2ZyQnYyZXlIWTBrcnBjbl9QOUdjVkZ1RVN6eGcyeHlpRFpJODdacWh3M0c2X1pqZGg5Vmc3dkRsM0hReXV0VzFaYVhubEFabV9HTV92SjZqUjVIM3hnZXhnUkM2S1ZXTmt0dmJ4bjdyRTFDRFc0anF0SlFhaEdsalFyVWdXNUFZcnBBR1g3MjAyRE42Z9IB3wFBVV95cUxNaFBoa1lobVlCV09CU1ZwOTd0WHNaVk1nM1JQSGZqVkFUeC02eXFUdkFjSWt0dWx4RVVDMUwtTmlCWnQ0eUFST0xPUXBMLUFTbVRET0NsYVhseGR3RXJJXzhoUnlER3pNa19XVnVoRnQ2U3FsUjNuZ1o2UWJwb0pROXpUTUd2MEJMZjh5TzVWSVljcFFiQUthNkRiT1pseGF4aFZwbS1mVjhqQkRfczNPWnU5eURzd1U0OE1McHc5M3cwMHhzNk5iamsxX2VaUDJsWVhNbWNYZG1YaGpQNXln?oc=5",
-"date": "2026-10-08T07:00:00Z",
-"summary": "AI crowds out fresh grads at Wall Street tech hubs in India &nbsp;&nbsp; The Economic Times",
+"title": "Nearwater Appoints Kylie Duff as Global Head of Risk Retention and Structured Credit Capital Solutions - Morningstar",
+"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQelQyY3Vtclp5ZmU0QjJESzF1dHVRakROdFVyczBXZXVXRXRhME5fYm1VV0tOUm9FSTgyNDVJcmpIaGJPZ1MxczJ4Zkpxb3h0bC1qeF92ODNna0RyNFMwZy10SlFDbWlVQjdJNHp5WXludlU1X1NRbVNTd3MzMi1GdTFWNWZMdWFub1JxUDJIdUhKdDRDNVVfV0RyMGRvYXlROUdjTDdoQ2dVMEJEd25fRk9ZVjQzNmVLVExYN0M1Y01zcmlaNDlIdnFnUjF0Y2JYdV9EeUE2aDh1d2RsU0pNZWEtcThCeE9yMkRleUJkbUFvaHFEOXc?oc=5",
+"date": "2026-10-07T07:00:00Z",
+"summary": "Nearwater Appoints Kylie Duff as Global Head of Risk Retention and Structured Credit Capital Solutions &nbsp;&nbsp; Morningstar",
 "query_tags": [
-"talent",
-"india"
+"platform",
+"europe"
 ],
 "on_topic": false,
 "hypotheses": [],
-"regions": [
-"India"
-]
+"regions": []
 },
 {
 "id": "578791eccb259d9f",
@@ -8595,6 +10378,21 @@
 "regions": []
 },
 {
+"id": "2d55e36f746af79a",
+"source": "Google News",
+"kind": "news",
+"title": "Bluevine Business Checking: 2026 Review - NerdWallet",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0FIdWlzM04xMVFaWC1pTHhNT1lMQjQ2LUxiUE0tZnY0QXl5TVpvdTQ1QXBzWnROd0NrM3FYRWQxMWd4MEdDU09yY0hkM005U2tJaVBIMlczaVdvbFl1VHJnUTBPYVVSb3NtNEhsWURyZWVwbjlXWExrblJhNkFBWDJKdmY?oc=5",
+"date": "2026-10-05T07:00:00Z",
+"summary": "Bluevine Business Checking: 2026 Review &nbsp;&nbsp; NerdWallet",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "da2853e92ca4cb6b",
 "source": "Google News",
 "kind": "news",
@@ -8621,6 +10419,21 @@
 "market"
 ],
 "on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "dcf0e88ddc0bb817",
+"source": "Google News",
+"kind": "news",
+"title": "Temenos (SWX:TEMN) Stock Sees Modest Fair Value Lift As Analysts Rework Targets - Yahoo Finance",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdjRjZVOUxYY1RZTmdDbW52NE1mQ210aGRLMTVGRHZCNnRuVmh5RFZpeUktWDVYME1TWDRpeHRHcDFIOWxvNHVpMGVXUENhUzJadDdpb1RpZnJrNGZrN19YYjFmU3JzUVR1RC1CMUhHdXFwMVN4ZEdzX3JzV1M5TV9UaFYtTEtjX3FrOHE2Tjl4OUN6OTNR?oc=5",
+"date": "2026-10-03T07:00:00Z",
+"summary": "Temenos (SWX:TEMN) Stock Sees Modest Fair Value Lift As Analysts Rework Targets &nbsp;&nbsp; Yahoo Finance",
+"query_tags": [
+"benchmark"
+],
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -8746,16 +10559,16 @@
 "regions": []
 },
 {
-"id": "cb8cb40a908cfb82",
+"id": "b199831ea3f8e626",
 "source": "Google News",
 "kind": "news",
-"title": "Monroe Capital Prices $398.9 Million Private Credit CLO - Business Wire",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTkyclJVd1hTMEJnM1ozQXoxMUtWRTlzVXYxUXhRd1VHRnpMTDhmQWtPTmdTaDl3d1RvdkhXb1JhZjlMSjVrSjF1TlAtcnhHeTRnMWhBTktTSUV0QTFxN3gwLUo0cGp3VG80OGtlTV9xNlhFTllod05Fd0dhOUlPdk5va0ZCcHRzLTJkLUhpN2RhenQ4R2pja2Z5M0N5U2hiejF6bXZMalE2a0tKcEF1NngyMEk?oc=5",
+"title": "IT fresher hiring rebounds; Agrani's Rs 800 crore raise - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUTViUW1oQkxaZkNkVVcxcFBXYlVPYVE3NDRIbzhfLVhwdS15bUZRVFFmWmkyUGY4aVAwcDlkVWRvZ3FWQV9YUjEtQ3RlSXY3ZE40MWNGN29YVlJ5MmJ6Mzh0WmUwN0JqZ2tOWk83bjNlUC13ZWJDc1VBMF9VdENsV3RHNlJEZkxsUkI3Z3VVcGNkZ3Rvbmt3dWtkN05ZcGg0M21uMHpwUGZsSDlIMURvUEYxaU9jNTBOeFIwY3NqcS11T1F2Rmh1eXVkNGNWNjNfZFBBalJ3Rm3SAd4BQVVfeXFMT0lMaW5XRkdTcDctdjI3R3B2bFgwaHQwN1V0bGl4elpGb2tRTWdqZ3lPZkpua1ZoZUMxRWVMdU9CNUhyWGlPMEM3MUdOc2RRbWczSllDUmZzV0MwZnl5M0wxT3ZSMkQxRGozc0x2ckpfVlBaOC15UmpCcDluYVJucGowOEQzWWdMZWdJTXN0VDAwOHN1LTUzN1ZlWUFUODEzYTExTkZaa3hBYWxLNzZ0WmJ4cjV4eE54d282RVdwWGg1T09Fa08td09lTzgwVGhtRE9lbHVYcGNPV3VsSDlR?oc=5",
 "date": "2026-10-01T07:00:00Z",
-"summary": "Monroe Capital Prices $398.9 Million Private Credit CLO &nbsp;&nbsp; Business Wire",
+"summary": "IT fresher hiring rebounds; Agrani's Rs 800 crore raise &nbsp;&nbsp; The Economic Times",
 "query_tags": [
-"platform",
-"europe"
+"talent",
+"india"
 ],
 "on_topic": false,
 "hypotheses": [],
@@ -8771,6 +10584,22 @@
 "summary": "Barclays to Roll Out Claude Enterprise-Wide, Majority of Engineers to Use It by 2027 &nbsp;&nbsp; BigGo Finance",
 "query_tags": [
 "ai"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "cb8cb40a908cfb82",
+"source": "Google News",
+"kind": "news",
+"title": "Monroe Capital Prices $398.9 Million Private Credit CLO - Business Wire",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTkyclJVd1hTMEJnM1ozQXoxMUtWRTlzVXYxUXhRd1VHRnpMTDhmQWtPTmdTaDl3d1RvdkhXb1JhZjlMSjVrSjF1TlAtcnhHeTRnMWhBTktTSUV0QTFxN3gwLUo0cGp3VG80OGtlTV9xNlhFTllod05Fd0dhOUlPdk5va0ZCcHRzLTJkLUhpN2RhenQ4R2pja2Z5M0N5U2hiejF6bXZMalE2a0tKcEF1NngyMEk?oc=5",
+"date": "2026-10-01T07:00:00Z",
+"summary": "Monroe Capital Prices $398.9 Million Private Credit CLO &nbsp;&nbsp; Business Wire",
+"query_tags": [
+"platform",
+"europe"
 ],
 "on_topic": false,
 "hypotheses": [],
@@ -8867,24 +10696,6 @@
 "regions": []
 },
 {
-"id": "01b4408d5a5264aa",
-"source": "Google News",
-"kind": "news",
-"title": "Virtual business bank accounts in Malaysia [2027] - WorldFirst",
-"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHBBSkVWdjRyZEZfVGVEVF9yODAwWEs5WVNSTXV2SWw4QlFGRHJZdDFIcXF5a1VGV0VldlR5b0tHRnpMWnV6MmZIdDZ4Nkc1WFBsNFcxcXFoUlRCYlVqeGlSV0N3RE14bjhTUWlDdWJlZkEwV3N0VmtvaTN0MlVaQ2Q1ME5iTHNjaHdyR0xfNjZNeXpRZXdfSFFsNGM0ZnM?oc=5",
-"date": "2026-09-29T07:00:00Z",
-"summary": "Virtual business bank accounts in Malaysia [2027] &nbsp;&nbsp; WorldFirst",
-"query_tags": [
-"platform",
-"europe"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": [
-"Asia"
-]
-},
-{
 "id": "d12f17a3d7352e83",
 "source": "Google News",
 "kind": "news",
@@ -8913,6 +10724,24 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "01b4408d5a5264aa",
+"source": "Google News",
+"kind": "news",
+"title": "Virtual business bank accounts in Malaysia [2027] - WorldFirst",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHBBSkVWdjRyZEZfVGVEVF9yODAwWEs5WVNSTXV2SWw4QlFGRHJZdDFIcXF5a1VGV0VldlR5b0tHRnpMWnV6MmZIdDZ4Nkc1WFBsNFcxcXFoUlRCYlVqeGlSV0N3RE14bjhTUWlDdWJlZkEwV3N0VmtvaTN0MlVaQ2Q1ME5iTHNjaHdyR0xfNjZNeXpRZXdfSFFsNGM0ZnM?oc=5",
+"date": "2026-09-29T07:00:00Z",
+"summary": "Virtual business bank accounts in Malaysia [2027] &nbsp;&nbsp; WorldFirst",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Asia"
+]
 },
 {
 "id": "29da70f6a7022fd1",
@@ -8976,6 +10805,21 @@
 "regions": []
 },
 {
+"id": "d558cbca403dc2f7",
+"source": "Google News",
+"kind": "news",
+"title": "Temenos and Hamilton Reserve Bank Win 2026 IDC Award for Digital Onboarding Excellence - FF News",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWU9nVFlOeVoxZ19RZ0FJSk13NmU5ZGpNZkJ2ODRGWTlDLWNCOTZBMkJzbHJ1Y0d1ekRJeHdGVGxiakN4YzF4c1hueEFkeTkwOHoxUFpxeUYxb29LS2QtZml1azN1WV81R2FKSlByX0VKZ1Z4XzFqWVFjaXVxQW53OHh4WW5JZ1VhVlZJOTZDN2t1ZXN6Rnk0d2lyOFlza2taOTFtSlFLdEgzTXM?oc=5",
+"date": "2026-09-28T07:00:00Z",
+"summary": "Temenos and Hamilton Reserve Bank Win 2026 IDC Award for Digital Onboarding Excellence &nbsp;&nbsp; FF News",
+"query_tags": [
+"benchmark"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "64229c9f4a274a9c",
 "source": "Google News",
 "kind": "news",
@@ -8998,21 +10842,6 @@
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTlQdDdESG95SkNzT3RJRnh6c1NfWnQ3Wm8xU0xaOHZKb1ltZk5uLU9sSlYzdEVwblRxYjJqeG8yVEJMQ19pOUNYZmRPZVphMXQwMDE2M1BjSzNvTmxCczB4cjhkS0V1NnZqdmJoRURmeldSbEV6Z1ZHa2IyeElqcHJ5enhfZUtabUFYR2ZuZXoxaWgwUmU2U21rU3d2WUhPRWdpcDAxeXByaFRLLWxYeF80MlQ?oc=5",
 "date": "2026-09-28T07:00:00Z",
 "summary": "Temenos wins 2026 IDC award with Hamilton Reserve Bank for digital transformation &nbsp;&nbsp; scanx.trade",
-"query_tags": [
-"benchmark"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
-},
-{
-"id": "d558cbca403dc2f7",
-"source": "Google News",
-"kind": "news",
-"title": "Temenos and Hamilton Reserve Bank Win 2026 IDC Award for Digital Onboarding Excellence - FF News",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWU9nVFlOeVoxZ19RZ0FJSk13NmU5ZGpNZkJ2ODRGWTlDLWNCOTZBMkJzbHJ1Y0d1ekRJeHdGVGxiakN4YzF4c1hueEFkeTkwOHoxUFpxeUYxb29LS2QtZml1azN1WV81R2FKSlByX0VKZ1Z4XzFqWVFjaXVxQW53OHh4WW5JZ1VhVlZJOTZDN2t1ZXN6Rnk0d2lyOFlza2taOTFtSlFLdEgzTXM?oc=5",
-"date": "2026-09-28T07:00:00Z",
-"summary": "Temenos and Hamilton Reserve Bank Win 2026 IDC Award for Digital Onboarding Excellence &nbsp;&nbsp; FF News",
 "query_tags": [
 "benchmark"
 ],
@@ -9437,18 +11266,18 @@
 "regions": []
 },
 {
-"id": "358c3fa25a83b89b",
+"id": "e6006bd5ae0631c1",
 "source": "Google News",
 "kind": "news",
-"title": "Talos adds STS Digital for Institutional Crypto Options Access - The Fintech Times",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaEZoUHZsZlJuZHJLQ0FIeDFfQ3NTLUcxS25oOGxfdDYyaUFJMUdBYUt1MlRCNTZDbzhMcXNUWE1wMjF5cUdxZ1FWeWdoLTZ4bU9acXEyWmJ5TTBWVkhvVGpvMmNxQUlEdUMycE9TRHRVRG81NlNiUEhabllGTkNQbV90dGRCOWNqVmdpS3gyeG5kX2ZH?oc=5",
+"title": "Anker Expands Beyond Power Banks: Diversifying Its Global Tech Product Portfolio - eu.36kr.com",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwaHpVWTZaUUp5RjhmZXczMGtqQVZSbGQ0cXVnaEtmNUZWbEJyb2Q5ZXhfRUQzWU9EdW10M2NtZWRmYTV5bzdhYjB1QlpxQVFjeUlj?oc=5",
 "date": "2026-09-21T07:00:00Z",
-"summary": "Talos adds STS Digital for Institutional Crypto Options Access &nbsp;&nbsp; The Fintech Times",
+"summary": "Anker Expands Beyond Power Banks: Diversifying Its Global Tech Product Portfolio &nbsp;&nbsp; eu.36kr.com",
 "query_tags": [
 "platform",
 "europe"
 ],
-"on_topic": true,
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -9496,6 +11325,22 @@
 "summary": "Paymob raises $35m to fuel MENA payments growth &nbsp;&nbsp; FinTech Global",
 "query_tags": [
 "gcc"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "358c3fa25a83b89b",
+"source": "Google News",
+"kind": "news",
+"title": "Talos adds STS Digital for Institutional Crypto Options Access - The Fintech Times",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaEZoUHZsZlJuZHJLQ0FIeDFfQ3NTLUcxS25oOGxfdDYyaUFJMUdBYUt1MlRCNTZDbzhMcXNUWE1wMjF5cUdxZ1FWeWdoLTZ4bU9acXEyWmJ5TTBWVkhvVGpvMmNxQUlEdUMycE9TRHRVRG81NlNiUEhabllGTkNQbV90dGRCOWNqVmdpS3gyeG5kX2ZH?oc=5",
+"date": "2026-09-21T07:00:00Z",
+"summary": "Talos adds STS Digital for Institutional Crypto Options Access &nbsp;&nbsp; The Fintech Times",
+"query_tags": [
+"platform",
+"europe"
 ],
 "on_topic": true,
 "hypotheses": [],
@@ -9595,21 +11440,6 @@
 ]
 },
 {
-"id": "31664e5abc818c62",
-"source": "Google News",
-"kind": "news",
-"title": "UPI charges from October 15: FAQs on who will pay 0.4% MDR and what consumers, small vendors & large merch - The Economic Times",
-"url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUEQwR3dsUWJhQWtOUFlLcFFXVTFLelU0SFFNQkJKUHpycVBEZ1cyc1NxeGNWMEdELUNFSThjcHN4QkZDYng1ZDNtQ05XelRDV1d6cGNoZzBZR25ObEdyS0VmSGc5MWpBSHhSV3k5X09yTF81SXh3VEJfaThJZzgyWjZJZHBMbjlHSEdicG5HRE1Cemc2cUp6WU9rNTRxczgyRW1LcmNrblhUMjVnZDItd3gzVm9LTTBkbklLMGJRVnF4ZHhqMjMySTNoTzdjVXowWFhfQjRLZVRuWTJBREo3a3lZajlnVEFBSUtJbmprM3VnTk1MZXZxV0Y5VjJzTW9EZFZ0blNGRE54X0F3LUpZRzVqU051Q3NMRlJScNIBogJBVV95cUxOR3N3TXZjRS1oUWNhajAySGI3eGJrd1gzQzBOdEVHbC00NjB2eWNyUWpxbC1FLWY3eFlEV3JNeE42Q090amk2alFMUXg4YndCanVRSUNmUzRaVUpNa19XZ2lSSEFpU0JRdVY4SDBMb0pfTHYtUUxfNjlNc1d2WjZTaTVZNnM1bU5sOXJicndkSkU1TE9teUdCMzM2dHE4M2VKLWprZTU4RFBxWV9lNFNvUk1uR1ZfS1o2d28wSzhsZU9zdkNobkE1cGhiQUxLZEI5T1B2dENSU0tfNlRlelJEcmVoMFdYd0hVRDJKWnJHS3V0Njd2SEhPUUo5Uk1sOUg5RXRUR0tmaFpSNXk5UVdpSkROTExYWWVLaldJcE9yQnhmQQ?oc=5",
-"date": "2026-09-17T07:00:00Z",
-"summary": "UPI charges from October 15: FAQs on who will pay 0.4% MDR and what consumers, small vendors & large merch &nbsp;&nbsp; The Economic Times",
-"query_tags": [
-"codification"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": []
-},
-{
 "id": "65e6856d198fe732",
 "source": "Google News",
 "kind": "news",
@@ -9624,6 +11454,21 @@
 "hypotheses": [
 "H7"
 ],
+"regions": []
+},
+{
+"id": "31664e5abc818c62",
+"source": "Google News",
+"kind": "news",
+"title": "UPI charges from October 15: FAQs on who will pay 0.4% MDR and what consumers, small vendors & large merch - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUEQwR3dsUWJhQWtOUFlLcFFXVTFLelU0SFFNQkJKUHpycVBEZ1cyc1NxeGNWMEdELUNFSThjcHN4QkZDYng1ZDNtQ05XelRDV1d6cGNoZzBZR25ObEdyS0VmSGc5MWpBSHhSV3k5X09yTF81SXh3VEJfaThJZzgyWjZJZHBMbjlHSEdicG5HRE1Cemc2cUp6WU9rNTRxczgyRW1LcmNrblhUMjVnZDItd3gzVm9LTTBkbklLMGJRVnF4ZHhqMjMySTNoTzdjVXowWFhfQjRLZVRuWTJBREo3a3lZajlnVEFBSUtJbmprM3VnTk1MZXZxV0Y5VjJzTW9EZFZ0blNGRE54X0F3LUpZRzVqU051Q3NMRlJScNIBogJBVV95cUxOR3N3TXZjRS1oUWNhajAySGI3eGJrd1gzQzBOdEVHbC00NjB2eWNyUWpxbC1FLWY3eFlEV3JNeE42Q090amk2alFMUXg4YndCanVRSUNmUzRaVUpNa19XZ2lSSEFpU0JRdVY4SDBMb0pfTHYtUUxfNjlNc1d2WjZTaTVZNnM1bU5sOXJicndkSkU1TE9teUdCMzM2dHE4M2VKLWprZTU4RFBxWV9lNFNvUk1uR1ZfS1o2d28wSzhsZU9zdkNobkE1cGhiQUxLZEI5T1B2dENSU0tfNlRlelJEcmVoMFdYd0hVRDJKWnJHS3V0Njd2SEhPUUo5Uk1sOUg5RXRUR0tmaFpSNXk5UVdpSkROTExYWWVLaldJcE9yQnhmQQ?oc=5",
+"date": "2026-09-17T07:00:00Z",
+"summary": "UPI charges from October 15: FAQs on who will pay 0.4% MDR and what consumers, small vendors & large merch &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
 "regions": []
 },
 {

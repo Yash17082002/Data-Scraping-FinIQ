@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T20:25:27Z",
- "total_items": 810,
- "tagged_items": 44,
+ "updated": "2026-12-16T12:31:23Z",
+ "total_items": 865,
+ "tagged_items": 45,
  "by_hypothesis": {
   "H1": 3,
   "H2": 5,
   "H3": 13,
-  "H4": 3,
+  "H4": 4,
   "H5": 0,
   "H6": 19,
   "H7": 2,
@@ -27,12 +27,12 @@
   "H10": "Key-person risk in core teams"
  },
  "by_source": {
-  "Finextra": 107,
-  "Hacker News": 88,
-  "Google News": 291,
-  "Business Standard Finance": 73,
-  "The Hindu BusinessLine Markets": 172,
-  "Economic Times Tech": 79
+  "The Hindu BusinessLine Markets": 198,
+  "Finextra": 111,
+  "Business Standard Finance": 80,
+  "Economic Times Tech": 86,
+  "Google News": 302,
+  "Hacker News": 88
  },
  "by_week": {
   "2026-W37": 1,
@@ -42,7 +42,7 @@
   "2026-W42": 2,
   "2026-W43": 1,
   "2026-W44": 4,
-  "2026-W45": 5,
+  "2026-W45": 6,
   "2026-W46": 1,
   "2026-W47": 4,
   "2026-W48": 3,
@@ -54,7 +54,7 @@
   "Europe": 7,
   "Asia": 8,
   "India": 2,
-  "GCC": 7,
+  "GCC": 8,
   "Americas": 2
  },
  "matrix": {
@@ -83,7 +83,7 @@
    "Europe": 0,
    "Asia": 0,
    "India": 0,
-   "GCC": 3,
+   "GCC": 4,
    "Americas": 0
   },
   "H5": {

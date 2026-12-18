@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-17T07:22:52Z",
- "total_items": 978,
- "tagged_items": 51,
+ "updated": "2026-12-18T06:44:23Z",
+ "total_items": 1097,
+ "tagged_items": 57,
  "by_hypothesis": {
   "H1": 3,
   "H2": 5,
-  "H3": 17,
+  "H3": 22,
   "H4": 5,
   "H5": 0,
-  "H6": 21,
-  "H7": 2,
+  "H6": 22,
+  "H7": 3,
   "H8": 0,
-  "H9": 8,
+  "H9": 9,
   "H10": 0
  },
  "hypothesis_labels": {
@@ -27,19 +27,19 @@
   "H10": "Key-person risk in core teams"
  },
  "by_source": {
-  "The Hindu BusinessLine Markets": 230,
-  "Business Standard Finance": 90,
-  "Finextra": 134,
-  "Google News": 335,
-  "Economic Times Tech": 97,
-  "Hacker News": 92
+  "Finextra": 156,
+  "The Hindu BusinessLine Markets": 265,
+  "Business Standard Finance": 106,
+  "Google News": 363,
+  "Economic Times Tech": 113,
+  "Hacker News": 94
  },
  "by_week": {
   "2026-W37": 1,
   "2026-W38": 2,
   "2026-W39": 5,
   "2026-W41": 2,
-  "2026-W42": 3,
+  "2026-W42": 4,
   "2026-W43": 1,
   "2026-W44": 5,
   "2026-W45": 6,
@@ -48,14 +48,14 @@
   "2026-W48": 3,
   "2026-W49": 2,
   "2026-W50": 7,
-  "2026-W51": 9
+  "2026-W51": 14
  },
  "by_region": {
   "Europe": 8,
-  "Asia": 9,
+  "Asia": 10,
   "India": 3,
   "GCC": 9,
-  "Americas": 2
+  "Americas": 3
  },
  "matrix": {
   "H1": {
@@ -74,7 +74,7 @@
   },
   "H3": {
    "Europe": 1,
-   "Asia": 3,
+   "Asia": 4,
    "India": 0,
    "GCC": 3,
    "Americas": 0
@@ -95,7 +95,7 @@
   },
   "H6": {
    "Europe": 8,
-   "Asia": 9,
+   "Asia": 10,
    "India": 0,
    "GCC": 5,
    "Americas": 1
@@ -105,7 +105,7 @@
    "Asia": 0,
    "India": 0,
    "GCC": 0,
-   "Americas": 0
+   "Americas": 1
   },
   "H8": {
    "Europe": 0,

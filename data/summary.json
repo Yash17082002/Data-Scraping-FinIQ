@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T06:26:06Z",
- "total_items": 1182,
+ "updated": "2026-12-20T06:33:45Z",
+ "total_items": 1212,
  "tagged_items": 62,
  "by_hypothesis": {
   "H1": 3,
@@ -27,12 +27,12 @@
   "H10": "Key-person risk in core teams"
  },
  "by_source": {
-  "The Hindu BusinessLine Markets": 289,
   "Finextra": 168,
-  "Economic Times Tech": 123,
-  "Google News": 387,
-  "Hacker News": 100,
-  "Business Standard Finance": 115
+  "The Hindu BusinessLine Markets": 302,
+  "Business Standard Finance": 117,
+  "Economic Times Tech": 124,
+  "Google News": 401,
+  "Hacker News": 100
  },
  "by_week": {
   "2026-W37": 1,

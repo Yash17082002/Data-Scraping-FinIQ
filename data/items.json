@@ -5,7 +5,7 @@
 "kind": "news",
 "title": "Trade-based financial crime in 2027: Exploring threats, AI and portable trust",
 "url": "https://www.finextra.com/event-info/651/trade-based-financial-crime-in-2027-exploring-threats-ai-and-portable-trust?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "How are financial institutions combatting increasingly complex trade-based financial crime?",
 "query_tags": [],
 "on_topic": false,
@@ -18,7 +18,7 @@
 "kind": "news",
 "title": "How SMEs can simplify cross-border money movement while reducing costs and complexity",
 "url": "https://www.finextra.com/event-info/641/how-smes-can-simplify-cross-border-money-movement-while-reducing-costs-and-complexity?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "How can financial institutions build trust through payment certainty, transparent pricing, and consistent execution?",
 "query_tags": [],
 "on_topic": false,
@@ -31,7 +31,7 @@
 "kind": "news",
 "title": "Agentic commerce at scale: Why trust is the new foundation for payments",
 "url": "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real world acceptance?",
 "query_tags": [],
 "on_topic": false,
@@ -46,7 +46,7 @@
 "kind": "news",
 "title": "Who controls payment initiation? The battle for the future of payments",
 "url": "https://www.finextra.com/event-info/648/who-controls-payment-initiation-the-battle-for-the-future-of-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "How can the Nordics balance open competition and global interoperability with strategic autonomy, resilience and the development of strong regional payment infrastructure?",
 "query_tags": [],
 "on_topic": false,
@@ -59,7 +59,7 @@
 "kind": "news",
 "title": "Core banking systems: Why modernisation will underpin innovation in 2027",
 "url": "https://www.finextra.com/event-info/654/core-banking-systems-why-modernisation-will-underpin-innovation-in-2027?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "How should banks modernise their core banking systems in 2027?",
 "query_tags": [],
 "on_topic": false,
@@ -72,7 +72,7 @@
 "kind": "news",
 "title": "Building the agentic future: A blueprint for European banking institutions",
 "url": "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?",
 "query_tags": [],
 "on_topic": false,
@@ -87,7 +87,7 @@
 "kind": "news",
 "title": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
 "url": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape?",
 "query_tags": [],
 "on_topic": false,
@@ -100,7 +100,7 @@
 "kind": "news",
 "title": "Closing the Dispute Gap: How Closer Collaboration Can Reduce Chargebacks",
 "url": "https://www.finextra.com/event-info/646/closing-the-dispute-gap-how-closer-collaboration-can-reduce-chargebacks?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "What is driving the growing chargeback challenge based on new Mastercard sponsored research \u2018Chargebacks: The Case for Coordination\u2019, and where does the current dispute process create friction?",
 "query_tags": [],
 "on_topic": false,
@@ -113,8 +113,245 @@
 "kind": "news",
 "title": "Cross-border payments 2030: Who will lead and who risks falling behind?",
 "url": "https://www.finextra.com/event-info/655/cross-border-payments-2030-who-will-lead-and-who-risks-falling-behind?utm_medium=rssfinextra&utm_source=finextrafeed",
-"date": "2026-12-26T07:22:26Z",
+"date": "2026-12-27T07:22:22Z",
 "summary": "The question is no longer simply whether financial institutions can modernise, but whether they can innovate quickly enough to remain competitive.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "f8cdc63689668bab",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "FPIs pull out over \u20b91 lakh crore from Indian equities in 2026",
+"url": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece",
+"date": "2026-12-27T06:28:42Z",
+"summary": "However, expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "635d3f511d788fe0",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Oil prices, trading activity of foreign investors, IIP data to drive markets this week: Analysts",
+"url": "https://www.thehindubusinessline.com/markets/oil-prices-trading-activity-of-foreign-investors-iip-data-to-drive-markets-this-week-analysts/article71861365.ece",
+"date": "2026-12-27T06:18:07Z",
+"summary": "After a holiday-shortened week of declines driven by persistent FII outflows and global uncertainties, traders will also track auto sales, US rate signals, and the broader macro backdrop as markets gear up for 2027.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "23b9013c74e11c96",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "India's oil and gas sector: 2027 outlook - from crisis management to strategic resilience",
+"url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/article71861409.ece",
+"date": "2026-12-27T06:15:39Z",
+"summary": "Sumit Ritolia says that geopolitical risks would continue to influence crude procurement, freight rates, refining economics and energy affordability, even as strong domestic demand supports the sector's growth",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "0dfa9ebe4050ce2d",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Gold may rebound 40% to $5,000 in 2027 after sharp correction in 2026, say experts",
+"url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
+"date": "2026-12-27T06:11:10Z",
+"summary": "Central bank buying and interest rate movements to drive recovery; softer prices may revive jewellery demand",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "1f835f9cb66672a6",
+"source": "Hacker News",
+"kind": "forum",
+"title": "How Coding with AI Made Me a Dumber Software Engineer",
+"url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+"date": "2026-12-26T21:27:34Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "b53c5489d4c43d38",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Investing in US stocks: Which platform works the best for you",
+"url": "https://www.thehindubusinessline.com/portfolio/personal-finance/investing-in-us-stocks-which-platform-works-the-best-for-you/article71847832.ece",
+"date": "2026-12-26T16:29:26Z",
+"summary": "Multiple avenues have opened up for investors looking to trade international stocks.",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "ab083508c999275b",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Tech Query: Tata Steel, Bharat Petroleum Corporation Limited (BPCL), Jaiprakash Power Ventures Limited (JPVL), Equitas Small Finance Bank (SFB) - What is the outlook? Where are these stocks headed?",
+"url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/tech-query-tata-steel-bharat-petroleum-corporation-limited-bpcl-jaiprakash-power-ventures-limited-jpvl-equitas-small-finance-bank-sfb-what-is-the-outlook-where-are-these-stocks-headed/article71855663.ece",
+"date": "2026-12-26T16:28:47Z",
+"summary": "We look at the prospects of Tata Steel, BPCL, JPVL and Equitas SFB",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "23a7108148c83ae6",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Index Outlook: Slip before a rally",
+"url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/index-outlook-slip-before-a-rally/article71855964.ece",
+"date": "2026-12-26T16:28:29Z",
+"summary": "Supports can limit the downside and trigger a bounce again",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "06952c04e7b1fd20",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Bullion Cues: Bears retain the edge",
+"url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-bears-retain-the-edge/article71858590.ece",
+"date": "2026-12-26T16:27:53Z",
+"summary": "Range breakdown appears more likely",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "26ac5a74a3983b14",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Crude Check: Bears thwart recovery",
+"url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbears-thwart-recovery/article71858591.ece",
+"date": "2026-12-26T16:27:51Z",
+"summary": "Oil prices vulnerable to further losses",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "e8ead0c61f197a46",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "US Market Outlook: Set for a Santa Claus rally",
+"url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-set-for-a-santa-claus-rally/article71858596.ece",
+"date": "2026-12-26T16:27:33Z",
+"summary": "Bias is positive with a possible bullish pattern formation",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "deeb0245580f678f",
+"source": "Hacker News",
+"kind": "forum",
+"title": "Ask HN: Where is the balance between cheaper models and quality?",
+"url": "https://news.ycombinator.com/item?id=51060599",
+"date": "2026-12-26T13:03:41Z",
+"summary": "",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "43ee505f980f51e5",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global",
+"url": "https://www.thehindubusinessline.com/info-tech/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global/article71859019.ece",
+"date": "2026-12-26T11:57:27Z",
+"summary": "Rounds of $10 billion or more reached $240.81 billion across six transactions, more than double the $104 billion total from four deals in 2025",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "c60d42695ef5b267",
+"source": "Economic Times Tech",
+"kind": "news",
+"title": "Buying a laptop above \u20b91 lakh? Here\u2019s why Snapdragon deserves your attention",
+"url": "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms",
+"date": "2026-12-26T10:24:13Z",
+"summary": "Snapdragon X2 Plus and X2 Elite power Lenovo Yoga Slim 7x and ASUS Zenbook A14, respectively. Both platforms provide 80 NPU TOPS, while selected Intel processors in the comparison provide 40 or 47. Yoga Slim 7x serves productivity tasks, while Zenbook A14 serves workloads requiring more computing resources. The article notes battery claims, portability, software compatibility and configurations as",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
+"id": "fff429699aad3c55",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Today\u2019s Gold Rate in India: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+"url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-26-2026/article71858644.ece",
+"date": "2026-12-26T09:52:03Z",
+"summary": "22, 24 carat Gold prices remain steady across other cities on December 26",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "6e17f24c634ab3d2",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Today\u2019s Gold Rate in India: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+"url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-26-2026/article71858643.ece",
+"date": "2026-12-26T09:46:47Z",
+"summary": "22, 24 carat Gold prices remain steady across metro cities on December 26",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
+"id": "0de92c7d949725fe",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "Grasim Industries to raise up to \u20b91,380 crore via NCDs from ADB",
+"url": "https://www.thehindubusinessline.com/markets/stock-markets/grasim-industries-to-raise-up-to-1380-crore-via-ncds-from-adb/article71858684.ece",
+"date": "2026-12-26T09:35:29Z",
+"summary": "The details of redemption, embedded options and charges related to the issuance are also yet to be determined",
 "query_tags": [],
 "on_topic": false,
 "hypotheses": [],
@@ -131,6 +368,19 @@
 "query_tags": [
 "codification"
 ],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "4be6baa36b55bcaa",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "How gold and silver performed in 2026 and what will shape demand in 2027",
+"url": "https://www.thehindubusinessline.com/markets/gold/how-gold-and-silver-performed-in-2026-and-what-will-shape-demand-in-2027/article71857345.ece",
+"date": "2026-12-26T04:29:40Z",
+"summary": "Whether an investor builds a position through a regular SIP or makes a one-time purchase to hedge a specific need, the principle is the same: stay invested consistently and let your objective, rather than the market\u2019s mood, guide the approach",
+"query_tags": [],
 "on_topic": false,
 "hypotheses": [],
 "regions": []
@@ -164,6 +414,21 @@
 ]
 },
 {
+"id": "382333986fc2129a",
+"source": "The Hindu BusinessLine Markets",
+"kind": "news",
+"title": "India\u2019s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+"url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
+"date": "2026-12-25T16:30:13Z",
+"summary": "Driven by diesel demand, private consumption and infrastructure growth",
+"query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
 "id": "d66f94c7ec5ec557",
 "source": "The Hindu BusinessLine Markets",
 "kind": "news",
@@ -175,21 +440,6 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
-},
-{
-"id": "382333986fc2129a",
-"source": "The Hindu BusinessLine Markets",
-"kind": "news",
-"title": "India\u2019s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
-"url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece",
-"date": "2026-12-25T15:08:23Z",
-"summary": "Driven by diesel demand, private consumption and infrastructure growth",
-"query_tags": [],
-"on_topic": false,
-"hypotheses": [],
-"regions": [
-"India"
-]
 },
 {
 "id": "25df996804a8ba5a",
@@ -688,6 +938,21 @@
 "regions": []
 },
 {
+"id": "db90cd093251c6e9",
+"source": "Google News",
+"kind": "news",
+"title": "PM Mitsotakis: During these days, we should spare a thought for our fellow citizens who are going through difficult times - \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03b9\u03ba\u03cc \u03a0\u03c1\u03b1\u03ba\u03c4\u03bf\u03c1\u03b5\u03af\u03bf \u0395\u03b9\u03b4\u03ae\u03c3\u03b5\u03c9\u03bd",
+"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcEtPZ0NNaVp1RGZvVTdEMEE0MHk2OUUtVGg3TFpsVi1UcWhaeWM0a29RNHp1YlMwSmJGdVRXaUxabXJFTGlFZE5iLVdFRnpuUi1qNWtYQzlVdS1tSGFmLXVRZVZ6RTM1UEFDNFkyX0tXRGtFbjVYMUFZOEZ1Mm0wUkdzU20yd0FobFplS1I2bTBvTkY3VjdFYjNXbksxZ3hDTUU2NmtJZVNybmR5RVJsM05ac0ViSzNJaFNiU2tCRWN6Q2VWLS1JbGpWcmlzOWluNjBGREpuTllCNG1QZ1luRXV1TmlmZjZ0OTN3MGY3Nno?oc=5",
+"date": "2026-12-24T14:29:06Z",
+"summary": "PM Mitsotakis: During these days, we should spare a thought for our fellow citizens who are going through difficult times &nbsp;&nbsp; \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03b9\u03ba\u03cc \u03a0\u03c1\u03b1\u03ba\u03c4\u03bf\u03c1\u03b5\u03af\u03bf \u0395\u03b9\u03b4\u03ae\u03c3\u03b5\u03c9\u03bd",
+"query_tags": [
+"company"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "a9bdd870b3e32e4e",
 "source": "The Hindu BusinessLine Markets",
 "kind": "news",
@@ -1083,6 +1348,24 @@
 "regions": []
 },
 {
+"id": "d072d056a53aa0f8",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena Limited (INTELLECT.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yY2J2VFhMRjIzOXlpRXQzOU9OQl9vMi0tT0pQd1o1WG40LVd0cVlaY1hNU2lrcVhMZHJNbVg4Z0hmblN0V2JPM0RmTFkzN3VSOHd3SHFsUWFCckV1?oc=5",
+"date": "2026-12-24T10:00:00Z",
+"summary": "Intellect Design Arena Limited (INTELLECT.NS) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": [
+"Americas"
+]
+},
+{
 "id": "3b90e7b6b125da2d",
 "source": "Economic Times Tech",
 "kind": "news",
@@ -1178,6 +1461,37 @@
 "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZmpVMVRwVG1SbnI5cEZKX1Y5U3B3WWlOR0JTWHJGLXV1OHQzbHNVOHBnNnAyZm5qcEZFb2dueDZZWllENGNhWGJhTE9Na3lXVmM4Wnd0Sm5laGs3SjE3dDhENlpjZVBZenpTQm5HeEc3emhFZnpYU25nbWo3RHd1V3ZOV3RSbExYZnc?oc=5",
 "date": "2026-12-24T08:44:03Z",
 "summary": "CIT VERICASH Wins Two Global Financial Market Review Awards &nbsp;&nbsp; Africa.com",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "ea2d9ab50dc59ca9",
+"source": "Google News",
+"kind": "news",
+"title": "Personalised savings and investment advice: BNP Paribas helps individuals bring their projects to life - Groupe BNP Paribas",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYVhqUV8tanJpZmNwY21Pcy1ueFI4RE53S1RXUVlFRWNlT2ZQNkxXZk9jX0RHcExxRUd3RGxSbnRrV2VNRG44a1MxUEZnOFcyVnA5UHlvZXhaVUVBMDJDaWpaUDRBNmxHX0xKcUZpX25fbTRsSGNRb3hxYk5tTlo1S3g4cHRKNUlHZDl5ZjVXYlpHUnNjcWw1dUN4ekNVc2lVc3QzbWFoUm0wUzhTdmVxUWxXNFhidXVRYXpfRUI2aHNlODFLcjRoT1pJS21SUDFPc2ZJc19fMzl1R28?oc=5",
+"date": "2026-12-24T08:00:00Z",
+"summary": "Personalised savings and investment advice: BNP Paribas helps individuals bring their projects to life &nbsp;&nbsp; Groupe BNP Paribas",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "9e8cb4afca236a90",
+"source": "Google News",
+"kind": "news",
+"title": "The best peer-to-peer loans of 2027 - CNBC",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OQjdrX0g2aUpnaW1wWExoY2VvZ1hadXlQQUN0b3RtNWI2R183YW9ISzQwWlU1dHV3TVJyM3UwZkVrdGhRcGVtaTB6LXJnaExGOVZKR0gtZnlIS3Y2aWJ1SFpCUk53eEZ3OXh4X1Z30gFzQVVfeXFMTXU4TDF3dU5QUTAtRFRGZFFjakctNUQyU2pnTFQwOUgtbTBPVGpMbGJKRW81cHZwdW9OeEF2M041eEhWMEtiTEtOa2NpUk1BemotaERPaVo2R3E2bW1SM1JlWjdRSkNTRVRlR1ByYW9GUExJZw?oc=5",
+"date": "2026-12-24T08:00:00Z",
+"summary": "The best peer-to-peer loans of 2027 &nbsp;&nbsp; CNBC",
 "query_tags": [
 "codification"
 ],
@@ -2113,6 +2427,22 @@
 "date": "2026-12-23T10:19:02Z",
 "summary": "",
 "query_tags": [],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "2c5fc007f9c5fb4f",
+"source": "Google News",
+"kind": "news",
+"title": "How Telangana can advance its aerospace and defence hub - EY",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWdrcHEzQ2lJb29Ray1RTGl4RVJfanUxdHc1UlkwUHZOMVZTY1A0Rk5ZOHRqWnMzN3ZNSDNCbkg4WHJpbHBCcFI5X3AyZ2VFcVJWQnlZT01BbVFEeThhSkVfU1BqNEdBS2dnNU9DMnV4SDVsNlFOQklKRzY4aEdsZnMwcFVXZUszeVdVS1ZJT3hTU0gwQmotUDJKaURDdXRaUkpXYnR2WjRtSDg?oc=5",
+"date": "2026-12-23T10:16:47Z",
+"summary": "How Telangana can advance its aerospace and defence hub &nbsp;&nbsp; EY",
+"query_tags": [
+"talent",
+"india"
+],
 "on_topic": false,
 "hypotheses": [],
 "regions": []
@@ -3511,21 +3841,6 @@
 "regions": [
 "Europe"
 ]
-},
-{
-"id": "db90cd093251c6e9",
-"source": "Google News",
-"kind": "news",
-"title": "PM Mitsotakis: During these days, we should spare a thought for our fellow citizens who are going through difficult times - \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03b9\u03ba\u03cc \u03a0\u03c1\u03b1\u03ba\u03c4\u03bf\u03c1\u03b5\u03af\u03bf \u0395\u03b9\u03b4\u03ae\u03c3\u03b5\u03c9\u03bd",
-"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcEtPZ0NNaVp1RGZvVTdEMEE0MHk2OUUtVGg3TFpsVi1UcWhaeWM0a29RNHp1YlMwSmJGdVRXaUxabXJFTGlFZE5iLVdFRnpuUi1qNWtYQzlVdS1tSGFmLXVRZVZ6RTM1UEFDNFkyX0tXRGtFbjVYMUFZOEZ1Mm0wUkdzU20yd0FobFplS1I2bTBvTkY3VjdFYjNXbksxZ3hDTUU2NmtJZVNybmR5RVJsM05ac0ViSzNJaFNiU2tCRWN6Q2VWLS1JbGpWcmlzOWluNjBGREpuTllCNG1QZ1luRXV1TmlmZjZ0OTN3MGY3Nno?oc=5",
-"date": "2026-12-22T08:00:00Z",
-"summary": "PM Mitsotakis: During these days, we should spare a thought for our fellow citizens who are going through difficult times &nbsp;&nbsp; \u039c\u03b1\u03ba\u03b5\u03b4\u03bf\u03bd\u03b9\u03ba\u03cc \u03a0\u03c1\u03b1\u03ba\u03c4\u03bf\u03c1\u03b5\u03af\u03bf \u0395\u03b9\u03b4\u03ae\u03c3\u03b5\u03c9\u03bd",
-"query_tags": [
-"company"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
 },
 {
 "id": "745996ffbcf5d3e5",
@@ -10380,6 +10695,36 @@
 ]
 },
 {
+"id": "bfc3912845e77cbb",
+"source": "Google News",
+"kind": "news",
+"title": "Temenos and Microsoft Demonstrate Performance at Scale for Composable Banking Modernization - Temenos",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORG84TEtxcUg3VVhidExUY2hFemc1NDV3UmVtZzhCd1pZRXZuNGhtSV84ZEVtNnJtTDRfOUdadndMVW84VXJzS0JjLXMxYl9nVk1BOFBrWjlFN3R5ZVhMY1hfZGRNU1FKZXJBalFoSjZLdWpkWi1jRWh0em5SRS1iYjgwcExOYzBZQTNuMTVCZ0cwMlpNMFRoMnpRS0dFRnhpZTd5YUl4M1BRdkNGUFpfQk42Wm5Rbm53Z3ZKbTNpUkZoaDRXVFJxZmZn?oc=5",
+"date": "2026-12-15T08:00:00Z",
+"summary": "Temenos and Microsoft Demonstrate Performance at Scale for Composable Banking Modernization &nbsp;&nbsp; Temenos",
+"query_tags": [
+"benchmark"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "d7cdc8be1edc2421",
+"source": "Google News",
+"kind": "news",
+"title": "Anthropic Economic Index report: Undercurrents - Anthropic",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
+"date": "2026-12-15T08:00:00Z",
+"summary": "Anthropic Economic Index report: Undercurrents &nbsp;&nbsp; Anthropic",
+"query_tags": [
+"ai"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "4db5005cff8f8347",
 "source": "Google News",
 "kind": "news",
@@ -10421,21 +10766,6 @@
 "regions": [
 "India"
 ]
-},
-{
-"id": "bfc3912845e77cbb",
-"source": "Google News",
-"kind": "news",
-"title": "Temenos and Microsoft Demonstrate Performance at Scale for Composable Banking Modernization - Temenos",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORG84TEtxcUg3VVhidExUY2hFemc1NDV3UmVtZzhCd1pZRXZuNGhtSV84ZEVtNnJtTDRfOUdadndMVW84VXJzS0JjLXMxYl9nVk1BOFBrWjlFN3R5ZVhMY1hfZGRNU1FKZXJBalFoSjZLdWpkWi1jRWh0em5SRS1iYjgwcExOYzBZQTNuMTVCZ0cwMlpNMFRoMnpRS0dFRnhpZTd5YUl4M1BRdkNGUFpfQk42Wm5Rbm53Z3ZKbTNpUkZoaDRXVFJxZmZn?oc=5",
-"date": "2026-12-15T07:46:55Z",
-"summary": "Temenos and Microsoft Demonstrate Performance at Scale for Composable Banking Modernization &nbsp;&nbsp; Temenos",
-"query_tags": [
-"benchmark"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
 },
 {
 "id": "43f2c5a04291c2f4",
@@ -14861,23 +15191,6 @@
 ]
 },
 {
-"id": "2301f56c0d083e43",
-"source": "Google News",
-"kind": "news",
-"title": "CMW Lab - Low-Code Workflow Software - yespress.io",
-"url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBrckxwb2cwNnU0S29xV3N5WS1kN0tXR3F1MHh2ZjNqYlJYZ0lMR0w0ckxsTDRnWklVUHhQeWRSQ0c?oc=5",
-"date": "2026-12-10T08:00:00Z",
-"summary": "CMW Lab - Low-Code Workflow Software &nbsp;&nbsp; yespress.io",
-"query_tags": [
-"codification"
-],
-"on_topic": true,
-"hypotheses": [
-"H2"
-],
-"regions": []
-},
-{
 "id": "ba741f199311c2bb",
 "source": "Google News",
 "kind": "news",
@@ -14893,6 +15206,23 @@
 "regions": [
 "Americas"
 ]
+},
+{
+"id": "2301f56c0d083e43",
+"source": "Google News",
+"kind": "news",
+"title": "CMW Lab - Low-Code Workflow Software - yespress.io",
+"url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBrckxwb2cwNnU0S29xV3N5WS1kN0tXR3F1MHh2ZjNqYlJYZ0lMR0w0ckxsTDRnWklVUHhQeWRSQ0c?oc=5",
+"date": "2026-12-10T08:00:00Z",
+"summary": "CMW Lab - Low-Code Workflow Software &nbsp;&nbsp; yespress.io",
+"query_tags": [
+"codification"
+],
+"on_topic": true,
+"hypotheses": [
+"H2"
+],
+"regions": []
 },
 {
 "id": "7d2d92b1a7ad7a57",
@@ -17578,6 +17908,24 @@
 "regions": []
 },
 {
+"id": "d10ab3b7ce83fad1",
+"source": "Google News",
+"kind": "news",
+"title": "PE/VC investments in India reach US$8.7 billion October 2026, highest monthly level in five years: EY-IVCA Report - EY",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdm5jZ20tNzBmNjV3cVpwYVBOWFdlbW9ZQXFieGF0eWxLRDRVR2RBZWxLRXJQZFoyTUFJT3hLYzhzbkVwSnpRbTJpNGI5RC0yY3huby1JaTRja05XSjlKbmRsT0hRYWZ2NFhmWmFMeVVicjdYUFh0Mkg1ZDJOTHE4VVRBc056OER2YmFwNkdtcUt0Z1EzclpadzJ1WG9XM3F5RXRQX0NEWExjcElxOHNYOU8zR3hFcUN3SUZDcVRzSk9mYS00OV9HMUkxVENIaG5pQmZkSFc2WVlZb19vcmhleXp5RDRodw?oc=5",
+"date": "2026-11-24T08:00:00Z",
+"summary": "PE/VC investments in India reach US$8.7 billion October 2026, highest monthly level in five years: EY-IVCA Report &nbsp;&nbsp; EY",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
 "id": "cf9fd97cc009d090",
 "source": "Google News",
 "kind": "news",
@@ -17596,24 +17944,6 @@
 ]
 },
 {
-"id": "4287e532122c8f3a",
-"source": "Google News",
-"kind": "news",
-"title": "India's white-collar jobs outlook 2027: 1.38 crore openings, hottest sectors and cities - The Economic Times",
-"url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxORWRnbEN3YzZjazI3SnZWeFRLdmNOQjR0b3hzVFR4b1ZBZ2lheUhEVExNem5qZEFjR0pWM2k4bWI4YzJTVWJOVnRnYlVyeHE0ekNlWHlTSnZPNGoxSHVhTXFyZDd1WlRUVl8zMFVyTV9GdjlmSXBpWjVoRG1LcUtwWng2bTZtbGN6V1c4T3RvQ3RXUFEwOWVFTVhGSlVzUl9zUlNFTTR0b0tEZTBpWXp6di1iQ1kyLWNFQmppdUVoWEVwRWlYNERMeHY3aXEtbE5uWnA4V2U4RUFaMVZudURXZWE4enpNcXlvcDlHaUNVdjZQSlFmVHVlRzVTWnYtRi1NLThFQm5qdXMzT2QzNDhfM2V5LW1hcjdwT1dHVFQtdTBJUFVNWkk4d2ZMemNYa0ZRUzZuVzkxU3ZoVHA4eVd2QzR5MXVGQVF2VDJB?oc=5",
-"date": "2026-11-24T08:00:00Z",
-"summary": "India's white-collar jobs outlook 2027: 1.38 crore openings, hottest sectors and cities &nbsp;&nbsp; The Economic Times",
-"query_tags": [
-"talent",
-"india"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": [
-"India"
-]
-},
-{
 "id": "9b9104f382b66daa",
 "source": "Google News",
 "kind": "news",
@@ -17629,6 +17959,24 @@
 "hypotheses": [
 "H9"
 ],
+"regions": [
+"India"
+]
+},
+{
+"id": "4287e532122c8f3a",
+"source": "Google News",
+"kind": "news",
+"title": "India's white-collar jobs outlook 2027: 1.38 crore openings, hottest sectors and cities - The Economic Times",
+"url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxORWRnbEN3YzZjazI3SnZWeFRLdmNOQjR0b3hzVFR4b1ZBZ2lheUhEVExNem5qZEFjR0pWM2k4bWI4YzJTVWJOVnRnYlVyeHE0ekNlWHlTSnZPNGoxSHVhTXFyZDd1WlRUVl8zMFVyTV9GdjlmSXBpWjVoRG1LcUtwWng2bTZtbGN6V1c4T3RvQ3RXUFEwOWVFTVhGSlVzUl9zUlNFTTR0b0tEZTBpWXp6di1iQ1kyLWNFQmppdUVoWEVwRWlYNERMeHY3aXEtbE5uWnA4V2U4RUFaMVZudURXZWE4enpNcXlvcDlHaUNVdjZQSlFmVHVlRzVTWnYtRi1NLThFQm5qdXMzT2QzNDhfM2V5LW1hcjdwT1dHVFQtdTBJUFVNWkk4d2ZMemNYa0ZRUzZuVzkxU3ZoVHA4eVd2QzR5MXVGQVF2VDJB?oc=5",
+"date": "2026-11-24T08:00:00Z",
+"summary": "India's white-collar jobs outlook 2027: 1.38 crore openings, hottest sectors and cities &nbsp;&nbsp; The Economic Times",
+"query_tags": [
+"talent",
+"india"
+],
+"on_topic": false,
+"hypotheses": [],
 "regions": [
 "India"
 ]
@@ -17662,24 +18010,6 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
-},
-{
-"id": "d10ab3b7ce83fad1",
-"source": "Google News",
-"kind": "news",
-"title": "PE/VC investments in India reach US$8.7 billion October 2026, highest monthly level in five years: EY-IVCA Report - EY",
-"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdm5jZ20tNzBmNjV3cVpwYVBOWFdlbW9ZQXFieGF0eWxLRDRVR2RBZWxLRXJQZFoyTUFJT3hLYzhzbkVwSnpRbTJpNGI5RC0yY3huby1JaTRja05XSjlKbmRsT0hRYWZ2NFhmWmFMeVVicjdYUFh0Mkg1ZDJOTHE4VVRBc056OER2YmFwNkdtcUt0Z1EzclpadzJ1WG9XM3F5RXRQX0NEWExjcElxOHNYOU8zR3hFcUN3SUZDcVRzSk9mYS00OV9HMUkxVENIaG5pQmZkSFc2WVlZb19vcmhleXp5RDRodw?oc=5",
-"date": "2026-11-24T08:00:00Z",
-"summary": "PE/VC investments in India reach US$8.7 billion October 2026, highest monthly level in five years: EY-IVCA Report &nbsp;&nbsp; EY",
-"query_tags": [
-"talent",
-"india"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": [
-"India"
-]
 },
 {
 "id": "6c0116c3e6fab4ab",
@@ -18233,6 +18563,21 @@
 ]
 },
 {
+"id": "fb807bf8e321b752",
+"source": "Google News",
+"kind": "news",
+"title": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI - TechTarget",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1VnbzUxY1dNTVQ1X2VxODhWbmdEV0llUDBWWmFONF9JT0hjWmh1LTBtRGcxTzJTWllYM09PbU1TYVlaOC16UGZpaXpmUHIyZDBhTnI3bk10elVxbjR5dnFjSGx0NW5aUnlhTVNjemxPX3ZKMTBUeGw4Vjk3eEI1SlFodmpNSGhwLVpUWU9ndFVrYWJwdTNOYW54ME40UHRjalh0ZjFfMlY1d0k?oc=5",
+"date": "2026-11-18T08:00:00Z",
+"summary": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI &nbsp;&nbsp; TechTarget",
+"query_tags": [
+"codification"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "9178e9b90c9b915d",
 "source": "Google News",
 "kind": "news",
@@ -18251,21 +18596,6 @@
 "regions": [
 "GCC"
 ]
-},
-{
-"id": "fb807bf8e321b752",
-"source": "Google News",
-"kind": "news",
-"title": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI - TechTarget",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1VnbzUxY1dNTVQ1X2VxODhWbmdEV0llUDBWWmFONF9JT0hjWmh1LTBtRGcxTzJTWllYM09PbU1TYVlaOC16UGZpaXpmUHIyZDBhTnI3bk10elVxbjR5dnFjSGx0NW5aUnlhTVNjemxPX3ZKMTBUeGw4Vjk3eEI1SlFodmpNSGhwLVpUWU9ndFVrYWJwdTNOYW54ME40UHRjalh0ZjFfMlY1d0k?oc=5",
-"date": "2026-11-18T08:00:00Z",
-"summary": "Java4Shell: Critical Java runtime bug discovered \u2018in one hour\u2019 with AI &nbsp;&nbsp; TechTarget",
-"query_tags": [
-"codification"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": []
 },
 {
 "id": "addc952d17302c19",
@@ -19233,24 +19563,6 @@
 "regions": []
 },
 {
-"id": "cfefce5f06fdb40e",
-"source": "Google News",
-"kind": "news",
-"title": "Revolut's rise to become Europe's $115 billion big bank rival - Euronext Markets: Real-time Stock Market Data | live",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSjh2RXZxb1VGaXZTZ1gzNzBINVhkb0s0c0trZ1NrUzllTEFlcVdwLUZ2TTJBWVBsRkJEYmlzX3U0UmxaYWFjb3ctS2JSdnN0ODRaYTlTUW55bE90OHZ4bzFXSHJ2cWMyV0hLTUd3dTd6SVRkdXlOTVI0ajhXQl9WSDZmakMzWkJrRWVKZUgzTzVzMjFScUxRTXduVzhpX0lScWl3?oc=5",
-"date": "2026-11-04T08:00:00Z",
-"summary": "Revolut's rise to become Europe's $115 billion big bank rival &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
-"query_tags": [
-"platform",
-"europe"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": [
-"Europe"
-]
-},
-{
 "id": "8d3a46db78e8f70c",
 "source": "Google News",
 "kind": "news",
@@ -19309,6 +19621,24 @@
 "on_topic": false,
 "hypotheses": [],
 "regions": []
+},
+{
+"id": "cfefce5f06fdb40e",
+"source": "Google News",
+"kind": "news",
+"title": "Revolut's rise to become Europe's $115 billion big bank rival - Euronext Markets: Real-time Stock Market Data | live",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSjh2RXZxb1VGaXZTZ1gzNzBINVhkb0s0c0trZ1NrUzllTEFlcVdwLUZ2TTJBWVBsRkJEYmlzX3U0UmxaYWFjb3ctS2JSdnN0ODRaYTlTUW55bE90OHZ4bzFXSHJ2cWMyV0hLTUd3dTd6SVRkdXlOTVI0ajhXQl9WSDZmakMzWkJrRWVKZUgzTzVzMjFScUxRTXduVzhpX0lScWl3?oc=5",
+"date": "2026-11-04T08:00:00Z",
+"summary": "Revolut's rise to become Europe's $115 billion big bank rival &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
 },
 {
 "id": "33b5d3483cd41901",
@@ -19696,6 +20026,23 @@
 "regions": []
 },
 {
+"id": "1db5b19d1dc09a54",
+"source": "Google News",
+"kind": "news",
+"title": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge - Structured Retail Products",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcjVldDJJaGdma3o0enlCX0p0aVlvaTFJbUROeFBMSjJtZmIwOG9SRnY4V1E3eWlMZlg0ZHhQZC1aUTY4dko3bVFldUJjdGtxZExzcWtySi1GWVI0Z3pzYU9BTnN2bUR5Y3NJWl9DdTYzczlkSmU1NXJQbU5sOWRhUjhkYXdrQ2xNcTFocEtEVzdzWi0tcEFiQ1JKUVVSN1ZOLVppT2g4WkJHUmo1OWxHY1RVZjhpeUVfdVJIYzl5ZUN2MnQ1am5tZm5IeFlPSmtxcmp4bVpwTTZOdnJYQ3c?oc=5",
+"date": "2026-10-30T17:26:32Z",
+"summary": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge &nbsp;&nbsp; Structured Retail Products",
+"query_tags": [
+"market"
+],
+"on_topic": true,
+"hypotheses": [
+"H9"
+],
+"regions": []
+},
+{
 "id": "4ffaf8f87743de2a",
 "source": "Google News",
 "kind": "news",
@@ -19731,6 +20078,22 @@
 ]
 },
 {
+"id": "b16d0b68e5d74c3b",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena Ltd pipeline reaches Rs 13,125 crore - Multibagg AI",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNei1lazVjUVpxQlRHNUpud1d4QXpfcm53MmJBdlpZVlIyTnJReFBJejZJSFRvMks5YlZhZUNLSlhrZFhiNUl2OXJ1QXptYTJCZ1hsVjRsWEpMQ2FWMW1SRlJ2RE9qWWtfekNNV3JPazRoUXpkSWRBNVB2a3REazA5WXpKRjFocUhUVDhETFR2M1F5OFFTYklpSFJZR1hWVEprYjFJVnc1VGo3aWQxN0ZQUWF3?oc=5",
+"date": "2026-10-30T07:00:00Z",
+"summary": "Intellect Design Arena Ltd pipeline reaches Rs 13,125 crore &nbsp;&nbsp; Multibagg AI",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "f3d10cf2ed943eab",
 "source": "Google News",
 "kind": "news",
@@ -19738,6 +20101,22 @@
 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRXNubDdjT1BNb0lLMDlFbGY5NGFzektXbm9WX2JkQ3AxX3RaQ1dJeWlCcGFIZ2Z0Y0JZYjFZNEcxbjlqNDQ2Rks2NHp5SkMtRXlyVHFhY3NweDB4OGd4T1lvR2p1ajlZRU1NWE1yOTdtWGlLNzlzQS0tOHVCS1JsWTJFWDVaZDkxa1d2TjBCY2RXenVHYVJ6YVN6dEJDclhndkhValpWT0tyU2w1eF9LY2k3UC1CTWsxSGs1WS01Ykd2aTdsY2FIX2VpY21INDFHVGVMZENNLUpSb2t6SmZHR3NB0gHnAUFVX3lxTE9kNWFtZ2d1N01SQjhvay1QTV83Ul93TUlBUHNfbEdOX0FtOG9UVEFmWDczMDNHbDFFQXVpZXI2amRKYkh6OWlKQ3RTZHdzNDlHVDIwbTBLNzJUejZnWmJBS2FQdkZPN2UtRW5kcDFVaTdYME5BWjhWMEE0XzdjX3FlMEp1QktMWWVwNUNSd01aWGNpamplQ2JGQzR3ZUdWckRQeUhvTzd4ZDdhck1CUWp2VHNBdy1kVmVDeEJFVlhwajA4RnFfM0VVdVRnSDFGNjU0WU9oQzRLcmV2YnBpZElGc0Z2QWhKRQ?oc=5",
 "date": "2026-10-30T07:00:00Z",
 "summary": "Intellect Design Arena Q2: Shares plunge 17% on margin contraction, subdued profit growth &nbsp;&nbsp; CNBC TV18",
+"query_tags": [
+"benchmark",
+"india"
+],
+"on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "bf93676aebf9a06e",
+"source": "Google News",
+"kind": "news",
+"title": "Intellect Design Arena net profit flat in Q2, shares tank 17% - BusinessLine",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWUdHUHZXU3dPX01qMHVGLU1uOVBuM1NMVlBYamtUcHl6TDJ0MTZZU3NseVFiSTVxT3RYSVVCeHFYcVYxbEdrMFpsQW1qb2tOTzNXdm1WVjV1QV82c1FRQjlFOGd0enczUmh6ODcxQ0RGV1R3NGM3QzllNUxHVTYwc2dpel8zT3ZHQzR0SzhfWkMxVU1sX1Vyb0JycUJYWGNuN3djUFgxMW1LZzJxR0tJWHJ2V0x5bUx0c2NDZU1TRldyQTU50gHLAUFVX3lxTE1fVURob1oxNEdLdk15VGZSQ1RqZ0JxMWtYbGVOMDJVM2RqbDI3QkVDb1RUUVQ5dHdJclY1aTY1bXJwTHdtQVVweEU0YnFQZF9TaDkwMFZWenlLYnZwTFBvS1VEUGg0NVhJMVFQbE13UG94eTBFUlNtQTR0MGE4Z2pqUWxQV2NMVUNReW11ekY2OVRPTVc2eXN0OGtnc2dKUkE5QkJTaWhBNVk4NWc2bFdnU19LbmJad0VZNlFyWkhudVctRDVIakR0OTBr?oc=5",
+"date": "2026-10-30T07:00:00Z",
+"summary": "Intellect Design Arena net profit flat in Q2, shares tank 17% &nbsp;&nbsp; BusinessLine",
 "query_tags": [
 "benchmark",
 "india"
@@ -19762,22 +20141,6 @@
 "hypotheses": [
 "H9"
 ],
-"regions": []
-},
-{
-"id": "bf93676aebf9a06e",
-"source": "Google News",
-"kind": "news",
-"title": "Intellect Design Arena net profit flat in Q2, shares tank 17% - BusinessLine",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWUdHUHZXU3dPX01qMHVGLU1uOVBuM1NMVlBYamtUcHl6TDJ0MTZZU3NseVFiSTVxT3RYSVVCeHFYcVYxbEdrMFpsQW1qb2tOTzNXdm1WVjV1QV82c1FRQjlFOGd0enczUmh6ODcxQ0RGV1R3NGM3QzllNUxHVTYwc2dpel8zT3ZHQzR0SzhfWkMxVU1sX1Vyb0JycUJYWGNuN3djUFgxMW1LZzJxR0tJWHJ2V0x5bUx0c2NDZU1TRldyQTU50gHLAUFVX3lxTE1fVURob1oxNEdLdk15VGZSQ1RqZ0JxMWtYbGVOMDJVM2RqbDI3QkVDb1RUUVQ5dHdJclY1aTY1bXJwTHdtQVVweEU0YnFQZF9TaDkwMFZWenlLYnZwTFBvS1VEUGg0NVhJMVFQbE13UG94eTBFUlNtQTR0MGE4Z2pqUWxQV2NMVUNReW11ekY2OVRPTVc2eXN0OGtnc2dKUkE5QkJTaWhBNVk4NWc2bFdnU19LbmJad0VZNlFyWkhudVctRDVIakR0OTBr?oc=5",
-"date": "2026-10-30T07:00:00Z",
-"summary": "Intellect Design Arena net profit flat in Q2, shares tank 17% &nbsp;&nbsp; BusinessLine",
-"query_tags": [
-"benchmark",
-"india"
-],
-"on_topic": true,
-"hypotheses": [],
 "regions": []
 },
 {
@@ -19814,23 +20177,6 @@
 "regions": [
 "Europe"
 ]
-},
-{
-"id": "1db5b19d1dc09a54",
-"source": "Google News",
-"kind": "news",
-"title": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge - Structured Retail Products",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcjVldDJJaGdma3o0enlCX0p0aVlvaTFJbUROeFBMSjJtZmIwOG9SRnY4V1E3eWlMZlg0ZHhQZC1aUTY4dko3bVFldUJjdGtxZExzcWtySi1GWVI0Z3pzYU9BTnN2bUR5Y3NJWl9DdTYzczlkSmU1NXJQbU5sOWRhUjhkYXdrQ2xNcTFocEtEVzdzWi0tcEFiQ1JKUVVSN1ZOLVppT2g4WkJHUmo1OWxHY1RVZjhpeUVfdVJIYzl5ZUN2MnQ1am5tZm5IeFlPSmtxcmp4bVpwTTZOdnJYQ3c?oc=5",
-"date": "2026-10-30T07:00:00Z",
-"summary": "Global structured products on course for US$2.3 trillion record as stock-linked sales surge &nbsp;&nbsp; Structured Retail Products",
-"query_tags": [
-"market"
-],
-"on_topic": true,
-"hypotheses": [
-"H9"
-],
-"regions": []
 },
 {
 "id": "9e392fb699843562",
@@ -19965,6 +20311,21 @@
 "regions": []
 },
 {
+"id": "0dddba3e91d5eff2",
+"source": "Google News",
+"kind": "news",
+"title": "Neste reports record high renewable product sales volumes for Q3 - Biomass Magazine",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVQ4endCOHhDTG8tOUFGbWFtemRvS2FQOWFfaTllZFJydmloV0ROODBTd2ljci0tWXhaOGJxektXT3dVZHZLa3hoVXRfakZqQktkbXVHa2cxbHRZdldtYWs3alZnNnM0NzdyY001ckEyc1ZNUjNUbmxOX0hFLVZjMms5SlJlMXhraFE5Wk5feVhiV2RCMFdGd1V1bWstd0VKNVVr?oc=5",
+"date": "2026-10-29T07:00:00Z",
+"summary": "Neste reports record high renewable product sales volumes for Q3 &nbsp;&nbsp; Biomass Magazine",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": []
+},
+{
 "id": "a06ce9f71904cc4f",
 "source": "Google News",
 "kind": "news",
@@ -19981,21 +20342,6 @@
 "regions": [
 "India"
 ]
-},
-{
-"id": "0dddba3e91d5eff2",
-"source": "Google News",
-"kind": "news",
-"title": "Neste reports record high renewable product sales volumes for Q3 - Biomass Magazine",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVQ4endCOHhDTG8tOUFGbWFtemRvS2FQOWFfaTllZFJydmloV0ROODBTd2ljci0tWXhaOGJxektXT3dVZHZLa3hoVXRfakZqQktkbXVHa2cxbHRZdldtYWs3alZnNnM0NzdyY001ckEyc1ZNUjNUbmxOX0hFLVZjMms5SlJlMXhraFE5Wk5feVhiV2RCMFdGd1V1bWstd0VKNVVr?oc=5",
-"date": "2026-10-29T07:00:00Z",
-"summary": "Neste reports record high renewable product sales volumes for Q3 &nbsp;&nbsp; Biomass Magazine",
-"query_tags": [
-"market"
-],
-"on_topic": false,
-"hypotheses": [],
-"regions": []
 },
 {
 "id": "ffac3856367b3842",
@@ -20100,17 +20446,32 @@
 "regions": []
 },
 {
-"id": "d2054d26e75f2e13",
+"id": "bc42b3269d4a448e",
 "source": "Google News",
 "kind": "news",
-"title": "Temenos (SWX:TEMN) Q3 Earnings Highlight Margin Strength Behind The Loss - Simply Wall St",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTJwZExjS1dKNUgzTHhhVV9FaFdmTkRFRDk5WkROVUdDT2tHS0NuOFl5cmhvcUpUd3BpWHJTT0tDbVczR0lsWURCZndKcGJ6M2QxdG1CZ0pVTXBwdlRyeVZvNl9RUWdLN1pGUW53MlBjQkx4ZGlUbm1jY25uZHJnYXpoNnNHc2p6ZzdBQkM2aGozTFFEeHVQS2RPZmdfMWkwLXhOelR1alhnSXV0bm9jSGkxaHgyQnB3MFVjSXE1ZXE1MDh0aEJYU1NR?oc=5",
+"title": "Temenos Earnings: Sales Execution Still Challenged but Higher Margins Look Maintainable - Morningstar",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdFl4X2h5LVFqTGdEeUdJelhMVzlMTWRSUENVc042REI1clZGU3VXV2ZhVmVEbUJJSmtaMmdYZnRyWDlrdXZWTkJYa1Nsel9mY1Q1ZUhYT0U4elFRUF9MWmZrXzR2aU9YQkNKMWxoMEpZV2tBQmtkN3NnNDY5WDd3UkV5SUFobUZ4RHBjQW5oN1dpNVkwSF9oMGd5Q08zT3ZPdHhsRXpkR1B6cEwyZ3J5VGwzOWlGa2ZGeHo3eXpsNXNxRUlhUlBZMXMxYWFJdmt6QWdyRg?oc=5",
 "date": "2026-10-28T07:00:00Z",
-"summary": "Temenos (SWX:TEMN) Q3 Earnings Highlight Margin Strength Behind The Loss &nbsp;&nbsp; Simply Wall St",
+"summary": "Temenos Earnings: Sales Execution Still Challenged but Higher Margins Look Maintainable &nbsp;&nbsp; Morningstar",
 "query_tags": [
 "benchmark"
 ],
 "on_topic": true,
+"hypotheses": [],
+"regions": []
+},
+{
+"id": "8526afd01cfccf2b",
+"source": "Google News",
+"kind": "news",
+"title": "SK hynix Announces 3Q26 Financial Results - SK hynix",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYNk5BVXZTQ0ZCUmZxR3RmMElpTmdyT0drNHh1N3A0eXRtTWtFYXRYaENReHNCSUZwS0oyTkM2ZXNnNm5ZS2ZlRjBVdmplMjhpbTF6QTBfY3ZrUjAwVmk0LTZudw?oc=5",
+"date": "2026-10-28T07:00:00Z",
+"summary": "SK hynix Announces 3Q26 Financial Results &nbsp;&nbsp; SK hynix",
+"query_tags": [
+"market"
+],
+"on_topic": false,
 "hypotheses": [],
 "regions": []
 },
@@ -20133,17 +20494,17 @@
 ]
 },
 {
-"id": "8526afd01cfccf2b",
+"id": "d2054d26e75f2e13",
 "source": "Google News",
 "kind": "news",
-"title": "SK hynix Announces 3Q26 Financial Results - SK hynix",
-"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYNk5BVXZTQ0ZCUmZxR3RmMElpTmdyT0drNHh1N3A0eXRtTWtFYXRYaENReHNCSUZwS0oyTkM2ZXNnNm5ZS2ZlRjBVdmplMjhpbTF6QTBfY3ZrUjAwVmk0LTZudw?oc=5",
+"title": "Temenos (SWX:TEMN) Q3 Earnings Highlight Margin Strength Behind The Loss - Simply Wall St",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTJwZExjS1dKNUgzTHhhVV9FaFdmTkRFRDk5WkROVUdDT2tHS0NuOFl5cmhvcUpUd3BpWHJTT0tDbVczR0lsWURCZndKcGJ6M2QxdG1CZ0pVTXBwdlRyeVZvNl9RUWdLN1pGUW53MlBjQkx4ZGlUbm1jY25uZHJnYXpoNnNHc2p6ZzdBQkM2aGozTFFEeHVQS2RPZmdfMWkwLXhOelR1alhnSXV0bm9jSGkxaHgyQnB3MFVjSXE1ZXE1MDh0aEJYU1NR?oc=5",
 "date": "2026-10-28T07:00:00Z",
-"summary": "SK hynix Announces 3Q26 Financial Results &nbsp;&nbsp; SK hynix",
+"summary": "Temenos (SWX:TEMN) Q3 Earnings Highlight Margin Strength Behind The Loss &nbsp;&nbsp; Simply Wall St",
 "query_tags": [
-"market"
+"benchmark"
 ],
-"on_topic": false,
+"on_topic": true,
 "hypotheses": [],
 "regions": []
 },
@@ -20195,21 +20556,6 @@
 "regions": [
 "GCC"
 ]
-},
-{
-"id": "bc42b3269d4a448e",
-"source": "Google News",
-"kind": "news",
-"title": "Temenos Earnings: Sales Execution Still Challenged but Higher Margins Look Maintainable - Morningstar",
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdFl4X2h5LVFqTGdEeUdJelhMVzlMTWRSUENVc042REI1clZGU3VXV2ZhVmVEbUJJSmtaMmdYZnRyWDlrdXZWTkJYa1Nsel9mY1Q1ZUhYT0U4elFRUF9MWmZrXzR2aU9YQkNKMWxoMEpZV2tBQmtkN3NnNDY5WDd3UkV5SUFobUZ4RHBjQW5oN1dpNVkwSF9oMGd5Q08zT3ZPdHhsRXpkR1B6cEwyZ3J5VGwzOWlGa2ZGeHo3eXpsNXNxRUlhUlBZMXMxYWFJdmt6QWdyRg?oc=5",
-"date": "2026-10-28T07:00:00Z",
-"summary": "Temenos Earnings: Sales Execution Still Challenged but Higher Margins Look Maintainable &nbsp;&nbsp; Morningstar",
-"query_tags": [
-"benchmark"
-],
-"on_topic": true,
-"hypotheses": [],
-"regions": []
 },
 {
 "id": "fd5a0428dc5b3e7d",
@@ -20712,6 +21058,23 @@
 ]
 },
 {
+"id": "199558f45b060de7",
+"source": "Google News",
+"kind": "news",
+"title": "Investors flood to Jio IPO on day one of India's largest offering - Euronext Markets: Real-time Stock Market Data | live",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTNDbmxaUjlQR0FlQTlpYjFqakdkTVpqYi1JdmIwUzBWNnY0bDNWOEJETGFDX3VMVndteVI0a3FMMk5PUmZzYy13TkRGc21NOTBRcGVEWjU2emtZcFZKSnliMTRsc0pRYm5wejY5NzQxZFcyT3RrNVNldEwwaE1jY2pkc3ZWRXNFNXFtMElOUDZ5d3Fyc3d2cy1tSTV0eXVP?oc=5",
+"date": "2026-10-21T07:00:00Z",
+"summary": "Investors flood to Jio IPO on day one of India's largest offering &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
+"query_tags": [
+"market"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"India"
+]
+},
+{
 "id": "1740470d66c202f3",
 "source": "Google News",
 "kind": "news",
@@ -20724,23 +21087,6 @@
 "europe"
 ],
 "on_topic": true,
-"hypotheses": [],
-"regions": [
-"India"
-]
-},
-{
-"id": "199558f45b060de7",
-"source": "Google News",
-"kind": "news",
-"title": "Investors flood to Jio IPO on day one of India's largest offering - Euronext Markets: Real-time Stock Market Data | live",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSTNDbmxaUjlQR0FlQTlpYjFqakdkTVpqYi1JdmIwUzBWNnY0bDNWOEJETGFDX3VMVndteVI0a3FMMk5PUmZzYy13TkRGc21NOTBRcGVEWjU2emtZcFZKSnliMTRsc0pRYm5wejY5NzQxZFcyT3RrNVNldEwwaE1jY2pkc3ZWRXNFNXFtMElOUDZ5d3Fyc3d2cy1tSTV0eXVP?oc=5",
-"date": "2026-10-21T07:00:00Z",
-"summary": "Investors flood to Jio IPO on day one of India's largest offering &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
-"query_tags": [
-"market"
-],
-"on_topic": false,
 "hypotheses": [],
 "regions": [
 "India"
@@ -21684,6 +22030,24 @@
 ]
 },
 {
+"id": "01327c0794bb5e9d",
+"source": "Google News",
+"kind": "news",
+"title": "Revolut's rise to become Europe's $115 billion big bank rival - Euronext Markets: Real-time Stock Market Data | live",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUkdKR0tTbVVpdmJ3T1A1MWdBMEFnYWFrc1Q3SGM0UXpIN1RkbmVZeFQtMmZxdE9fTlI1RVlKdVowV05ZcTdJdGh4R3BmelJvVFlqVFNUWFVZTFVkVzZ4alp3c3B1dndlVHlMQ0VENklqZUtSSXUzUlkyTVdYNnBod1F0SVBFQ0dJT21VRjVmU2JMM1haWnFtMkhUNGJRRW9I?oc=5",
+"date": "2026-10-05T07:00:00Z",
+"summary": "Revolut's rise to become Europe's $115 billion big bank rival &nbsp;&nbsp; Euronext Markets: Real-time Stock Market Data | live",
+"query_tags": [
+"platform",
+"europe"
+],
+"on_topic": false,
+"hypotheses": [],
+"regions": [
+"Europe"
+]
+},
+{
 "id": "da2853e92ca4cb6b",
 "source": "Google News",
 "kind": "news",
@@ -22128,13 +22492,13 @@
 "regions": []
 },
 {
-"id": "440e1630bd4d7523",
+"id": "64229c9f4a274a9c",
 "source": "Google News",
 "kind": "news",
-"title": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank - Temenos",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmFZZElybzcyTVdjNGlEV1JYZlJ6c2pzRVFOSmZWbWJWVkhCR3V2V0otRm1lOEppOG1Bbk0yRERPaTg5WTRqcHBZSTJoUlk5QkRtbTlrNnVhZDAzdUNQNmlvV3Rpa2xRYmFDRlFISFJ2ek1KYkY2c2dWMEtNQkZ0eXlLNlYzbVlNQWRxOGdwNGFQbm1tRFlNb3lGRjg1czBDUk80dDhOVm1ZbXZo?oc=5",
+"title": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank - Yahoo Finance",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTksxNXZzTGllN1l5aXg0bDRfaldhTEtPdHNTeFEwRkdTMHJpamdES2N3YzhHQWVvandDbHVfd3ZJdXVfeG1IVTlNU3U4RkNkTW9ueHBIZ1RPZHZZS211VG9SM09WTzRtNHRGU2REUUF5MUNBVlB4cGUtUDdSSnZ5TVVremhsN2pYMlcySi0xb28tZw?oc=5",
 "date": "2026-09-28T07:00:00Z",
-"summary": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank &nbsp;&nbsp; Temenos",
+"summary": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank &nbsp;&nbsp; Yahoo Finance",
 "query_tags": [
 "benchmark"
 ],
@@ -22175,13 +22539,13 @@
 ]
 },
 {
-"id": "64229c9f4a274a9c",
+"id": "440e1630bd4d7523",
 "source": "Google News",
 "kind": "news",
-"title": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank - Yahoo Finance",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTksxNXZzTGllN1l5aXg0bDRfaldhTEtPdHNTeFEwRkdTMHJpamdES2N3YzhHQWVvandDbHVfd3ZJdXVfeG1IVTlNU3U4RkNkTW9ueHBIZ1RPZHZZS211VG9SM09WTzRtNHRGU2REUUF5MUNBVlB4cGUtUDdSSnZ5TVVremhsN2pYMlcySi0xb28tZw?oc=5",
+"title": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank - Temenos",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmFZZElybzcyTVdjNGlEV1JYZlJ6c2pzRVFOSmZWbWJWVkhCR3V2V0otRm1lOEppOG1Bbk0yRERPaTg5WTRqcHBZSTJoUlk5QkRtbTlrNnVhZDAzdUNQNmlvV3Rpa2xRYmFDRlFISFJ2ek1KYkY2c2dWMEtNQkZ0eXlLNlYzbVlNQWRxOGdwNGFQbm1tRFlNb3lGRjg1czBDUk80dDhOVm1ZbXZo?oc=5",
 "date": "2026-09-28T07:00:00Z",
-"summary": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank &nbsp;&nbsp; Yahoo Finance",
+"summary": "Temenos Named 2026 IDC Real Results Winner with Hamilton Reserve Bank &nbsp;&nbsp; Temenos",
 "query_tags": [
 "benchmark"
 ],

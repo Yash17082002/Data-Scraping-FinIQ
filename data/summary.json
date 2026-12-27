@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T07:22:26Z",
- "total_items": 1603,
+ "updated": "2026-12-27T07:22:22Z",
+ "total_items": 1628,
  "tagged_items": 72,
  "by_hypothesis": {
   "H1": 4,
@@ -28,11 +28,11 @@
  },
  "by_source": {
   "Finextra": 182,
-  "Google News": 455,
-  "Economic Times Tech": 167,
-  "The Hindu BusinessLine Markets": 496,
-  "Business Standard Finance": 193,
-  "Hacker News": 110
+  "The Hindu BusinessLine Markets": 511,
+  "Hacker News": 112,
+  "Economic Times Tech": 168,
+  "Google News": 462,
+  "Business Standard Finance": 193
  },
  "by_week": {
   "2026-W37": 1,

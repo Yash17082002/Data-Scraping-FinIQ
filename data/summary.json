@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T07:22:22Z",
- "total_items": 1628,
- "tagged_items": 72,
+ "updated": "2026-12-28T08:18:30Z",
+ "total_items": 1670,
+ "tagged_items": 73,
  "by_hypothesis": {
   "H1": 4,
   "H2": 9,
   "H3": 25,
   "H4": 5,
   "H5": 0,
-  "H6": 27,
+  "H6": 28,
   "H7": 5,
   "H8": 0,
   "H9": 11,
@@ -28,11 +28,11 @@
  },
  "by_source": {
   "Finextra": 182,
-  "The Hindu BusinessLine Markets": 511,
-  "Hacker News": 112,
-  "Economic Times Tech": 168,
-  "Google News": 462,
-  "Business Standard Finance": 193
+  "Business Standard Finance": 200,
+  "The Hindu BusinessLine Markets": 532,
+  "Economic Times Tech": 172,
+  "Hacker News": 114,
+  "Google News": 470
  },
  "by_week": {
   "2026-W37": 1,
@@ -48,13 +48,13 @@
   "2026-W47": 4,
   "2026-W48": 4,
   "2026-W49": 3,
-  "2026-W50": 8,
+  "2026-W50": 9,
   "2026-W51": 15,
   "2026-W52": 6
  },
  "by_region": {
   "Europe": 9,
-  "Asia": 13,
+  "Asia": 14,
   "India": 3,
   "GCC": 11,
   "Americas": 3
@@ -97,7 +97,7 @@
   },
   "H6": {
    "Europe": 9,
-   "Asia": 13,
+   "Asia": 14,
    "India": 0,
    "GCC": 7,
    "Americas": 1
